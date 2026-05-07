@@ -1,0 +1,723 @@
+{"id": "Q1036741_0", "source_language": "English", "target_language": "Japanese", "text": "Are soybean sprouts a common ingredient in Asian cuisine?", "prediction": "アジア料理では大豆もやしは一般的な食材ですか？"}
+{"id": "Q1041436_0", "source_language": "English", "target_language": "Japanese", "text": "Where is the Po Lin Monastery situated?", "prediction": "ポーリン寺院はどこにありますか？"}
+{"id": "Q1041436_1", "source_language": "English", "target_language": "Japanese", "text": "Where is the Po Lin Monastery located?", "prediction": "宝蓮寺はどこにありますか？"}
+{"id": "Q1041436_2", "source_language": "English", "target_language": "Japanese", "text": "What type of place is the Po Lin Monastery?", "prediction": "ポーリン僧院はどのような場所ですか？"}
+{"id": "Q1049880_0", "source_language": "English", "target_language": "Japanese", "text": "What can readers expect to learn from The Prize: The Epic Quest for Oil, Money, and Power?", "prediction": "読者は『The Prize: The Epic Quest for Oil, Money, and Power』から何を学べるだろうか？"}
+{"id": "Q1049880_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of the book The Prize: The Epic Quest for Oil, Money, and Power?", "prediction": "『The Prize: The Epic Quest for Oil, Money, and Power』という本の著者は誰ですか？"}
+{"id": "Q1049880_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the genre of The Prize: The Epic Quest for Oil, Money, and Power?", "prediction": "『The Prize: The Epic Quest for Oil, Money, and Power』のジャンルはどのように説明しますか？"}
+{"id": "Q1050324_0", "source_language": "English", "target_language": "Japanese", "text": "What religious denomination is associated with the Monastery of Saint Euthymius?", "prediction": "聖エウティミウス修道院はどの宗派に属していますか？"}
+{"id": "Q1050324_1", "source_language": "English", "target_language": "Japanese", "text": "Where is the Monastery of Saint Euthymius located?", "prediction": "聖エウティミウス修道院はどこにありますか？"}
+{"id": "Q1050324_2", "source_language": "English", "target_language": "Japanese", "text": "How old is the Monastery of Saint Euthymius?", "prediction": "聖エウティミウス修道院は何年の歴史がありますか？"}
+{"id": "Q1053081_0", "source_language": "English", "target_language": "Japanese", "text": "Who composed the cello concerto known as the Cello Concerto?", "prediction": "「チェロ協奏曲」として知られる作品は誰が作曲しましたか？"}
+{"id": "Q1053081_1", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the genre of the musical work called the Cello Concerto?", "prediction": "「『チェロ協奏曲』と呼ばれる音楽作品のジャンルをどのように説明しますか？」"}
+{"id": "Q1054060_0", "source_language": "English", "target_language": "Japanese", "text": "What genre does Mendelssohn's Violin Concerto in E minor belong to?", "prediction": "メンデルスゾーンのホ短調ヴァイオリン協奏曲はどのジャンルに属しますか？"}
+{"id": "Q1054060_1", "source_language": "English", "target_language": "Japanese", "text": "Who composed the famous Violin Concerto in E minor?", "prediction": "有名なホ短調のヴァイオリン協奏曲を作曲したのは誰ですか？"}
+{"id": "Q106605_0", "source_language": "English", "target_language": "Japanese", "text": "Can you describe the color scheme used on the coat of arms of Egypt?", "prediction": "エジプトの国章に使われている配色を説明していただけますか？"}
+{"id": "Q106605_1", "source_language": "English", "target_language": "Japanese", "text": "How does the artwork on the coat of arms of Egypt represent the heritage and culture of the country?", "prediction": "エジプトの国章に描かれた図柄は、どのようにその国の遺産や文化を表現していますか？"}
+{"id": "Q106605_2", "source_language": "English", "target_language": "Japanese", "text": "What are the main elements featured on the coat of arms of Egypt?", "prediction": "エジプトの国章に描かれている主な要素は何ですか？"}
+{"id": "Q107324616_0", "source_language": "English", "target_language": "Japanese", "text": "When was The Marsh King's Daughter released?", "prediction": "『The Marsh King's Daughter』はいつ公開されましたか？"}
+{"id": "Q107324616_1", "source_language": "English", "target_language": "Japanese", "text": "What country is The Marsh King's Daughter from?", "prediction": "『The Marsh King's Daughter』はどの国の作品ですか？"}
+{"id": "Q107324616_2", "source_language": "English", "target_language": "Japanese", "text": "Is The Marsh King's Daughter a drama film?", "prediction": "『The Marsh King's Daughter』はドラマ映画ですか？"}
+{"id": "Q10749869_0", "source_language": "English", "target_language": "Japanese", "text": "How is vanilla extract used in cooking?", "prediction": "バニラエッセンスは料理にどのように使われますか？"}
+{"id": "Q10749869_1", "source_language": "English", "target_language": "Japanese", "text": "How is vanilla extract made?", "prediction": "バニラエキスはどのように作られますか？"}
+{"id": "Q10749869_2", "source_language": "English", "target_language": "Japanese", "text": "What is the main ingredient in vanilla extract?", "prediction": "バニラエッセンスの主成分は何ですか？"}
+{"id": "Q1086648_0", "source_language": "English", "target_language": "Japanese", "text": "What were the years of Mario Viola's life?", "prediction": "マリオ・ヴィオラの生没年は何ですか？"}
+{"id": "Q1086648_1", "source_language": "English", "target_language": "Japanese", "text": "What was Mario Viola's profession?", "prediction": "マリオ・ヴィオラの職業は何でしたか？"}
+{"id": "Q1086648_2", "source_language": "English", "target_language": "Japanese", "text": "In which country was Mario Viola born?", "prediction": "マリオ・ヴィオラはどの国で生まれましたか？"}
+{"id": "Q109116_0", "source_language": "English", "target_language": "Japanese", "text": "Who starred in The Great Dictator?", "prediction": "『独裁者』で主演したのは誰ですか？"}
+{"id": "Q109116_1", "source_language": "English", "target_language": "Japanese", "text": "When was The Great Dictator released?", "prediction": "『独裁者』はいつ公開されましたか？"}
+{"id": "Q109116_2", "source_language": "English", "target_language": "Japanese", "text": "What type of film is The Great Dictator?", "prediction": "「The Great Dictator」はどのような種類の映画ですか？"}
+{"id": "Q109286670_0", "source_language": "English", "target_language": "Japanese", "text": "Is Love Twist a daily drama or a weekly series?", "prediction": "『Love Twist』はデイリードラマですか、それとも週1回放送のシリーズですか？"}
+{"id": "Q109286670_1", "source_language": "English", "target_language": "Japanese", "text": "Which year was Love Twist released?", "prediction": "『Love Twist』は何年に公開されましたか？"}
+{"id": "Q109286670_2", "source_language": "English", "target_language": "Japanese", "text": "What is the format of the show Love Twist?", "prediction": "『Love Twist』はどんな形式の番組ですか？"}
+{"id": "Q110968050_0", "source_language": "English", "target_language": "Japanese", "text": "What genre is Shut In?", "prediction": "「Shut In」はどのジャンルですか？"}
+{"id": "Q110968050_1", "source_language": "English", "target_language": "Japanese", "text": "Who directed Shut In?", "prediction": "「Shut In」の監督は誰ですか？"}
+{"id": "Q110968050_2", "source_language": "English", "target_language": "Japanese", "text": "When was Shut In released?", "prediction": "『Shut In』はいつ公開されましたか？"}
+{"id": "Q112081_0", "source_language": "English", "target_language": "Japanese", "text": "Who was Archduke Wilhelm of Austria?", "prediction": "オーストリア大公ヴィルヘルムとは誰でしたか？"}
+{"id": "Q11275473_0", "source_language": "English", "target_language": "Japanese", "text": "How many seasons are there in the TV series I'm Old Enough?", "prediction": "テレビシリーズ『I'm Old Enough』は何シーズンありますか？"}
+{"id": "Q11275473_1", "source_language": "English", "target_language": "Japanese", "text": "Who are the main characters in the Japanese television series I'm Old Enough?", "prediction": "『I'm Old Enough』という日本のテレビシリーズの主な登場人物は誰ですか？"}
+{"id": "Q11275473_2", "source_language": "English", "target_language": "Japanese", "text": "When was the first season of I'm Old Enough released?", "prediction": "「I'm Old Enough」の第1シーズンはいつ公開されましたか？"}
+{"id": "Q11347598_0", "source_language": "English", "target_language": "Japanese", "text": "Is Run Away based on a true story?", "prediction": "「Run Away」は実話に基づいていますか？"}
+{"id": "Q11347598_1", "source_language": "English", "target_language": "Japanese", "text": "Who directed the 1949 film Run Away?", "prediction": "1949年の映画『Run Away』の監督は誰ですか？"}
+{"id": "Q11347598_2", "source_language": "English", "target_language": "Japanese", "text": "When was the TV series Run Away released?", "prediction": "テレビシリーズ『Run Away』はいつ放送開始されましたか？"}
+{"id": "Q1136357_0", "source_language": "English", "target_language": "Japanese", "text": "What were some notable achievements or actions of Duke Xian of Jin during his reign?", "prediction": "晋の献公の治世中の注目すべき業績や行動にはどのようなものがありましたか？"}
+{"id": "Q1136357_1", "source_language": "English", "target_language": "Japanese", "text": "What was the role of Duke Xian of Jin in the history of ancient China?", "prediction": "古代中国の歴史において、晋の献公はどのような役割を果たしましたか？"}
+{"id": "Q1136357_2", "source_language": "English", "target_language": "Japanese", "text": "How did Duke Xian of Jin gain power and establish himself as the ruler of his state?", "prediction": "晋の献公はどのようにして権力を掌握し、自国の支配者としての地位を確立したのですか？"}
+{"id": "Q11373958_0", "source_language": "English", "target_language": "Japanese", "text": "When was The Negotiator first aired?", "prediction": "「The Negotiator」はいつ初放送されましたか？"}
+{"id": "Q11373958_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the main character in The Negotiator?", "prediction": "『ネゴシエーター』の主人公は誰ですか？"}
+{"id": "Q11373958_2", "source_language": "English", "target_language": "Japanese", "text": "How many seasons of The Negotiator are there?", "prediction": "『The Negotiator』は何シーズンありますか？"}
+{"id": "Q1141815_0", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of The Call of Cthulhu?", "prediction": "『クトゥルフの呼び声』のジャンルは何ですか？"}
+{"id": "Q1141815_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of The Call of Cthulhu?", "prediction": "『クトゥルフの呼び声』の著者は誰ですか？"}
+{"id": "Q1141815_2", "source_language": "English", "target_language": "Japanese", "text": "When was The Call of Cthulhu first published?", "prediction": "『クトゥルフの呼び声』はいつ初めて発表されましたか？"}
+{"id": "Q1149593_0", "source_language": "English", "target_language": "Japanese", "text": "What are some notable characteristics or traits of King Duosi?", "prediction": "デュオス王の注目すべき特徴や性格は何ですか？"}
+{"id": "Q1149593_1", "source_language": "English", "target_language": "Japanese", "text": "What role does King Duosi play in the story?", "prediction": "物語の中でドゥオシ王はどのような役割を果たしますか？"}
+{"id": "Q1149593_2", "source_language": "English", "target_language": "Japanese", "text": "How does King Duosi's character contribute to the overall plot of the novel?", "prediction": "ドゥオス王の人物像は小説全体の筋にどのように寄与していますか？"}
+{"id": "Q1150791_0", "source_language": "English", "target_language": "Japanese", "text": "How many episodes are there in the Sherlock Hound TV series?", "prediction": "テレビシリーズ『シャーロック・ハウンド』は全何話ありますか？"}
+{"id": "Q1150791_1", "source_language": "English", "target_language": "Japanese", "text": "When was the Sherlock Hound TV series released?", "prediction": "シャーロック・ハウンドのテレビシリーズはいつ放送されましたか？"}
+{"id": "Q1150791_2", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the Sherlock Hound TV series?", "prediction": "シャーロック・ハウンドのテレビシリーズのジャンルは何ですか？"}
+{"id": "Q115627473_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the main focus of the TV series Pepsi, Where's My Jet?", "prediction": "テレビシリーズ『Pepsi, Where's My Jet?』で主に焦点が当てられているのは誰ですか？"}
+{"id": "Q115627473_2", "source_language": "English", "target_language": "Japanese", "text": "What genre does the documentary miniseries Pepsi, Where's My Jet? fall into?", "prediction": "ドキュメンタリー・ミニシリーズ『Pepsi, Where's My Jet?』はどのジャンルに分類されますか？"}
+{"id": "Q11612258_0", "source_language": "English", "target_language": "Japanese", "text": "Who are the main actors in the movie Nōnai Poison Berry?", "prediction": "映画『脳内ポイズンベリー』の主な出演者は誰ですか？"}
+{"id": "Q11612258_1", "source_language": "English", "target_language": "Japanese", "text": "When was the movie Nōnai Poison Berry released?", "prediction": "映画『脳内ポイズンベリー』はいつ公開されましたか？"}
+{"id": "Q11612258_2", "source_language": "English", "target_language": "Japanese", "text": "What genre does the movie Nōnai Poison Berry belong to?", "prediction": "映画『脳内ポイズンベリー』はどのジャンルに属しますか？"}
+{"id": "Q116728_0", "source_language": "English", "target_language": "Japanese", "text": "What was the nationality of Victoria, Princess Royal?", "prediction": "ヴィクトリア（プリンセス・ロイヤル）の国籍は何でしたか？"}
+{"id": "Q116728_1", "source_language": "English", "target_language": "Japanese", "text": "In which countries was Victoria, Princess Royal known as Empress?", "prediction": "ヴィクトリア王女（プリンセス・ロイヤル）はどの国で皇后として知られていましたか？"}
+{"id": "Q116728_2", "source_language": "English", "target_language": "Japanese", "text": "When was Victoria, Princess Royal born and when did she pass away?", "prediction": "ヴィクトリア王女（プリンセス・ロイヤル）はいつ生まれ、いつ亡くなりましたか？"}
+{"id": "Q11861_0", "source_language": "English", "target_language": "Japanese", "text": "How would you describe The Princess and the Pea in one word?", "prediction": "『お姫さまとえんどう豆』を一言でどう表現しますか？"}
+{"id": "Q11861_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of The Princess and the Pea?", "prediction": "『The Princess and the Pea』の作者は誰ですか？"}
+{"id": "Q11861_2", "source_language": "English", "target_language": "Japanese", "text": "What kind of artwork is The Princess and the Pea?", "prediction": "「お姫さまとえんどう豆」はどんな作品ですか？"}
+{"id": "Q1203306_0", "source_language": "English", "target_language": "Japanese", "text": "When was the first volume of Embracing Love manga released?", "prediction": "「Embracing Love」の漫画第1巻はいつ発売されましたか？"}
+{"id": "Q1203306_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of the Embracing Love book series?", "prediction": "「Embracing Love」シリーズの著者は誰ですか？"}
+{"id": "Q1203306_2", "source_language": "English", "target_language": "Japanese", "text": "What is the main storyline of the Embracing Love TV series?", "prediction": "テレビシリーズ『Embracing Love』の主なあらすじは何ですか？"}
+{"id": "Q12062296_0", "source_language": "English", "target_language": "Japanese", "text": "How old is Nakhoda Masjid, the mosque in India?", "prediction": "インドにあるナコダ・マスジッド（Nakhoda Masjid）は何歳ですか？"}
+{"id": "Q12062296_1", "source_language": "English", "target_language": "Japanese", "text": "What type of place is Nakhoda Masjid?", "prediction": "Nakhoda Masjidはどのような場所ですか？"}
+{"id": "Q12062296_2", "source_language": "English", "target_language": "Japanese", "text": "Can you describe Nakhoda Masjid in India?", "prediction": "インドにあるナコダ・マスジドについて説明していただけますか？"}
+{"id": "Q1206749_0", "source_language": "English", "target_language": "Japanese", "text": "How has the Devi-Bhagavata Purana influenced other forms of artwork in Hindu culture?", "prediction": "デーヴィー・バーガヴァタ・プラーナは、ヒンドゥー文化における他の芸術形式にどのような影響を与えてきましたか？"}
+{"id": "Q1206749_1", "source_language": "English", "target_language": "Japanese", "text": "How does the artwork in the Devi-Bhagavata Purana depict Hindu deities and mythological stories?", "prediction": "デーヴィ・バーガヴァタ・プラーナにおける美術表現は、ヒンドゥー教の神々や神話をどのように描いていますか？"}
+{"id": "Q1206749_2", "source_language": "English", "target_language": "Japanese", "text": "What are some key themes explored in the Devi-Bhagavata Purana and how do they relate to Hindu spirituality?", "prediction": "デーヴィ・バーガヴァタ・プラーナで探求されている主要なテーマにはどのようなものがあり、それらはヒンドゥー教の精神性とどのように関係していますか？"}
+{"id": "Q12121649_0", "source_language": "English", "target_language": "Japanese", "text": "Who is the composer of the March of Ukrainian Nationalists?", "prediction": "「ウクライナ民族主義者の行進」の作曲者は誰ですか？"}
+{"id": "Q12121649_1", "source_language": "English", "target_language": "Japanese", "text": "What genre does the March of Ukrainian Nationalists belong to?", "prediction": "「ウクライナ民族主義者の行進」はどのジャンルに属しますか？"}
+{"id": "Q12121649_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the March of Ukrainian Nationalists in one word?", "prediction": "ウクライナ民族主義者の行進を一言でどう表現しますか？"}
+{"id": "Q1218985_0", "source_language": "English", "target_language": "Japanese", "text": "Is The Last Days of Pompeii considered a piece of artwork?", "prediction": "「ポンペイ最後の日々」は芸術作品とみなされますか？"}
+{"id": "Q1218985_1", "source_language": "English", "target_language": "Japanese", "text": "In what year was The Last Days of Pompeii published?", "prediction": "『ポンペイ最後の日々』は何年に出版されましたか？"}
+{"id": "Q1218985_2", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief description of The Last Days of Pompeii?", "prediction": "『ポンペイ最後の日々』の簡潔な説明をしていただけますか？"}
+{"id": "Q12404907_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief description of the Valley of the Shadow of Death photograph by Roger Fenton?", "prediction": "ロジャー・フェントンによる写真『死の陰の谷』について簡単に説明していただけますか？"}
+{"id": "Q12404907_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the artist behind the artwork titled Valley of the Shadow of Death?", "prediction": "「Valley of the Shadow of Death」という題名の作品の作者は誰ですか？"}
+{"id": "Q12404907_2", "source_language": "English", "target_language": "Japanese", "text": "What type of artwork is Valley of the Shadow of Death?", "prediction": "「Valley of the Shadow of Death」はどのような種類の芸術作品ですか？"}
+{"id": "Q1245160_0", "source_language": "English", "target_language": "Japanese", "text": "Who are the main actors in the movie Destination Moon?", "prediction": "映画「Destination Moon」の主な出演者は誰ですか？"}
+{"id": "Q1245160_1", "source_language": "English", "target_language": "Japanese", "text": "What is the year of release for the movie Destination Moon?", "prediction": "映画『Destination Moon』の公開年は何年ですか？"}
+{"id": "Q1245160_2", "source_language": "English", "target_language": "Japanese", "text": "What genre does the movie Destination Moon belong to?", "prediction": "映画『Destination Moon』はどのジャンルに属しますか？"}
+{"id": "Q1245463_0", "source_language": "English", "target_language": "Japanese", "text": "In which region of France can the Sénanque Abbey be found?", "prediction": "セナンク修道院はフランスのどの地域にありますか？"}
+{"id": "Q1245463_1", "source_language": "English", "target_language": "Japanese", "text": "What type of place is the Sénanque Abbey?", "prediction": "セナンク修道院はどのような場所ですか？"}
+{"id": "Q1245463_2", "source_language": "English", "target_language": "Japanese", "text": "What is the Sénanque Abbey known for?", "prediction": "セナンク修道院は何で知られていますか？"}
+{"id": "Q1265294_0", "source_language": "English", "target_language": "Japanese", "text": "Can you explain the role of Sankore Madrasah in promoting education in Mali?", "prediction": "サンコレ・マドラサがマリにおける教育の振興に果たした役割を説明していただけますか？"}
+{"id": "Q1265294_1", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the importance of Sankore Madrasah in Timbuktu?", "prediction": "ティンブクトゥのサンコレ・マドラサの重要性をどのように説明しますか？"}
+{"id": "Q1265294_2", "source_language": "English", "target_language": "Japanese", "text": "When was Sankore Madrasah established?", "prediction": "Sankoreマドラサはいつ設立されましたか？"}
+{"id": "Q127367_0", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the movie The Lord of the Rings: The Fellowship of the Ring?", "prediction": "映画『ロード・オブ・ザ・リング／旅の仲間』のジャンルは何ですか？"}
+{"id": "Q127367_1", "source_language": "English", "target_language": "Japanese", "text": "When was The Lord of the Rings: The Fellowship of the Ring released?", "prediction": "『ロード・オブ・ザ・リング／旅の仲間』はいつ公開されましたか？"}
+{"id": "Q127367_2", "source_language": "English", "target_language": "Japanese", "text": "Who was the author of the original book on which The Lord of the Rings: The Fellowship of the Ring is based?", "prediction": "『ロード・オブ・ザ・リング／旅の仲間』の原作となった本の著者は誰ですか？"}
+{"id": "Q129289_0", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the style of Julie, or the New Heloise?", "prediction": "「『ジュリー、または新しいエロイーズ』の文体をどのように表現しますか？」"}
+{"id": "Q1304524_0", "source_language": "English", "target_language": "Japanese", "text": "Who are the main actors in The April Fools film?", "prediction": "映画『The April Fools』の主な出演者は誰ですか？"}
+{"id": "Q1304524_1", "source_language": "English", "target_language": "Japanese", "text": "What year was The April Fools released?", "prediction": "『The April Fools』は何年に公開されましたか？"}
+{"id": "Q1304524_2", "source_language": "English", "target_language": "Japanese", "text": "What genre does the movie The April Fools belong to?", "prediction": "映画『The April Fools』はどのジャンルに属しますか？"}
+{"id": "Q1304555_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief plot summary of Father's Little Dividend?", "prediction": "『Father's Little Dividend』の簡潔なあらすじを教えていただけますか？"}
+{"id": "Q1304555_1", "source_language": "English", "target_language": "Japanese", "text": "When was the movie Father's Little Dividend released?", "prediction": "映画『Father's Little Dividend』はいつ公開されましたか？"}
+{"id": "Q1304555_2", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the film Father's Little Dividend?", "prediction": "映画『Father's Little Dividend』のジャンルは何ですか？"}
+{"id": "Q130822_0", "source_language": "English", "target_language": "Japanese", "text": "Which countries did William IV rule?", "prediction": "ウィリアム4世はどの国を治めていましたか？"}
+{"id": "Q130822_1", "source_language": "English", "target_language": "Japanese", "text": "When did William IV become king?", "prediction": "ウィリアム4世はいつ即位しましたか？"}
+{"id": "Q130822_2", "source_language": "English", "target_language": "Japanese", "text": "How long did William IV reign?", "prediction": "ウィリアム4世は何年間在位しましたか？"}
+{"id": "Q1324033_0", "source_language": "English", "target_language": "Japanese", "text": "When was Tales of Count Lucanor first published?", "prediction": "「ルカノール伯爵の物語」が初めて出版されたのはいつですか？"}
+{"id": "Q1324033_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of Tales of Count Lucanor?", "prediction": "「ルカノール伯爵の物語」の著者は誰ですか？"}
+{"id": "Q1324033_2", "source_language": "English", "target_language": "Japanese", "text": "How many stories are included in Tales of Count Lucanor?", "prediction": "『ルカノール伯爵の物語』には何編の物語が収められていますか？"}
+{"id": "Q1330443_0", "source_language": "English", "target_language": "Japanese", "text": "What is the main theme used in Rhapsody on a Theme of Paganini?", "prediction": "「パガニーニの主題によるラプソディ」で用いられている主要な主題は何ですか？"}
+{"id": "Q1330443_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the most famous composer of Rhapsody on a Theme of Paganini?", "prediction": "「パガニーニの主題によるラプソディ」の最も有名な作曲家は誰ですか？"}
+{"id": "Q1330443_2", "source_language": "English", "target_language": "Japanese", "text": "What type of musical work is Rhapsody on a Theme of Paganini?", "prediction": "『パガニーニの主題によるラプソディ』はどのような種類の音楽作品ですか？"}
+{"id": "Q1342275_0", "source_language": "English", "target_language": "Japanese", "text": "Which instrument is the main focus in Flight of the Bumblebee?", "prediction": "「ハチの飛行」で主要な楽器は何ですか？"}
+{"id": "Q1342275_1", "source_language": "English", "target_language": "Japanese", "text": "What type of musical work is Flight of the Bumblebee?", "prediction": "『熊蜂の飛行』はどのような種類の楽曲ですか？"}
+{"id": "Q1342275_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the style of Flight of the Bumblebee?", "prediction": "「『熊蜂の飛行』の曲風をどのように説明しますか？」"}
+{"id": "Q1366627_0", "source_language": "English", "target_language": "Japanese", "text": "When was the Tragic Overture first performed?", "prediction": "「悲劇的序曲」はいつ初演されましたか？"}
+{"id": "Q1366627_1", "source_language": "English", "target_language": "Japanese", "text": "Who composed the Tragic Overture?", "prediction": "「『悲劇的序曲』を作曲したのは誰ですか？」"}
+{"id": "Q1366627_2", "source_language": "English", "target_language": "Japanese", "text": "How long is the Tragic Overture?", "prediction": "『悲劇的序曲』はどのくらいの長さですか？"}
+{"id": "Q1376060_0", "source_language": "English", "target_language": "Japanese", "text": "What is the subject of the novel Snow Country?", "prediction": "小説『雪国』の主題は何ですか？"}
+{"id": "Q1376060_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of the artwork Snow Country?", "prediction": "美術作品「Snow Country」の作者は誰ですか？"}
+{"id": "Q1376060_2", "source_language": "English", "target_language": "Japanese", "text": "What type of artwork is Snow Country?", "prediction": "「『Snow Country』はどのような作品ですか？」"}
+{"id": "Q139318_0", "source_language": "English", "target_language": "Japanese", "text": "When was the Moskovsky railway station constructed?", "prediction": "モスコフスキー鉄道駅はいつ建設されましたか？"}
+{"id": "Q139318_1", "source_language": "English", "target_language": "Japanese", "text": "What type of landmark is the Moskovsky railway station?", "prediction": "モスコフスキー鉄道駅はどのような名所ですか？"}
+{"id": "Q139318_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the architecture of the Moskovsky railway station building?", "prediction": "モスコフスキー駅舎の建築をどのように説明しますか？"}
+{"id": "Q1442972_0", "source_language": "English", "target_language": "Japanese", "text": "What is the tempo of Sabre Dance?", "prediction": "「Sabre Dance」のテンポは何ですか？"}
+{"id": "Q1442972_1", "source_language": "English", "target_language": "Japanese", "text": "Which ballet features Sabre Dance?", "prediction": "サーベル・ダンスが登場するバレエはどれですか？"}
+{"id": "Q1442972_2", "source_language": "English", "target_language": "Japanese", "text": "Who composed Sabre Dance?", "prediction": "『剣の舞』を作曲したのは誰ですか？"}
+{"id": "Q14479991_0", "source_language": "English", "target_language": "Japanese", "text": "Is the Well-Manicured Man a real or fictional character?", "prediction": "Well-Manicured Manは実在の人物ですか、それとも架空の人物ですか？"}
+{"id": "Q14479991_1", "source_language": "English", "target_language": "Japanese", "text": "What franchise does the fictional character, Well-Manicured Man, belong to?", "prediction": "架空のキャラクター、ウェル・マニキュアド・マンはどのフランチャイズに属していますか？"}
+{"id": "Q14479991_2", "source_language": "English", "target_language": "Japanese", "text": "Can you describe the Well-Manicured Man from the X-Files in a few words?", "prediction": "『Xファイル』のウェル・マニキュアード・マンを数語で説明できますか？"}
+{"id": "Q1461235_0", "source_language": "English", "target_language": "Japanese", "text": "Where is the Stroganov Palace located?", "prediction": "ストロガノフ宮殿はどこにありますか？"}
+{"id": "Q1461235_1", "source_language": "English", "target_language": "Japanese", "text": "When was the Stroganov Palace built?", "prediction": "ストロガノフ宮殿はいつ建てられましたか？"}
+{"id": "Q1461235_2", "source_language": "English", "target_language": "Japanese", "text": "Who commissioned the construction of the Stroganov Palace?", "prediction": "ストロガノフ宮殿の建設を依頼したのは誰ですか？"}
+{"id": "Q1473982_0", "source_language": "English", "target_language": "Japanese", "text": "What are some notable features of the Moscow Rizhsky railway station?", "prediction": "モスクワのリジスキー駅の主な特徴は何ですか？"}
+{"id": "Q1473982_1", "source_language": "English", "target_language": "Japanese", "text": "What is the main function of the Moscow Rizhsky railway station?", "prediction": "モスクワのリジスキー鉄道駅の主な機能は何ですか？"}
+{"id": "Q15121455_0", "source_language": "English", "target_language": "Japanese", "text": "What are some variations of garlic soup recipes?", "prediction": "ニンニクスープのレシピにはどのようなバリエーションがありますか？"}
+{"id": "Q15121455_1", "source_language": "English", "target_language": "Japanese", "text": "What are the health benefits of garlic soup?", "prediction": "ニンニクスープの健康効果は何ですか？"}
+{"id": "Q15121455_2", "source_language": "English", "target_language": "Japanese", "text": "Can you freeze garlic soup?", "prediction": "ニンニクのスープは冷凍できますか？"}
+{"id": "Q1521491_0", "source_language": "English", "target_language": "Japanese", "text": "How is the Military Order of William awarded to recipients?", "prediction": "ウィリアム軍事勲章はどのように受章者に授与されますか？"}
+{"id": "Q1521491_1", "source_language": "English", "target_language": "Japanese", "text": "Who established the Military Order of William?", "prediction": "ウィリアムの軍事勲章を設立したのは誰ですか？"}
+{"id": "Q1521491_2", "source_language": "English", "target_language": "Japanese", "text": "What is the significance of the Military Order of William in the Kingdom of the Netherlands?", "prediction": "「Military Order of William」はオランダ王国においてどのような意義がありますか？"}
+{"id": "Q154003_0", "source_language": "English", "target_language": "Japanese", "text": "What style of art is The Breasts of Tiresias?", "prediction": "「The Breasts of Tiresias」はどのような芸術様式の作品ですか？"}
+{"id": "Q154003_1", "source_language": "English", "target_language": "Japanese", "text": "Who created the artwork The Breasts of Tiresias?", "prediction": "『The Breasts of Tiresias』という作品は誰が制作しましたか？"}
+{"id": "Q154003_2", "source_language": "English", "target_language": "Japanese", "text": "When was The Breasts of Tiresias created?", "prediction": "「『ティレジアスの乳房』はいつ作られましたか？」"}
+{"id": "Q1555383_0", "source_language": "English", "target_language": "Japanese", "text": "Can you name any famous renditions or adaptations of The Song of the Volga Boatmen?", "prediction": "「ヴォルガの舟歌」の有名な演奏や編曲を挙げられますか？"}
+{"id": "Q1555383_1", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the genre of music that The Song of the Volga Boatmen belongs to?", "prediction": "『ヴォルガの舟歌』の音楽ジャンルをどのように説明しますか？"}
+{"id": "Q1555383_2", "source_language": "English", "target_language": "Japanese", "text": "Who typically performs The Song of the Volga Boatmen?", "prediction": "『ヴォルガの舟歌』は通常誰が演奏しますか？"}
+{"id": "Q1572049_0", "source_language": "English", "target_language": "Japanese", "text": "When was the Kara Ahmed Pasha Mosque constructed?", "prediction": "カラ・アフメト・パシャ・モスクはいつ建てられましたか？"}
+{"id": "Q1572049_1", "source_language": "English", "target_language": "Japanese", "text": "What is the main purpose of the Kara Ahmed Pasha Mosque?", "prediction": "カラ・アフメット・パシャ・モスクの主な目的は何ですか？"}
+{"id": "Q1572049_2", "source_language": "English", "target_language": "Japanese", "text": "Can visitors of all religious backgrounds visit the Kara Ahmed Pasha Mosque?", "prediction": "カラ・アフメト・パシャ・モスクは、宗教を問わず誰でも訪れることができますか？"}
+{"id": "Q15728550_1", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of When Calls the Heart?", "prediction": "『When Calls the Heart』のジャンルは何ですか？"}
+{"id": "Q15728550_2", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief description of the Canadian-American series When Calls the Heart?", "prediction": "カナダ・アメリカのテレビシリーズ『When Calls the Heart』について簡単に説明していただけますか？"}
+{"id": "Q1576684_0", "source_language": "English", "target_language": "Japanese", "text": "What is the main character's name in the Soar High! Isami TV series?", "prediction": "『Soar High! Isami』というテレビシリーズの主人公の名前は何ですか？"}
+{"id": "Q1576684_1", "source_language": "English", "target_language": "Japanese", "text": "Is Soar High! Isami adapted from a book series or a TV series?", "prediction": "「Soar High! Isami」は書籍シリーズを原作としていますか、それともテレビシリーズを原作としていますか？"}
+{"id": "Q1576684_2", "source_language": "English", "target_language": "Japanese", "text": "How many books are there in the Soar High! Isami book series?", "prediction": "「Soar High! Isami」シリーズの本は何冊ありますか？"}
+{"id": "Q160948_0", "source_language": "English", "target_language": "Japanese", "text": "Who was Grand Duke Kirill Vladimirovich of Russia?", "prediction": "ロシアの大公キリル・ウラジーミロヴィチとは誰でしたか？"}
+{"id": "Q16180866_0", "source_language": "English", "target_language": "Japanese", "text": "Can viewers participate in the 1000 Song Challenge TV series?", "prediction": "視聴者はテレビ番組『1000曲チャレンジ』に参加できますか？"}
+{"id": "Q16180866_1", "source_language": "English", "target_language": "Japanese", "text": "Who are the hosts of the 1000 Song Challenge TV series?", "prediction": "テレビ番組『1000 Song Challenge』の司会者は誰ですか？"}
+{"id": "Q16180866_2", "source_language": "English", "target_language": "Japanese", "text": "How many episodes are there in the 1000 Song Challenge TV series?", "prediction": "「1000 Song Challenge」というテレビシリーズは全部で何話ありますか？"}
+{"id": "Q163512_0", "source_language": "English", "target_language": "Japanese", "text": "Who is the composer of the four-movement symphony known as Symphony No. 1?", "prediction": "「交響曲第1番」として知られる4楽章の交響曲の作曲者は誰ですか？"}
+{"id": "Q163512_1", "source_language": "English", "target_language": "Japanese", "text": "How many movements are in Symphony No. 1?", "prediction": "交響曲第1番は何楽章ありますか？"}
+{"id": "Q163512_2", "source_language": "English", "target_language": "Japanese", "text": "What is the subject of Symphony No. 1?", "prediction": "交響曲第1番の主題は何ですか？"}
+{"id": "Q1635605_0", "source_language": "English", "target_language": "Japanese", "text": "What are some notable characteristics of Cuthbert Calculus?", "prediction": "カスバート・カルキュラスの注目すべき特徴にはどのようなものがありますか？"}
+{"id": "Q1635605_1", "source_language": "English", "target_language": "Japanese", "text": "What is Cuthbert Calculus' occupation?", "prediction": "Cuthbert Calculusの職業は何ですか？"}
+{"id": "Q1635605_2", "source_language": "English", "target_language": "Japanese", "text": "In which fictional universe does Cuthbert Calculus appear?", "prediction": "カズバート・カルキュラスはどの架空の世界に登場しますか？"}
+{"id": "Q1644266_0", "source_language": "English", "target_language": "Japanese", "text": "What was the purpose of the Knights of the Round Table?", "prediction": "円卓の騎士の目的は何でしたか？"}
+{"id": "Q1644266_1", "source_language": "English", "target_language": "Japanese", "text": "How many knights were there in the order of the Knights of the Round Table?", "prediction": "円卓の騎士団には何人の騎士がいましたか？"}
+{"id": "Q1644266_2", "source_language": "English", "target_language": "Japanese", "text": "In Arthurian romance, where did the Knights of the Round Table usually gather for their meetings?", "prediction": "アーサー王物語では、円卓の騎士たちは通常どこで会合を開きましたか？"}
+{"id": "Q1660217_0", "source_language": "English", "target_language": "Japanese", "text": "When was Piano Trio No. 2 composed?", "prediction": "ピアノ三重奏曲第2番はいつ作曲されましたか？"}
+{"id": "Q1660217_1", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of Franz Schubert's Piano Trio No. 2?", "prediction": "フランツ・シューベルトのピアノ三重奏曲第2番のジャンルは何ですか？"}
+{"id": "Q1660217_2", "source_language": "English", "target_language": "Japanese", "text": "How many movements does Piano Trio No. 2 have?", "prediction": "ピアノ三重奏曲第2番は何楽章ですか？"}
+{"id": "Q16603371_0", "source_language": "English", "target_language": "Japanese", "text": "When did Rara Anzai start her career?", "prediction": "ララ・アンザイはいつキャリアを始めましたか？"}
+{"id": "Q16603371_1", "source_language": "English", "target_language": "Japanese", "text": "What is Rara Anzai known for?", "prediction": "ララ・アンザイは何で知られていますか？"}
+{"id": "Q16603371_2", "source_language": "English", "target_language": "Japanese", "text": "Where is Rara Anzai from?", "prediction": "安西ララさんはどこの出身ですか？"}
+{"id": "Q168657_0", "source_language": "English", "target_language": "Japanese", "text": "Where was Albert I of Saxony born?", "prediction": "ザクセンのアルベルト1世はどこで生まれましたか？"}
+{"id": "Q168657_1", "source_language": "English", "target_language": "Japanese", "text": "What role did Albert I of Saxony play in history?", "prediction": "ザクセンのアルベルト1世は歴史上どのような役割を果たしましたか？"}
+{"id": "Q168657_2", "source_language": "English", "target_language": "Japanese", "text": "When did Albert I of Saxony reign as king?", "prediction": "ザクセンのアルベルト1世はいつ王として在位していましたか？"}
+{"id": "Q17117463_0", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the Graça Convent in Lisbon?", "prediction": "リスボンのグラサ修道院をどのように説明しますか？"}
+{"id": "Q17117463_1", "source_language": "English", "target_language": "Japanese", "text": "Where is the Graça Convent located in Lisbon?", "prediction": "リスボンのグラサ修道院はどこにありますか？"}
+{"id": "Q17117463_2", "source_language": "English", "target_language": "Japanese", "text": "What type of place is the Graça Convent known as?", "prediction": "グラサ修道院はどのような場所として知られていますか？"}
+{"id": "Q1746050_0", "source_language": "English", "target_language": "Japanese", "text": "When was Piano Sonata No. 8 composed by Mozart?", "prediction": "モーツァルトのピアノソナタ第8番はいつ作曲されましたか？"}
+{"id": "Q1746050_1", "source_language": "English", "target_language": "Japanese", "text": "How many movements are there in Mozart's Piano Sonata No. 8?", "prediction": "モーツァルトのピアノソナタ第8番は何楽章ありますか？"}
+{"id": "Q1746050_2", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of Mozart's Piano Sonata No. 8?", "prediction": "モーツァルトのピアノソナタ第8番のジャンルは何ですか？"}
+{"id": "Q1753492_0", "source_language": "English", "target_language": "Japanese", "text": "In what fictional city is the Justice League Watchtower typically located?", "prediction": "ジャスティス・リーグのウォッチタワーは通常、どの架空の都市に位置していますか？"}
+{"id": "Q1753626_0", "source_language": "English", "target_language": "Japanese", "text": "Who are some of the actresses in the film Woman Times Seven?", "prediction": "映画『Woman Times Seven』に出演している女優には誰がいますか？"}
+{"id": "Q1753626_1", "source_language": "English", "target_language": "Japanese", "text": "How many women are featured in the movie Woman Times Seven?", "prediction": "映画『Woman Times Seven』には何人の女性が出演していますか？"}
+{"id": "Q1753626_2", "source_language": "English", "target_language": "Japanese", "text": "What year was the movie Woman Times Seven released?", "prediction": "映画『Woman Times Seven』は何年に公開されましたか？"}
+{"id": "Q175500_0", "source_language": "English", "target_language": "Japanese", "text": "What makes Banz Abbey a cultural heritage monument?", "prediction": "バンツ修道院が文化遺産に指定されている理由は何ですか？"}
+{"id": "Q175500_1", "source_language": "English", "target_language": "Japanese", "text": "Where is Banz Abbey located?", "prediction": "バンツ修道院はどこにありますか？"}
+{"id": "Q175500_2", "source_language": "English", "target_language": "Japanese", "text": "Is Banz Abbey a place of worship?", "prediction": "バンツ修道院は礼拝所ですか？"}
+{"id": "Q175565_0", "source_language": "English", "target_language": "Japanese", "text": "How many instruments are typically involved in performing the String Quartet No. 13?", "prediction": "弦楽四重奏第13番を演奏する際には、通常何本の楽器が用いられますか？"}
+{"id": "Q175565_1", "source_language": "English", "target_language": "Japanese", "text": "What type of musical composition is the String Quartet No. 13?", "prediction": "弦楽四重奏曲第13番はどのような種類の音楽作品ですか？"}
+{"id": "Q175565_2", "source_language": "English", "target_language": "Japanese", "text": "Can you name a famous performer or recording of the String Quartet No. 13?", "prediction": "弦楽四重奏曲第13番の有名な演奏者や録音を挙げられますか？"}
+{"id": "Q1757431_0", "source_language": "English", "target_language": "Japanese", "text": "What type of film is The Girl in the Red Velvet Swing?", "prediction": "『The Girl in the Red Velvet Swing』はどんなジャンルの映画ですか？"}
+{"id": "Q1757431_1", "source_language": "English", "target_language": "Japanese", "text": "What is the year of release for the movie The Girl in the Red Velvet Swing?", "prediction": "映画『The Girl in the Red Velvet Swing』の公開年は何年ですか？"}
+{"id": "Q1757431_2", "source_language": "English", "target_language": "Japanese", "text": "What is the main color emphasized in The Girl in the Red Velvet Swing?", "prediction": "『赤いベルベットのブランコの少女』で強調されている主な色は何ですか？"}
+{"id": "Q17592_0", "source_language": "English", "target_language": "Japanese", "text": "Can common ostrich meat be found in restaurants?", "prediction": "レストランでダチョウの肉は提供されていますか？"}
+{"id": "Q17592_1", "source_language": "English", "target_language": "Japanese", "text": "Are common ostriches commonly consumed as food?", "prediction": "コモンオーストリッチは一般的に食用にされていますか？"}
+{"id": "Q17592_2", "source_language": "English", "target_language": "Japanese", "text": "How is common ostrich prepared as a dish?", "prediction": "ダチョウは料理としてどのように調理されますか？"}
+{"id": "Q1760871_0", "source_language": "English", "target_language": "Japanese", "text": "Who is the composer of the Mass in C major?", "prediction": "ハ長調のミサ曲の作曲者は誰ですか？"}
+{"id": "Q1760871_1", "source_language": "English", "target_language": "Japanese", "text": "What year was Beethoven's Mass in C major composed?", "prediction": "ベートーヴェンのハ長調のミサ曲は何年に作曲されましたか？"}
+{"id": "Q1760871_2", "source_language": "English", "target_language": "Japanese", "text": "Which key is Beethoven's Mass in C major written in?", "prediction": "ベートーベンの『ハ長調のミサ』はどの調で書かれていますか？"}
+{"id": "Q1785955_0", "source_language": "English", "target_language": "Japanese", "text": "What instrument is the Ballade No. 2 in F major, Op. 38 composed for?", "prediction": "「バラード第2番 ヘ長調 作品38」はどの楽器のために作曲されましたか？"}
+{"id": "Q1785955_1", "source_language": "English", "target_language": "Japanese", "text": "What is the key of the Ballade No. 2 in F major, Op. 38?", "prediction": "バラード第2番（ヘ長調）作品38の調は何ですか？"}
+{"id": "Q1785955_2", "source_language": "English", "target_language": "Japanese", "text": "What is the opus number of the Ballade No. 2 in F major, Op. 38?", "prediction": "ヘ長調のバラード第2番（作品38）の作品番号は何番ですか？"}
+{"id": "Q178688_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief description of Mio, My Son?", "prediction": "『Mio, My Son』について簡潔に説明していただけますか？"}
+{"id": "Q178688_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of the book Mio, My Son?", "prediction": "『Mio, My Son』という本の著者は誰ですか？"}
+{"id": "Q178688_2", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of Mio, My Son?", "prediction": "『Mio, My Son』のジャンルは何ですか？"}
+{"id": "Q1792320_0", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the book On Murder Considered as one of the Fine Arts?", "prediction": "『On Murder Considered as one of the Fine Arts』という本のジャンルは何ですか？"}
+{"id": "Q1792320_1", "source_language": "English", "target_language": "Japanese", "text": "Who wrote the book On Murder Considered as one of the Fine Arts?", "prediction": "「美術の一分野として考察された殺人」という本は誰が書きましたか？"}
+{"id": "Q1792320_2", "source_language": "English", "target_language": "Japanese", "text": "In which year was On Murder Considered as one of the Fine Arts published?", "prediction": "「On Murder Considered as one of the Fine Arts」は何年に出版されましたか？"}
+{"id": "Q181291_0", "source_language": "English", "target_language": "Japanese", "text": "How do the Death Eaters show their loyalty to Lord Voldemort?", "prediction": "デスイーターはどのようにしてヴォルデモート卿への忠誠を示すのですか？"}
+{"id": "Q181291_1", "source_language": "English", "target_language": "Japanese", "text": "What is the role of the Death Eaters in the Harry Potter series?", "prediction": "ハリー・ポッターシリーズにおいてデスイーターが果たす役割は何ですか？"}
+{"id": "Q181291_2", "source_language": "English", "target_language": "Japanese", "text": "Who is the leader of the Death Eaters?", "prediction": "デスイーターのリーダーは誰ですか？"}
+{"id": "Q1816205_0", "source_language": "English", "target_language": "Japanese", "text": "When was The Thin Blue Line first aired on television?", "prediction": "「The Thin Blue Line」はテレビで初めていつ放送されましたか？"}
+{"id": "Q1816205_1", "source_language": "English", "target_language": "Japanese", "text": "Who are the main characters in The Thin Blue Line?", "prediction": "「The Thin Blue Line」の主な登場人物は誰ですか？"}
+{"id": "Q1816205_2", "source_language": "English", "target_language": "Japanese", "text": "How many seasons of The Thin Blue Line have been produced?", "prediction": "「The Thin Blue Line」は何シーズン制作されていますか？"}
+{"id": "Q18207593_0", "source_language": "English", "target_language": "Japanese", "text": "When was H₂O: Mermaid Adventures first released?", "prediction": "「H₂O: Mermaid Adventures」はいつ最初にリリースされましたか？"}
+{"id": "Q18207593_1", "source_language": "English", "target_language": "Japanese", "text": "How many seasons of H₂O: Mermaid Adventures are there?", "prediction": "『H₂O: Mermaid Adventures』は何シーズンありますか？"}
+{"id": "Q18207593_2", "source_language": "English", "target_language": "Japanese", "text": "Who are the main characters in H₂O: Mermaid Adventures?", "prediction": "H₂O: Mermaid Adventuresの主要な登場人物は誰ですか？"}
+{"id": "Q1896121_0", "source_language": "English", "target_language": "Japanese", "text": "What are the potential benefits of adopting zero-energy building standards?", "prediction": "ゼロエネルギー建築基準を採用することの潜在的な利点は何ですか？"}
+{"id": "Q1896121_1", "source_language": "English", "target_language": "Japanese", "text": "How can zero-energy buildings reduce energy consumption?", "prediction": "ゼロエネルギー建築はどのようにしてエネルギー消費を削減できますか？"}
+{"id": "Q1896121_2", "source_language": "English", "target_language": "Japanese", "text": "What are some examples of zero-energy building projects around the world?", "prediction": "世界中のゼロエネルギー建築プロジェクトの例にはどのようなものがありますか？"}
+{"id": "Q18989784_0", "source_language": "English", "target_language": "Japanese", "text": "What is the art style like in the Idol Incidents anime?", "prediction": "アニメ『Idol Incidents』のアートスタイルはどのようなものですか？"}
+{"id": "Q18989784_1", "source_language": "English", "target_language": "Japanese", "text": "How many episodes does the Idol Incidents anime series have?", "prediction": "アニメ『Idol Incidents』は全何話ありますか？"}
+{"id": "Q18989784_2", "source_language": "English", "target_language": "Japanese", "text": "Who are the main characters in the Idol Incidents manga?", "prediction": "『Idol Incidents』の漫画の主な登場人物は誰ですか？"}
+{"id": "Q191414_0", "source_language": "English", "target_language": "Japanese", "text": "What is the architectural style of Lenin's Mausoleum?", "prediction": "レーニン廟の建築様式は何ですか？"}
+{"id": "Q191414_1", "source_language": "English", "target_language": "Japanese", "text": "Where is Lenin's Mausoleum located?", "prediction": "レーニン廟はどこにありますか？"}
+{"id": "Q191414_2", "source_language": "English", "target_language": "Japanese", "text": "When was Lenin's Mausoleum built?", "prediction": "レーニン廟はいつ建てられましたか？"}
+{"id": "Q192258_0", "source_language": "English", "target_language": "Japanese", "text": "What is the subject matter of Quidditch Through the Ages?", "prediction": "『Quidditch Through the Ages』の主題は何ですか？"}
+{"id": "Q192258_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of Quidditch Through the Ages?", "prediction": "『クィディッチ・スルー・ザ・エイジズ』の著者は誰ですか？"}
+{"id": "Q192258_2", "source_language": "English", "target_language": "Japanese", "text": "When was Quidditch Through the Ages published?", "prediction": "「Quidditch Through the Ages」はいつ出版されましたか？"}
+{"id": "Q193584_0", "source_language": "English", "target_language": "Japanese", "text": "What are some departments within the Ministry of Magic in the Harry Potter series?", "prediction": "ハリー・ポッターシリーズにおける魔法省の部門にはどのようなものがありますか？"}
+{"id": "Q193584_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the head of the Ministry of Magic in the Harry Potter series?", "prediction": "ハリー・ポッターシリーズにおける魔法省の長官は誰ですか？"}
+{"id": "Q193584_2", "source_language": "English", "target_language": "Japanese", "text": "How is the Ministry of Magic structured in the Harry Potter series?", "prediction": "『ハリー・ポッター』シリーズにおける魔法省はどのように構成されていますか？"}
+{"id": "Q195359_0", "source_language": "English", "target_language": "Japanese", "text": "What city is Ukrainian Catholic University in?", "prediction": "ウクライナ・カトリック大学はどの都市にありますか？"}
+{"id": "Q195359_1", "source_language": "English", "target_language": "Japanese", "text": "What type of institution is Ukrainian Catholic University?", "prediction": "ウクライナ・カトリック大学はどのような種類の機関ですか？"}
+{"id": "Q195359_2", "source_language": "English", "target_language": "Japanese", "text": "Is Ukrainian Catholic University a place of worship?", "prediction": "ウクライナ・カトリック大学は礼拝の場ですか？"}
+{"id": "Q19794729_0", "source_language": "English", "target_language": "Japanese", "text": "How many episodes does All About My Mom have?", "prediction": "「All About My Mom」は何話ありますか？"}
+{"id": "Q19794729_1", "source_language": "English", "target_language": "Japanese", "text": "When was the TV series All About My Mom released?", "prediction": "テレビシリーズ『All About My Mom』はいつ放送開始されましたか？"}
+{"id": "Q19794729_2", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of All About My Mom?", "prediction": "『All About My Mom』のジャンルは何ですか？"}
+{"id": "Q1992713_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief overview of Guillermo Belio's career?", "prediction": "ギレルモ・ベリオの経歴を簡単に教えていただけますか？"}
+{"id": "Q1992713_1", "source_language": "English", "target_language": "Japanese", "text": "Where is Guillermo Belio from?", "prediction": "ギジェルモ・ベリオはどこの出身ですか？"}
+{"id": "Q1992713_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe Guillermo Belio's occupation?", "prediction": "ギジェルモ・ベリオの職業をどのように説明しますか？"}
+{"id": "Q199326_0", "source_language": "English", "target_language": "Japanese", "text": "Can an automobile auxiliary power outlet be used while the vehicle is turned off?", "prediction": "車のアクセサリー電源（補助電源）は、エンジンを切っているときでも使えますか？"}
+{"id": "Q199326_1", "source_language": "English", "target_language": "Japanese", "text": "How does an automobile auxiliary power outlet work?", "prediction": "車の補助電源ソケットはどのように機能しますか？"}
+{"id": "Q199326_2", "source_language": "English", "target_language": "Japanese", "text": "What type of accessories can be powered by an automobile auxiliary power outlet?", "prediction": "自動車の補助電源ソケットでどのような種類のアクセサリーに電源を供給できますか？"}
+{"id": "Q2011787_0", "source_language": "English", "target_language": "Japanese", "text": "Is the Nativity Convent a male or female monastery?", "prediction": "ナティビティ修道院は男子修道院ですか、それとも女子修道院ですか？"}
+{"id": "Q2011787_1", "source_language": "English", "target_language": "Japanese", "text": "What type of landmark is the Nativity Convent?", "prediction": "ナティビティ修道院はどのような種類の名所ですか？"}
+{"id": "Q2011787_2", "source_language": "English", "target_language": "Japanese", "text": "What is the Nativity Convent primarily used for?", "prediction": "ナティビティ修道院は主に何のために使われていますか？"}
+{"id": "Q207512_0", "source_language": "English", "target_language": "Japanese", "text": "Do you know when the current coat of arms of Nigeria was officially adopted?", "prediction": "ナイジェリアの現行の国章が正式に採用されたのはいつか知っていますか？"}
+{"id": "Q207512_1", "source_language": "English", "target_language": "Japanese", "text": "Can you describe the colors used on the coat of arms of Nigeria?", "prediction": "ナイジェリアの国章に使われている色を説明していただけますか？"}
+{"id": "Q207512_2", "source_language": "English", "target_language": "Japanese", "text": "What is the significance of the eagle found on the coat of arms of Nigeria?", "prediction": "ナイジェリアの国章に描かれている鷲の意義は何ですか？"}
+{"id": "Q2076491_0", "source_language": "English", "target_language": "Japanese", "text": "Which ancient city were the clay tablets with Hurrian songs excavated from?", "prediction": "フルリ語の歌が記された粘土板はどの古代都市から発掘されたのですか？"}
+{"id": "Q2076491_1", "source_language": "English", "target_language": "Japanese", "text": "Where were the Hurrian songs inscribed?", "prediction": "フルリ人の歌はどこに記されていましたか？"}
+{"id": "Q2076491_2", "source_language": "English", "target_language": "Japanese", "text": "How were the Hurrian songs written?", "prediction": "フルリ語の歌はどのように書かれていたのですか？"}
+{"id": "Q2086605_0", "source_language": "English", "target_language": "Japanese", "text": "What is the significance of the title Argonauts of the Western Pacific?", "prediction": "「Argonauts of the Western Pacific」という題名の意義は何ですか？"}
+{"id": "Q2086605_1", "source_language": "English", "target_language": "Japanese", "text": "What is the subject matter of the book Argonauts of the Western Pacific?", "prediction": "『Argonauts of the Western Pacific』という本の主題は何ですか？"}
+{"id": "Q2086605_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the genre of the book Argonauts of the Western Pacific?", "prediction": "「『Argonauts of the Western Pacific』という本のジャンルをどのように説明しますか？」"}
+{"id": "Q210451_0", "source_language": "English", "target_language": "Japanese", "text": "Which number does Symphony No. 2 hold in Beethoven's symphonic collection?", "prediction": "ベートーヴェンの交響曲の中で、交響曲第2番は何番目ですか？"}
+{"id": "Q210451_1", "source_language": "English", "target_language": "Japanese", "text": "What type of musical work is Symphony No. 2?", "prediction": "交響曲第2番はどのような種類の音楽作品ですか？"}
+{"id": "Q210451_2", "source_language": "English", "target_language": "Japanese", "text": "What is Symphony No. 2 known for?", "prediction": "交響曲第2番は何で知られていますか？"}
+{"id": "Q213019_0", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of The War of the Worlds?", "prediction": "「『宇宙戦争』のジャンルは何ですか？」"}
+{"id": "Q213019_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of The War of the Worlds?", "prediction": "「『宇宙戦争』の著者は誰ですか？」"}
+{"id": "Q213019_2", "source_language": "English", "target_language": "Japanese", "text": "When was The War of the Worlds published?", "prediction": "『宇宙戦争』はいつ出版されましたか？"}
+{"id": "Q216840_0", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the Piano Concerto No. 24 in C minor?", "prediction": "ピアノ協奏曲第24番ハ短調のジャンルは何ですか？"}
+{"id": "Q216840_1", "source_language": "English", "target_language": "Japanese", "text": "Who composed the Piano Concerto No. 24 in C minor?", "prediction": "ハ短調のピアノ協奏曲第24番を作曲したのは誰ですか？"}
+{"id": "Q216840_2", "source_language": "English", "target_language": "Japanese", "text": "Which famous composer created the Piano Concerto No. 24 in C minor?", "prediction": "ハ短調のピアノ協奏曲第24番を作曲した有名な作曲家は誰ですか？"}
+{"id": "Q2219678_0", "source_language": "English", "target_language": "Japanese", "text": "Is Mater and the Ghostlight a feature-length film?", "prediction": "『メーターとゴーストライト』は長編映画ですか？"}
+{"id": "Q2219678_1", "source_language": "English", "target_language": "Japanese", "text": "What year was Mater and the Ghostlight released?", "prediction": "「メーターとゴーストライト」は何年に公開されましたか？"}
+{"id": "Q2219678_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe Mater and the Ghostlight in one word?", "prediction": "メーターとゴーストライトを一言で表すと何ですか？"}
+{"id": "Q223528_0", "source_language": "English", "target_language": "Japanese", "text": "Which composer wrote the Symphony No. 3?", "prediction": "交響曲第3番を作曲したのは誰ですか？"}
+{"id": "Q223528_1", "source_language": "English", "target_language": "Japanese", "text": "Who composed Symphony No. 3?", "prediction": "交響曲第3番を作曲したのは誰ですか？"}
+{"id": "Q223528_2", "source_language": "English", "target_language": "Japanese", "text": "What is Sergei Rachmaninoff's Symphony No. 3?", "prediction": "セルゲイ・ラフマニノフの交響曲第3番とは何ですか？"}
+{"id": "Q226552_0", "source_language": "English", "target_language": "Japanese", "text": "How many movements are there in Symphony No. 35?", "prediction": "交響曲第35番は楽章がいくつありますか？"}
+{"id": "Q226552_1", "source_language": "English", "target_language": "Japanese", "text": "Who composed Symphony No. 35?", "prediction": "交響曲第35番を作曲したのは誰ですか？"}
+{"id": "Q226552_2", "source_language": "English", "target_language": "Japanese", "text": "What is the significance of Symphony No. 35 in Mozart's repertoire?", "prediction": "モーツァルトのレパートリーにおける交響曲第35番の意義は何ですか？"}
+{"id": "Q226936_0", "source_language": "English", "target_language": "Japanese", "text": "How many movements are there in Symphony No. 36?", "prediction": "交響曲第36番は何楽章ありますか？"}
+{"id": "Q226936_1", "source_language": "English", "target_language": "Japanese", "text": "Who composed Symphony No. 36?", "prediction": "交響曲第36番を作曲したのは誰ですか？"}
+{"id": "Q226936_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe Symphony No. 36?", "prediction": "交響曲第36番をどのように表現しますか？"}
+{"id": "Q2269754_0", "source_language": "English", "target_language": "Japanese", "text": "Who are the main actors in The Black Rose?", "prediction": "『The Black Rose』の主要キャストは誰ですか？"}
+{"id": "Q2269754_1", "source_language": "English", "target_language": "Japanese", "text": "When was The Black Rose released?", "prediction": "「The Black Rose」はいつ発売されましたか？"}
+{"id": "Q2269754_2", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the film The Black Rose?", "prediction": "映画『The Black Rose』のジャンルは何ですか？"}
+{"id": "Q2271910_0", "source_language": "English", "target_language": "Japanese", "text": "What is the significance of the Alexander-Svirsky Monastery?", "prediction": "アレクサンドル・スヴィルスキー修道院の意義は何ですか？"}
+{"id": "Q2271910_1", "source_language": "English", "target_language": "Japanese", "text": "Where is the Alexander-Svirsky Monastery located?", "prediction": "アレクサンドル・スヴィルスキー修道院はどこにありますか？"}
+{"id": "Q2271910_2", "source_language": "English", "target_language": "Japanese", "text": "What type of place is the Alexander-Svirsky Monastery?", "prediction": "アレクサンドル・スヴィルスキー修道院はどのような場所ですか？"}
+{"id": "Q2278469_0", "source_language": "English", "target_language": "Japanese", "text": "Where is the setting of the film Dead of Winter?", "prediction": "映画『Dead of Winter』の舞台はどこですか？"}
+{"id": "Q2278469_1", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the movie Dead of Winter?", "prediction": "映画『Dead of Winter』のジャンルは何ですか？"}
+{"id": "Q2278469_2", "source_language": "English", "target_language": "Japanese", "text": "When was the movie Dead of Winter released?", "prediction": "映画『Dead of Winter』はいつ公開されましたか？"}
+{"id": "Q229189_0", "source_language": "English", "target_language": "Japanese", "text": "In what country was Joan I of Navarre queen consort?", "prediction": "ナバラ女王ジャンヌ1世はどの国の王妃でしたか？"}
+{"id": "Q229189_1", "source_language": "English", "target_language": "Japanese", "text": "What roles did Joan I of Navarre hold?", "prediction": "ナバラのジャンヌ1世はどのような役割を果たしましたか？"}
+{"id": "Q2293299_0", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the style of the Italian Concerto?", "prediction": "イタリア協奏曲の様式をどのように説明しますか。"}
+{"id": "Q2293299_1", "source_language": "English", "target_language": "Japanese", "text": "Who composed the Italian Concerto?", "prediction": "「『イタリア協奏曲』を作曲したのは誰ですか？」"}
+{"id": "Q2293299_2", "source_language": "English", "target_language": "Japanese", "text": "Which musical instrument is used in the Italian Concerto?", "prediction": "「イタリア協奏曲」ではどの楽器が使われていますか？"}
+{"id": "Q230787_0", "source_language": "English", "target_language": "Japanese", "text": "When was the Piano Concerto No. 4 first performed?", "prediction": "ピアノ協奏曲第4番はいつ初演されましたか？"}
+{"id": "Q230787_1", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the Piano Concerto No. 4?", "prediction": "ピアノ協奏曲第4番のジャンルは何ですか？"}
+{"id": "Q230787_2", "source_language": "English", "target_language": "Japanese", "text": "How many movements are there in the Piano Concerto No. 4?", "prediction": "ピアノ協奏曲第4番には楽章がいくつありますか？"}
+{"id": "Q231145_0", "source_language": "English", "target_language": "Japanese", "text": "Why is Margaret of Anjou known for her influential role in the Wars of the Roses?", "prediction": "マーガレット・オブ・アンジューは、なぜ薔薇戦争で影響力のある役割で知られているのですか？"}
+{"id": "Q231145_1", "source_language": "English", "target_language": "Japanese", "text": "When was Margaret of Anjou born and when did she pass away?", "prediction": "アンジューのマーガレットはいつ生まれ、いつ亡くなりましたか？"}
+{"id": "Q231145_2", "source_language": "English", "target_language": "Japanese", "text": "Where was Margaret of Anjou from originally and where did she marry into English royalty?", "prediction": "アンジューのマーガレットは元々どこの出身で、イングランド王室のどこに嫁いだのですか？"}
+{"id": "Q232170_0", "source_language": "English", "target_language": "Japanese", "text": "Who are the lead actors in Two for the Road?", "prediction": "『Two for the Road』の主演は誰ですか？"}
+{"id": "Q232170_1", "source_language": "English", "target_language": "Japanese", "text": "What year was the movie Two for the Road released?", "prediction": "映画『Two for the Road』は何年に公開されましたか？"}
+{"id": "Q232170_2", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the film Two for the Road?", "prediction": "映画『Two for the Road』のジャンルは何ですか？"}
+{"id": "Q2341640_0", "source_language": "English", "target_language": "Japanese", "text": "In which city is the Corleone family based?", "prediction": "コルレオーネ一家はどの都市を拠点にしていますか？"}
+{"id": "Q2341640_1", "source_language": "English", "target_language": "Japanese", "text": "What is the famous phrase associated with the Corleone family?", "prediction": "コルレオーネ一家にまつわる有名なフレーズは何ですか？"}
+{"id": "Q2341640_2", "source_language": "English", "target_language": "Japanese", "text": "What is the primary business of the Corleone family?", "prediction": "コルレオーネ一家の主な商売は何ですか？"}
+{"id": "Q2444377_0", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the Smolenskoye Orthodox Cemetery in Saint Petersburg?", "prediction": "サンクトペテルブルクにあるスモレンスコエ正教墓地をどのように説明しますか？"}
+{"id": "Q2444377_1", "source_language": "English", "target_language": "Japanese", "text": "Where is the Smolenskoye Orthodox Cemetery located in Russia?", "prediction": "スモレンスコエ正教会墓地はロシアのどこにありますか？"}
+{"id": "Q2444377_2", "source_language": "English", "target_language": "Japanese", "text": "What type of landmark is the Smolenskoye Orthodox Cemetery in Saint Petersburg?", "prediction": "サンクトペテルブルクにあるスモレンスコエ正教墓地はどのような種類のランドマークですか？"}
+{"id": "Q246464_0", "source_language": "English", "target_language": "Japanese", "text": "When was Symphony No. 6 composed?", "prediction": "交響曲第6番はいつ作曲されましたか？"}
+{"id": "Q246464_1", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of Symphony No. 6?", "prediction": "交響曲第6番のジャンルは何ですか？"}
+{"id": "Q246464_2", "source_language": "English", "target_language": "Japanese", "text": "How many movements are in Symphony No. 6?", "prediction": "交響曲第6番は何楽章ありますか？"}
+{"id": "Q2478988_0", "source_language": "English", "target_language": "Japanese", "text": "Can Mole Man see in the dark?", "prediction": "モールマンは暗闇でも見えるの？"}
+{"id": "Q2478988_1", "source_language": "English", "target_language": "Japanese", "text": "What are some of Mole Man's main abilities and powers?", "prediction": "モールマンの主な能力やパワーにはどのようなものがありますか？"}
+{"id": "Q2478988_2", "source_language": "English", "target_language": "Japanese", "text": "What is Mole Man's real name in the Marvel Comics universe?", "prediction": "マーベル・コミックの世界におけるモールマンの本名は何ですか？"}
+{"id": "Q24912874_0", "source_language": "English", "target_language": "Japanese", "text": "In which country can you find the Alamgir Mosque?", "prediction": "アラムギル・モスクはどの国にありますか？"}
+{"id": "Q24912874_1", "source_language": "English", "target_language": "Japanese", "text": "What type of place is the Alamgir Mosque?", "prediction": "アラムギル・モスクはどのような場所ですか？"}
+{"id": "Q24912874_2", "source_language": "English", "target_language": "Japanese", "text": "Where is the Alamgir Mosque situated?", "prediction": "アラムギール・モスクはどこにありますか？"}
+{"id": "Q24964550_0", "source_language": "English", "target_language": "Japanese", "text": "How does the artwork at the Nyamata Genocide Memorial Centre engage visitors emotionally and intellectually?", "prediction": "ニャマタ虐殺記念センターの作品は、どのようにして来館者の感情と知性に訴えかけますか？"}
+{"id": "Q24964550_1", "source_language": "English", "target_language": "Japanese", "text": "How does the Nyamata Genocide Memorial Centre contribute to preserving the memory of the genocide through its artistic displays?", "prediction": "ニャマタ虐殺記念館は、その芸術展示を通じてどのように虐殺の記憶の保存に寄与していますか？"}
+{"id": "Q24964550_2", "source_language": "English", "target_language": "Japanese", "text": "What are some of the prominent artistic features found within the Nyamata Genocide Memorial Centre?", "prediction": "ニャマタ虐殺記念館の内部で見られる代表的な芸術的特徴にはどのようなものがありますか？"}
+{"id": "Q255711_0", "source_language": "English", "target_language": "Japanese", "text": "When was Wizard's First Rule published?", "prediction": "『ウィザードの第一法則』はいつ出版されましたか？"}
+{"id": "Q255711_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of Wizard's First Rule?", "prediction": "『Wizard's First Rule』の著者は誰ですか？"}
+{"id": "Q255711_2", "source_language": "English", "target_language": "Japanese", "text": "What type of work is Wizard's First Rule classified as?", "prediction": "『Wizard's First Rule』はどのような種類の作品に分類されますか？"}
+{"id": "Q2562528_0", "source_language": "English", "target_language": "Japanese", "text": "Who was Prince Friedrich of Hesse and by Rhine?", "prediction": "ヘッセン・バイ・ラインのフリードリヒ王子とは誰でしたか？"}
+{"id": "Q2562794_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief summary of the novel Our Lady of the Flowers by Jean Genet?", "prediction": "ジャン・ジュネの小説『Our Lady of the Flowers』の簡潔な要約を教えていただけますか？"}
+{"id": "Q2562794_1", "source_language": "English", "target_language": "Japanese", "text": "What is the subject matter of Our Lady of the Flowers?", "prediction": "『Our Lady of the Flowers』の主題は何ですか？"}
+{"id": "Q2562794_2", "source_language": "English", "target_language": "Japanese", "text": "How does the artwork Our Lady of the Flowers by Jean Genet contribute to the overall understanding of the novel?", "prediction": "ジャン・ジュネによる『花の聖母』は、小説全体の理解にどのように貢献していますか？"}
+{"id": "Q2564352_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief description of Evesham Abbey?", "prediction": "エヴェシャム修道院について簡潔な説明をしていただけますか？"}
+{"id": "Q2564352_1", "source_language": "English", "target_language": "Japanese", "text": "Where is Evesham Abbey located?", "prediction": "エヴェシャム修道院はどこにありますか？"}
+{"id": "Q2564352_2", "source_language": "English", "target_language": "Japanese", "text": "What type of place is Evesham Abbey?", "prediction": "エヴェシャム修道院はどのような場所ですか？"}
+{"id": "Q257866_0", "source_language": "English", "target_language": "Japanese", "text": "How did Grauballe Man die?", "prediction": "グラウバレ・マンはどうやって死んだのですか？"}
+{"id": "Q257866_1", "source_language": "English", "target_language": "Japanese", "text": "What is the approximate age of the Grauballe Man?", "prediction": "グラウバレ人の推定年齢はどのくらいですか？"}
+{"id": "Q257866_2", "source_language": "English", "target_language": "Japanese", "text": "Where was Grauballe Man found?", "prediction": "グラウバレ人はどこで発見されましたか？"}
+{"id": "Q2589734_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide any additional information about George Maximilianovich, 6th Duke of Leuchtenberg?", "prediction": "ジョージ・マクシミリアノヴィチ（ライヒテンベルク第6代公爵）について、何か追加の情報を提供していただけますか？"}
+{"id": "Q2589734_1", "source_language": "English", "target_language": "Japanese", "text": "Who was George Maximilianovich, 6th Duke of Leuchtenberg?", "prediction": "ジョージ・マクシミリアノヴィチ（第6代レヒテンベルク公）とは誰ですか？"}
+{"id": "Q259971_0", "source_language": "English", "target_language": "Japanese", "text": "What kind of place is Andechs Abbey?", "prediction": "アンデクス修道院はどんな場所ですか？"}
+{"id": "Q259971_1", "source_language": "English", "target_language": "Japanese", "text": "How old is Andechs Abbey?", "prediction": "アンデクス修道院はどのくらい古いですか？"}
+{"id": "Q259971_2", "source_language": "English", "target_language": "Japanese", "text": "Where is Andechs Abbey located?", "prediction": "アンデクス修道院はどこにありますか？"}
+{"id": "Q2608654_0", "source_language": "English", "target_language": "Japanese", "text": "Who are the main actors in Butterflies Are Free?", "prediction": "『Butterflies Are Free』の主な出演者は誰ですか？"}
+{"id": "Q2608654_1", "source_language": "English", "target_language": "Japanese", "text": "In what year was the film Butterflies Are Free released?", "prediction": "映画『Butterflies Are Free』は何年に公開されましたか？"}
+{"id": "Q2608654_2", "source_language": "English", "target_language": "Japanese", "text": "What is the subject of the movie Butterflies Are Free?", "prediction": "映画『Butterflies Are Free』の主題は何ですか？"}
+{"id": "Q26098_0", "source_language": "English", "target_language": "Japanese", "text": "How does the Lonely Mountain impact the surrounding landscapes and regions?", "prediction": "孤独の山は周辺の景観や地域にどのような影響を与えていますか？"}
+{"id": "Q26098_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the most famous inhabitant of the Lonely Mountain?", "prediction": "孤独の山の最も有名な住人は誰ですか？"}
+{"id": "Q26098_2", "source_language": "English", "target_language": "Japanese", "text": "What is the significance of the Lonely Mountain in the storyline?", "prediction": "物語におけるロンリー・マウンテンの重要性は何ですか？"}
+{"id": "Q2618766_0", "source_language": "English", "target_language": "Japanese", "text": "Is the Catholic Church of St. Catherine in Russia open to visitors?", "prediction": "ロシアの聖カタリナのカトリック教会は訪問者に公開されていますか？"}
+{"id": "Q2618766_1", "source_language": "English", "target_language": "Japanese", "text": "What architectural style is the Catholic Church of St. Catherine in Russia built in?", "prediction": "ロシアにある聖カタリナ（カトリック）教会はどの建築様式で建てられていますか？"}
+{"id": "Q2618766_2", "source_language": "English", "target_language": "Japanese", "text": "How many people can the Catholic Church of St. Catherine in Russia accommodate?", "prediction": "ロシアにある聖カタリナのカトリック教会は何人収容できますか？"}
+{"id": "Q2704717_0", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of The Hawks and the Sparrows?", "prediction": "「The Hawks and the Sparrows」のジャンルは何ですか？"}
+{"id": "Q2704717_1", "source_language": "English", "target_language": "Japanese", "text": "Who directed The Hawks and the Sparrows?", "prediction": "『The Hawks and the Sparrows』の監督は誰ですか？"}
+{"id": "Q2704717_2", "source_language": "English", "target_language": "Japanese", "text": "When was The Hawks and the Sparrows released?", "prediction": "『The Hawks and the Sparrows』はいつ公開されましたか？"}
+{"id": "Q2707472_0", "source_language": "English", "target_language": "Japanese", "text": "In which country was the Super Friends TV series produced?", "prediction": "『スーパーフレンズ』のテレビシリーズはどの国で制作されましたか？"}
+{"id": "Q2707472_1", "source_language": "English", "target_language": "Japanese", "text": "How many seasons did the Super Friends TV series run for?", "prediction": "テレビシリーズ『スーパー・フレンズ』は何シーズン放送されましたか？"}
+{"id": "Q2707472_2", "source_language": "English", "target_language": "Japanese", "text": "When did the Super Friends TV series first premiere?", "prediction": "テレビシリーズ『スーパーフレンズ』はいつ初放送されましたか？"}
+{"id": "Q271474_0", "source_language": "English", "target_language": "Japanese", "text": "Why did Joseph of Arimathea offer his own prepared tomb for Jesus' burial?", "prediction": "なぜアリマタヤのヨセフは自分の用意した墓をイエスの埋葬に提供したのですか？"}
+{"id": "Q271474_1", "source_language": "English", "target_language": "Japanese", "text": "What role did Joseph of Arimathea play in the burial of Jesus?", "prediction": "アリマタヤのヨセフはイエスの埋葬においてどのような役割を果たしましたか？"}
+{"id": "Q271474_2", "source_language": "English", "target_language": "Japanese", "text": "Where was the tomb that Joseph of Arimathea donated for Jesus' burial located?", "prediction": "イエスの埋葬のためにアリマタヤのヨセフが提供した墓はどこにありましたか？"}
+{"id": "Q272781_0", "source_language": "English", "target_language": "Japanese", "text": "What is the historical significance of the Jerónimos Monastery?", "prediction": "ジェロニモス修道院の歴史的意義は何ですか？"}
+{"id": "Q272781_1", "source_language": "English", "target_language": "Japanese", "text": "What type of building is the Jerónimos Monastery?", "prediction": "ジェロニモス修道院はどのような建物ですか？"}
+{"id": "Q272781_2", "source_language": "English", "target_language": "Japanese", "text": "Where is the Jerónimos Monastery situated within the Lisbon District?", "prediction": "ジェロニモス修道院はリスボン地区のどこに位置していますか？"}
+{"id": "Q278998_0", "source_language": "English", "target_language": "Japanese", "text": "What genre does The Judgment by Franz Kafka fall under?", "prediction": "フランツ・カフカの『The Judgment』はどのジャンルに分類されますか？"}
+{"id": "Q278998_1", "source_language": "English", "target_language": "Japanese", "text": "How long is The Judgment by Franz Kafka?", "prediction": "フランツ・カフカの「The Judgment」はどのくらいの長さですか？"}
+{"id": "Q278998_2", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of the short story The Judgment?", "prediction": "短編小説『The Judgment』の作者は誰ですか？"}
+{"id": "Q282694_0", "source_language": "English", "target_language": "Japanese", "text": "Can sea salt be used as a substitute for regular salt in recipes?", "prediction": "レシピで海塩を普通の塩の代わりに使えますか？"}
+{"id": "Q282694_1", "source_language": "English", "target_language": "Japanese", "text": "How is sea salt made?", "prediction": "海塩はどのように作られるのですか？"}
+{"id": "Q282694_2", "source_language": "English", "target_language": "Japanese", "text": "What are some benefits of using sea salt?", "prediction": "海塩を使うことの利点にはどのようなものがありますか？"}
+{"id": "Q289175_0", "source_language": "English", "target_language": "Japanese", "text": "What architectural style is the Temple of the Tooth built in?", "prediction": "仏歯寺はどの建築様式で建てられていますか？"}
+{"id": "Q289175_1", "source_language": "English", "target_language": "Japanese", "text": "What is the significance of the Temple of the Tooth in Buddhism?", "prediction": "仏教における仏歯寺の意義は何ですか？"}
+{"id": "Q289175_2", "source_language": "English", "target_language": "Japanese", "text": "Can visitors see the tooth relic at the Temple of the Tooth?", "prediction": "仏歯寺で参拝者は仏歯を見ることができますか？"}
+{"id": "Q290918_0", "source_language": "English", "target_language": "Japanese", "text": "In which church is The Last Supper fresco located?", "prediction": "「最後の晩餐」のフレスコ画はどの教会にありますか？"}
+{"id": "Q290918_1", "source_language": "English", "target_language": "Japanese", "text": "Who created The Last Supper artwork?", "prediction": "『最後の晩餐』の作者は誰ですか？"}
+{"id": "Q290918_2", "source_language": "English", "target_language": "Japanese", "text": "What type of artwork is The Last Supper?", "prediction": "「最後の晩餐」はどのような種類の美術作品ですか？"}
+{"id": "Q2915385_0", "source_language": "English", "target_language": "Japanese", "text": "Can you name one member of the Glass family?", "prediction": "グラス家のメンバーを一人挙げられますか？"}
+{"id": "Q2915385_1", "source_language": "English", "target_language": "Japanese", "text": "Which American writer created the Glass family?", "prediction": "どのアメリカの作家がグラス一家を創作しましたか？"}
+{"id": "Q2915385_2", "source_language": "English", "target_language": "Japanese", "text": "In what kind of literature can you find the fictional Glass family?", "prediction": "架空のグラス一家はどのような文学作品に登場しますか？"}
+{"id": "Q301342_0", "source_language": "English", "target_language": "Japanese", "text": "Is A Season in Hell considered a poem or prose?", "prediction": "『A Season in Hell』は詩とみなされますか、それとも散文ですか？"}
+{"id": "Q301342_1", "source_language": "English", "target_language": "Japanese", "text": "What type of literary work is A Season in Hell?", "prediction": "「A Season in Hell」はどのような文学作品ですか？"}
+{"id": "Q301342_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe A Season in Hell in a few words?", "prediction": "『A Season in Hell』を数語でどう表現しますか？"}
+{"id": "Q30337352_0", "source_language": "English", "target_language": "Japanese", "text": "What type of artwork is The Obelisk Gate?", "prediction": "「The Obelisk Gate」はどのような種類の芸術作品ですか？"}
+{"id": "Q30337352_1", "source_language": "English", "target_language": "Japanese", "text": "What is the subject of the artwork The Obelisk Gate?", "prediction": "「The Obelisk Gate」という作品の主題は何ですか？"}
+{"id": "Q30337352_2", "source_language": "English", "target_language": "Japanese", "text": "When was The Obelisk Gate released?", "prediction": "「The Obelisk Gate」はいつ発売されましたか？"}
+{"id": "Q3038387_0", "source_language": "English", "target_language": "Japanese", "text": "Are the Elders of the Universe considered heroes or villains in the Marvel Comics?", "prediction": "マーベル・コミックスに登場する「宇宙の長老」は、英雄と見なされますか、それとも悪役と見なされますか？"}
+{"id": "Q3038387_1", "source_language": "English", "target_language": "Japanese", "text": "How many Elders of the Universe are there in total?", "prediction": "宇宙の長老は全部で何人いますか？"}
+{"id": "Q3038387_2", "source_language": "English", "target_language": "Japanese", "text": "What superhuman abilities do the Elders of the Universe possess?", "prediction": "宇宙の長老たちはどんな超人的能力を持っていますか？"}
+{"id": "Q3094709_0", "source_language": "English", "target_language": "Japanese", "text": "How long can bánh tráng be stored?", "prediction": "バイン・チャン（ライスペーパー）はどのくらい保存できますか？"}
+{"id": "Q3094709_1", "source_language": "English", "target_language": "Japanese", "text": "What are some common uses for bánh tráng?", "prediction": "bánh trángの一般的な使い方にはどんなものがありますか？"}
+{"id": "Q3094709_2", "source_language": "English", "target_language": "Japanese", "text": "Can bánh tráng be eaten as is or does it need to be cooked?", "prediction": "bánh tráng（ライスペーパー）はそのまま食べられますか、それとも調理する必要がありますか？"}
+{"id": "Q3095180_0", "source_language": "English", "target_language": "Japanese", "text": "How long has Shiramizu Amidadō been a place of worship?", "prediction": "白水阿弥陀堂はいつから礼拝の場になっていますか？"}
+{"id": "Q3095180_1", "source_language": "English", "target_language": "Japanese", "text": "What type of place is Shiramizu Amidadō?", "prediction": "白水阿弥陀堂はどのような場所ですか？"}
+{"id": "Q3095180_2", "source_language": "English", "target_language": "Japanese", "text": "Who is the founder of Shiramizu Amidadō?", "prediction": "白水阿弥陀堂の創建者は誰ですか？"}
+{"id": "Q31053_0", "source_language": "English", "target_language": "Japanese", "text": "How does Ivan the Fool typically navigate challenges or solve problems?", "prediction": "愚か者イワンは通常どのように困難に対処し、問題を解決しますか？"}
+{"id": "Q31053_1", "source_language": "English", "target_language": "Japanese", "text": "What are some key characteristics that define Ivan the Fool?", "prediction": "『愚か者イワン』を特徴づける主な点は何ですか？"}
+{"id": "Q31053_2", "source_language": "English", "target_language": "Japanese", "text": "Can you share a popular story or folktale that features Ivan the Fool?", "prediction": "イワン・ザ・フールが登場する有名な話や民話を教えてくれますか？"}
+{"id": "Q3115759_0", "source_language": "English", "target_language": "Japanese", "text": "Are there any notable features or decorations inside the Central Mosque of Lisbon?", "prediction": "リスボン中央モスクの内部には、特筆すべき特徴や装飾がありますか？"}
+{"id": "Q3115759_1", "source_language": "English", "target_language": "Japanese", "text": "What is the purpose of the Central Mosque of Lisbon?", "prediction": "リスボン中央モスクの目的は何ですか？"}
+{"id": "Q3115759_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the architecture of the Central Mosque of Lisbon?", "prediction": "リスボン中央モスクの建築はどのように説明しますか？"}
+{"id": "Q312314_0", "source_language": "English", "target_language": "Japanese", "text": "How did Bruno of Cologne's teachings and beliefs influence the Carthusian Order?", "prediction": "ケルンのブルーノの教えと信念は、カルテジアン修道会にどのような影響を与えましたか？"}
+{"id": "Q312314_1", "source_language": "English", "target_language": "Japanese", "text": "When did Bruno of Cologne found the Carthusian Order?", "prediction": "ケルンのブルーノはいつカルトジオ会を創設しましたか？"}
+{"id": "Q312314_2", "source_language": "English", "target_language": "Japanese", "text": "Where was Bruno of Cologne born and raised?", "prediction": "ケルンのブルーノはどこで生まれ育ちましたか？"}
+{"id": "Q3129699_0", "source_language": "English", "target_language": "Japanese", "text": "Who created The Mighty Hercules TV series?", "prediction": "テレビシリーズ『The Mighty Hercules』は誰が制作しましたか？"}
+{"id": "Q3129699_1", "source_language": "English", "target_language": "Japanese", "text": "How many seasons did The Mighty Hercules TV series have?", "prediction": "テレビシリーズ『The Mighty Hercules』は何シーズンありましたか？"}
+{"id": "Q3129699_2", "source_language": "English", "target_language": "Japanese", "text": "Can you name the main character in The Mighty Hercules TV series?", "prediction": "テレビシリーズ『The Mighty Hercules』の主人公の名前を挙げられますか？"}
+{"id": "Q316398_0", "source_language": "English", "target_language": "Japanese", "text": "What is one notable event that happened during Haakon II of Norway's reign?", "prediction": "ノルウェーのハーコン2世の治世中に起こった注目すべき出来事の一つは何ですか？"}
+{"id": "Q316398_1", "source_language": "English", "target_language": "Japanese", "text": "When did Haakon II of Norway reign as king?", "prediction": "ノルウェーのハーコン2世はいつ王として在位していましたか？"}
+{"id": "Q316398_2", "source_language": "English", "target_language": "Japanese", "text": "Who was Haakon II of Norway's predecessor?", "prediction": "ノルウェーのハーコン2世の前任者は誰ですか？"}
+{"id": "Q3181324_0", "source_language": "English", "target_language": "Japanese", "text": "Can Nguyen Toon fly?", "prediction": "グエン・トゥーンは飛べますか？"}
+{"id": "Q3181324_1", "source_language": "English", "target_language": "Japanese", "text": "What is Nguyen Toon known for?", "prediction": "Nguyen Toonはどんなことで知られていますか？"}
+{"id": "Q3181324_2", "source_language": "English", "target_language": "Japanese", "text": "Is Nguyen Toon a real person or a fictional character?", "prediction": "Nguyen Toonは実在の人物ですか、それとも架空の人物ですか？"}
+{"id": "Q319202_0", "source_language": "English", "target_language": "Japanese", "text": "What genre does The Adventures of Three Englishmen and Three Russians in South Africa belong to?", "prediction": "『南アフリカにおける三人のイギリス人と三人のロシア人の冒険』はどのジャンルに属しますか？"}
+{"id": "Q319202_1", "source_language": "English", "target_language": "Japanese", "text": "Who are the main characters in The Adventures of Three Englishmen and Three Russians in South Africa?", "prediction": "『南アフリカでの三人のイギリス人と三人のロシア人の冒険』の主な登場人物は誰ですか？"}
+{"id": "Q3209683_0", "source_language": "English", "target_language": "Japanese", "text": "Is The Big Time a famous novel?", "prediction": "「The Big Time」は有名な小説ですか？"}
+{"id": "Q3209683_1", "source_language": "English", "target_language": "Japanese", "text": "What kind of artwork is The Big Time?", "prediction": "「The Big Time」はどんな作品ですか？"}
+{"id": "Q3209683_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe The Big Time in one word?", "prediction": "『The Big Time』を一言でどう表現しますか？"}
+{"id": "Q3273274_0", "source_language": "English", "target_language": "Japanese", "text": "Can Dry Bones be defeated, or does it always come back to life?", "prediction": "ドライボーンズは倒せるのか、それともいつも復活するのか？"}
+{"id": "Q3273274_1", "source_language": "English", "target_language": "Japanese", "text": "How does Dry Bones behave differently from other enemies in the Mario games?", "prediction": "マリオシリーズに登場するドライボーンズは、他の敵と比べてどのように挙動が異なりますか？"}
+{"id": "Q3273274_2", "source_language": "English", "target_language": "Japanese", "text": "What are some of the abilities or attacks that Dry Bones possesses?", "prediction": "ドライボーンズが持つ能力や攻撃にはどのようなものがありますか？"}
+{"id": "Q3276037_0", "source_language": "English", "target_language": "Japanese", "text": "What are some common characteristics or skills of a successful color commentator?", "prediction": "成功するカラーコメンテーターに共通する特徴やスキルにはどのようなものがありますか？"}
+{"id": "Q3276037_1", "source_language": "English", "target_language": "Japanese", "text": "How does a color commentator enhance the viewer's understanding of the game?", "prediction": "カラーコメンテーターはどのようにして視聴者の試合理解を深めるのですか？"}
+{"id": "Q3276037_2", "source_language": "English", "target_language": "Japanese", "text": "Who typically hires a color commentator for sports broadcasts?", "prediction": "スポーツ放送の解説者は通常誰が雇いますか？"}
+{"id": "Q32989_0", "source_language": "English", "target_language": "Japanese", "text": "Which religious order is associated with Bec Abbey?", "prediction": "ベック修道院はどの修道会に属していますか？"}
+{"id": "Q32989_1", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the architectural style of Bec Abbey?", "prediction": "ベック修道院の建築様式をどのように説明しますか？"}
+{"id": "Q32989_2", "source_language": "English", "target_language": "Japanese", "text": "Who founded Bec Abbey?", "prediction": "ベック修道院を創設したのは誰ですか？"}
+{"id": "Q3310583_0", "source_language": "English", "target_language": "Japanese", "text": "Which celebrity chef is known for their fusion cuisine?", "prediction": "どの有名シェフがフュージョン料理で知られていますか？"}
+{"id": "Q3310583_1", "source_language": "English", "target_language": "Japanese", "text": "Which celebrity chef has the most Michelin stars?", "prediction": "ミシュランの星を最も多く持っている有名シェフは誰ですか？"}
+{"id": "Q3310583_2", "source_language": "English", "target_language": "Japanese", "text": "What is a popular TV show hosted by a celebrity chef?", "prediction": "有名なシェフが司会を務める人気のテレビ番組は何ですか？"}
+{"id": "Q334051_0", "source_language": "English", "target_language": "Japanese", "text": "What is the architectural style of the Abbey of Monte Cassino?", "prediction": "モンテ・カッシーノ修道院の建築様式は何ですか？"}
+{"id": "Q334051_1", "source_language": "English", "target_language": "Japanese", "text": "How old is the Abbey of Monte Cassino?", "prediction": "モンテカッシーノ修道院は何年の歴史がありますか？"}
+{"id": "Q334051_2", "source_language": "English", "target_language": "Japanese", "text": "Who founded the Abbey of Monte Cassino?", "prediction": "モンテ・カッシーノ修道院を創立したのは誰ですか？"}
+{"id": "Q3395987_0", "source_language": "English", "target_language": "Japanese", "text": "Can you suggest some tips for choosing the best cooking apples at the grocery store?", "prediction": "スーパーで調理用のリンゴを選ぶときのコツをいくつか教えていただけますか？"}
+{"id": "Q3395987_1", "source_language": "English", "target_language": "Japanese", "text": "What are some popular dishes or recipes that use cooking apples?", "prediction": "料理用のリンゴを使った人気の料理やレシピにはどのようなものがありますか？"}
+{"id": "Q3395987_2", "source_language": "English", "target_language": "Japanese", "text": "Are cooking apples typically sweeter or more tart compared to eating apples?", "prediction": "料理用のリンゴは、食用のリンゴと比べて一般的に甘いですか、それともより酸っぱいですか？"}
+{"id": "Q34562_0", "source_language": "English", "target_language": "Japanese", "text": "Can visitors enter and explore the Cathedral of La Laguna?", "prediction": "一般の人はラ・ラグーナ大聖堂に入って見学できますか？"}
+{"id": "Q34562_1", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the significance of the Cathedral of La Laguna?", "prediction": "ラ・ラグナ大聖堂の意義をどのように説明しますか？"}
+{"id": "Q34562_2", "source_language": "English", "target_language": "Japanese", "text": "Who is the artist or architect behind the Cathedral of La Laguna?", "prediction": "ラ・ラグーナ大聖堂を手がけた芸術家または建築家は誰ですか？"}
+{"id": "Q3522509_0", "source_language": "English", "target_language": "Japanese", "text": "Why is the subject of time in Sri Lanka important in the book Sri Lanka Standard Time?", "prediction": "なぜ『Sri Lanka Standard Time』という本において、スリランカの時間という主題が重要なのですか？"}
+{"id": "Q3522509_1", "source_language": "English", "target_language": "Japanese", "text": "What is the subject matter of the book Sri Lanka Standard Time?", "prediction": "『Sri Lanka Standard Time』という本の主題は何ですか？"}
+{"id": "Q3522509_2", "source_language": "English", "target_language": "Japanese", "text": "How does the book Sri Lanka Standard Time explore the concept of time in Sri Lanka?", "prediction": "『Sri Lanka Standard Time』という本は、スリランカにおける時間の概念をどのように探求していますか？"}
+{"id": "Q353_0", "source_language": "English", "target_language": "Japanese", "text": "What period of history did Blanche of Castile live in?", "prediction": "ブランシュ・ド・カスティーユはいつの時代に生きていましたか？"}
+{"id": "Q353_1", "source_language": "English", "target_language": "Japanese", "text": "What years did Blanche of Castile serve as Queen consort of France?", "prediction": "カスティーユのブランシュはいつからいつまでフランス王妃を務めましたか？"}
+{"id": "Q353_2", "source_language": "English", "target_language": "Japanese", "text": "What was Blanche of Castile's birthplace?", "prediction": "ブランシュ・ド・カスティーユの出生地はどこですか？"}
+{"id": "Q367578_0", "source_language": "English", "target_language": "Japanese", "text": "What was the time period in which Vladislaus II of Bohemia reigned?", "prediction": "ボヘミアのウラジスラフ2世が在位していたのはいつですか？"}
+{"id": "Q367578_1", "source_language": "English", "target_language": "Japanese", "text": "What country was Vladislaus II of Bohemia the king of?", "prediction": "ボヘミアのヴラジスラフ2世はどの国の王でしたか？"}
+{"id": "Q367578_2", "source_language": "English", "target_language": "Japanese", "text": "What was Vladislaus II of Bohemia's role in his kingdom?", "prediction": "ボヘミアのヴラディスラフ2世は王国においてどのような役割を果たしていましたか？"}
+{"id": "Q3801252_0", "source_language": "English", "target_language": "Japanese", "text": "Who are the main actors in Identity Thief?", "prediction": "映画『Identity Thief』の主な出演者は誰ですか？"}
+{"id": "Q3801252_1", "source_language": "English", "target_language": "Japanese", "text": "When was the movie Identity Thief released?", "prediction": "映画「Identity Thief」はいつ公開されましたか？"}
+{"id": "Q3801252_2", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of Identity Thief?", "prediction": "「『Identity Thief』のジャンルは何ですか？」"}
+{"id": "Q3856180_0", "source_language": "English", "target_language": "Japanese", "text": "What is the real name of Mister Terrific's alter ego in the DC Comics universe?", "prediction": "DCコミックスの世界におけるミスター・テリフィックの正体（本名）は何ですか？"}
+{"id": "Q3856180_1", "source_language": "English", "target_language": "Japanese", "text": "What are the key abilities and skills possessed by Mister Terrific?", "prediction": "ミスター・テリフィックが持つ主要な能力やスキルは何ですか？"}
+{"id": "Q3856180_2", "source_language": "English", "target_language": "Japanese", "text": "In which comic series did Mister Terrific first appear as a superhero?", "prediction": "ミスター・テリフィックがスーパーヒーローとして初登場したコミックシリーズはどれですか？"}
+{"id": "Q3955469_0", "source_language": "English", "target_language": "Japanese", "text": "Who is the leader of the Sentinels of Magic?", "prediction": "「Sentinels of Magic」のリーダーは誰ですか？"}
+{"id": "Q3955469_1", "source_language": "English", "target_language": "Japanese", "text": "What powers do the Sentinels of Magic possess?", "prediction": "『Sentinels of Magic』はどのような力を持っていますか？"}
+{"id": "Q3955469_2", "source_language": "English", "target_language": "Japanese", "text": "How does the Sentinels of Magic protect the world?", "prediction": "センチネルズ・オブ・マジックはどのようにして世界を守っているのですか？"}
+{"id": "Q4020750_0", "source_language": "English", "target_language": "Japanese", "text": "Who were the main actors in the film Won't Back Down?", "prediction": "映画『Won't Back Down』の主な出演者は誰ですか？"}
+{"id": "Q4020750_1", "source_language": "English", "target_language": "Japanese", "text": "Who directed the 2012 film Won't Back Down?", "prediction": "2012年の映画『Won't Back Down』の監督は誰ですか？"}
+{"id": "Q4020750_2", "source_language": "English", "target_language": "Japanese", "text": "In which year was the movie Won't Back Down released?", "prediction": "映画『Won't Back Down』は何年に公開されましたか？"}
+{"id": "Q405637_0", "source_language": "English", "target_language": "Japanese", "text": "What can visitors see at the Pavlovsk Museum-Preserve?", "prediction": "パヴロフスク博物館保護区では訪問者は何を見ることができますか？"}
+{"id": "Q405637_1", "source_language": "English", "target_language": "Japanese", "text": "Where is the Pavlovsk Museum-Preserve located?", "prediction": "パーヴロフスク博物館保護区はどこにありますか？"}
+{"id": "Q405637_2", "source_language": "English", "target_language": "Japanese", "text": "What type of landmark is the Pavlovsk Museum-Preserve?", "prediction": "パーヴロフスク博物館保護区はどのようなランドマークですか？"}
+{"id": "Q4169287_0", "source_language": "English", "target_language": "Japanese", "text": "How do you prepare a butternut squash for cooking?", "prediction": "バターナッツかぼちゃを料理に使う前にどのように下ごしらえしますか？"}
+{"id": "Q4169287_1", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the taste of a butternut squash?", "prediction": "バターナッツかぼちゃの味をどのように説明しますか？"}
+{"id": "Q4169287_2", "source_language": "English", "target_language": "Japanese", "text": "Can you eat the skin of a butternut squash?", "prediction": "バターナッツかぼちゃの皮は食べられますか？"}
+{"id": "Q4187750_0", "source_language": "English", "target_language": "Japanese", "text": "What is the main premise of Neko Rahmen?", "prediction": "ネコラーメンの基本的な設定は何ですか？"}
+{"id": "Q4187750_1", "source_language": "English", "target_language": "Japanese", "text": "Is Neko Rahmen a book series or a TV series?", "prediction": "Neko Rahmenは書籍シリーズですか、それともテレビシリーズですか？"}
+{"id": "Q4187750_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the Neko Rahmen TV series?", "prediction": "『ネコラーメン』のテレビシリーズをどのように説明しますか？"}
+{"id": "Q4189954_0", "source_language": "English", "target_language": "Japanese", "text": "What is the architectural style of Moscow City Hall?", "prediction": "モスクワ市庁舎の建築様式は何ですか？"}
+{"id": "Q4189954_1", "source_language": "English", "target_language": "Japanese", "text": "Where is Moscow City Hall located in Russia?", "prediction": "モスクワ市庁舎はロシアのどこにありますか？"}
+{"id": "Q4189954_2", "source_language": "English", "target_language": "Japanese", "text": "How old is Moscow City Hall?", "prediction": "モスクワ市庁舎は築何年ですか？"}
+{"id": "Q427110_0", "source_language": "English", "target_language": "Japanese", "text": "What is the main theme explored in the book Way Station?", "prediction": "『Way Station』という本で探究されている主なテーマは何ですか？"}
+{"id": "Q427110_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of the 1963 novel Way Station?", "prediction": "1963年の小説『Way Station』の著者は誰ですか？"}
+{"id": "Q427110_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe Way Station by Clifford D. Simak in one word?", "prediction": "クリフォード・D・シマックの『ウェイ・ステーション』を一言で表すと何と言いますか？"}
+{"id": "Q4286835_0", "source_language": "English", "target_language": "Japanese", "text": "What does the Medal for Warsaw 1939-1945 symbolize?", "prediction": "ワルシャワ1939–1945メダルは何を象徴していますか？"}
+{"id": "Q4286835_1", "source_language": "English", "target_language": "Japanese", "text": "When was the Medal for Warsaw 1939-1945 created?", "prediction": "「ワルシャワ1939–1945年メダル」はいつ制定されましたか？"}
+{"id": "Q4286835_2", "source_language": "English", "target_language": "Japanese", "text": "Who is eligible to receive the Medal for Warsaw 1939-1945?", "prediction": "ワルシャワ1939–1945メダルを受け取る資格があるのは誰ですか？"}
+{"id": "Q4310936_0", "source_language": "English", "target_language": "Japanese", "text": "When was the book Two Planets first published?", "prediction": "「Two Planets」という本はいつ初めて出版されましたか？"}
+{"id": "Q4310936_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of the artwork Two Planets?", "prediction": "アート作品『Two Planets』の作者は誰ですか？"}
+{"id": "Q4310936_2", "source_language": "English", "target_language": "Japanese", "text": "Is Two Planets a science fiction novel?", "prediction": "『Two Planets』はSF小説ですか？"}
+{"id": "Q435739_0", "source_language": "English", "target_language": "Japanese", "text": "Who was Prince Wilhelm, Duke of Södermanland?", "prediction": "スェーデルマンランド公ウィルヘルム王子は誰でしたか？"}
+{"id": "Q4384_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide more information about the musical work Anthem of the Byelorussian Soviet Socialist Republic?", "prediction": "ベラルーシ・ソビエト社会主義共和国の国歌という楽曲について、もっと詳しい情報を教えていただけますか？"}
+{"id": "Q4384_1", "source_language": "English", "target_language": "Japanese", "text": "What is the subject type of the musical work Anthem of the Byelorussian Soviet Socialist Republic?", "prediction": "楽曲『ベラルーシ・ソビエト社会主義共和国の国歌』の主題の種類は何ですか？"}
+{"id": "Q440558_0", "source_language": "English", "target_language": "Japanese", "text": "How did Cyril Lucaris influence the Orthodox Church during his tenure?", "prediction": "キリル・ルカリスは在任中に正教会にどのような影響を与えましたか？"}
+{"id": "Q440558_1", "source_language": "English", "target_language": "Japanese", "text": "When did Cyril Lucaris serve as the Patriarch of Constantinople?", "prediction": "シリル・ルカリスはいつコンスタンティノープル総主教を務めましたか？"}
+{"id": "Q440558_2", "source_language": "English", "target_language": "Japanese", "text": "What is Cyril Lucaris best known for during his time as the Patriarch of Constantinople?", "prediction": "シリル・ルカリスは、コンスタンティノープル総主教在任中に何で最もよく知られていますか？"}
+{"id": "Q4450022_0", "source_language": "English", "target_language": "Japanese", "text": "Describe the Esoteric Order of Dagon in a few words.", "prediction": "ダゴンの秘教結社を数語で説明してください。"}
+{"id": "Q4450022_1", "source_language": "English", "target_language": "Japanese", "text": "What is the fictional nature of the Esoteric Order of Dagon?", "prediction": "エソテリック・オーダー・オブ・ダゴンの架空の性質は何ですか？"}
+{"id": "Q4450022_2", "source_language": "English", "target_language": "Japanese", "text": "In which mythos does the Esoteric Order of Dagon appear?", "prediction": "エソテリック・オーダー・オブ・ダゴンはどの神話体系に登場しますか？"}
+{"id": "Q4530_0", "source_language": "English", "target_language": "Japanese", "text": "What colors are commonly used in the coat of arms of Peru?", "prediction": "ペルーの国章には一般的にどのような色が使われていますか？"}
+{"id": "Q4530_1", "source_language": "English", "target_language": "Japanese", "text": "How does the coat of arms of Peru represent the history and culture of the country?", "prediction": "ペルーの国章はどのようにして国の歴史と文化を表していますか？"}
+{"id": "Q4530_2", "source_language": "English", "target_language": "Japanese", "text": "What are the prominent symbols found in the coat of arms of Peru?", "prediction": "ペルーの国章に見られる代表的なシンボルは何ですか？"}
+{"id": "Q456053_0", "source_language": "English", "target_language": "Japanese", "text": "What is croton oil used for?", "prediction": "クロトン油は何に使われますか？"}
+{"id": "Q456053_1", "source_language": "English", "target_language": "Japanese", "text": "Where does croton oil come from?", "prediction": "クロトン油はどこから採取されるのですか？"}
+{"id": "Q456053_2", "source_language": "English", "target_language": "Japanese", "text": "How is croton oil obtained?", "prediction": "クロトン油はどのようにして得られますか？"}
+{"id": "Q4631020_0", "source_language": "English", "target_language": "Japanese", "text": "What are some common characteristics or themes found in 21st-century classical music?", "prediction": "21世紀のクラシック音楽に見られる共通の特徴やテーマにはどのようなものがありますか？"}
+{"id": "Q4631020_1", "source_language": "English", "target_language": "Japanese", "text": "Who are some notable composers of 21st-century classical music?", "prediction": "21世紀のクラシック音楽の著名な作曲家には誰がいますか？"}
+{"id": "Q4631020_2", "source_language": "English", "target_language": "Japanese", "text": "How does 21st-century classical music differ from previous classical music eras?", "prediction": "21世紀のクラシック音楽は、以前のクラシック音楽の時代とどのように異なりますか？"}
+{"id": "Q463938_0", "source_language": "English", "target_language": "Japanese", "text": "Who plays the lead role in Made of Honor?", "prediction": "『Made of Honor』で主役を演じているのは誰ですか？"}
+{"id": "Q463938_1", "source_language": "English", "target_language": "Japanese", "text": "When was the film Made of Honor released?", "prediction": "映画『メイド・オブ・オナー』はいつ公開されましたか？"}
+{"id": "Q463938_2", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the movie Made of Honor?", "prediction": "映画『メイド・オブ・オナー』のジャンルは何ですか？"}
+{"id": "Q46711094_0", "source_language": "English", "target_language": "Japanese", "text": "Are there any health benefits to consuming shark fin?", "prediction": "フカヒレを食べることに健康上の利点はありますか？"}
+{"id": "Q46711094_1", "source_language": "English", "target_language": "Japanese", "text": "How is shark fin used in cooking?", "prediction": "料理でフカヒレはどのように使われますか？"}
+{"id": "Q46711094_2", "source_language": "English", "target_language": "Japanese", "text": "What does shark fin taste like?", "prediction": "フカヒレはどんな味がしますか？"}
+{"id": "Q469755_0", "source_language": "English", "target_language": "Japanese", "text": "What themes does The Anatomy of Melancholy explore?", "prediction": "『The Anatomy of Melancholy』はどのようなテーマを探求していますか？"}
+{"id": "Q469755_1", "source_language": "English", "target_language": "Japanese", "text": "When was The Anatomy of Melancholy published?", "prediction": "「The Anatomy of Melancholy」はいつ出版されましたか？"}
+{"id": "Q469755_2", "source_language": "English", "target_language": "Japanese", "text": "Who wrote The Anatomy of Melancholy?", "prediction": "『The Anatomy of Melancholy』は誰が書きましたか？"}
+{"id": "Q471005_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief summary of The Mysterious Island?", "prediction": "「『神秘の島』の簡単な要約を教えていただけますか？」"}
+{"id": "Q471005_1", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the book The Mysterious Island?", "prediction": "『The Mysterious Island』という本のジャンルは何ですか？"}
+{"id": "Q471005_2", "source_language": "English", "target_language": "Japanese", "text": "Is The Mysterious Island considered a classic novel?", "prediction": "『神秘の島』は古典的な小説とみなされていますか？"}
+{"id": "Q4785589_0", "source_language": "English", "target_language": "Japanese", "text": "Can visitors view artwork at the Archbishop's Palace of Alcalá de Henares?", "prediction": "アルカラ・デ・エナレスの大司教宮殿では、訪問者は美術品を鑑賞できますか？"}
+{"id": "Q4785589_1", "source_language": "English", "target_language": "Japanese", "text": "What type of property is the Archbishop's Palace of Alcalá de Henares?", "prediction": "アルカラ・デ・エナレスの大司教の宮殿はどのような種類の建築物ですか？"}
+{"id": "Q4785589_2", "source_language": "English", "target_language": "Japanese", "text": "What is the cultural significance of the Archbishop's Palace of Alcalá de Henares?", "prediction": "アルカラ・デ・エナレスの大司教宮殿の文化的意義は何ですか？"}
+{"id": "Q482085_0", "source_language": "English", "target_language": "Japanese", "text": "How is the artwork related to the book The Caves of Steel?", "prediction": "そのアートワークは『The Caves of Steel』という本とどのように関係していますか？"}
+{"id": "Q482085_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of the book The Caves of Steel?", "prediction": "「The Caves of Steel」という本の著者は誰ですか？"}
+{"id": "Q482085_2", "source_language": "English", "target_language": "Japanese", "text": "What is the main plot of the novel The Caves of Steel?", "prediction": "小説『The Caves of Steel』の主な筋は何ですか？"}
+{"id": "Q497904_0", "source_language": "English", "target_language": "Japanese", "text": "Who was Rostislav I of Kyiv?", "prediction": "キーウのロスティスラフ1世とは誰ですか？"}
+{"id": "Q497925_0", "source_language": "English", "target_language": "Japanese", "text": "When did Alexander Belyayev live?", "prediction": "アレクサンドル・ベリャーエフはいつ生きていましたか？"}
+{"id": "Q497925_1", "source_language": "English", "target_language": "Japanese", "text": "What nationality was Alexander Belyayev?", "prediction": "アレクサンドル・ベリャーエフの国籍は何でしたか？"}
+{"id": "Q497925_2", "source_language": "English", "target_language": "Japanese", "text": "What was Alexander Belyayev known for?", "prediction": "アレクサンドル・ベリャーエフはどのようなことで知られていましたか？"}
+{"id": "Q50018_0", "source_language": "English", "target_language": "Japanese", "text": "What is the main function of the International Statistical Classification of Diseases and Related Health Problems in health management?", "prediction": "健康管理における「疾病および関連保健問題の国際統計分類（ICD）」の主な機能は何ですか？"}
+{"id": "Q50018_1", "source_language": "English", "target_language": "Japanese", "text": "What is the purpose of the International Statistical Classification of Diseases and Related Health Problems?", "prediction": "「疾病及び関連保健問題の国際統計分類」の目的は何ですか？"}
+{"id": "Q50018_2", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief overview of the International Statistical Classification of Diseases and Related Health Problems?", "prediction": "疾病及び関連保健問題の国際統計分類について、簡潔に概説していただけますか？"}
+{"id": "Q504818_0", "source_language": "English", "target_language": "Japanese", "text": "Who forged the Hitler Diaries?", "prediction": "ヒトラーの日記を偽造したのは誰ですか？"}
+{"id": "Q504818_1", "source_language": "English", "target_language": "Japanese", "text": "Who purportedly wrote the Hitler Diaries?", "prediction": "ヒトラーの日記は誰が書いたとされているのですか？"}
+{"id": "Q504818_2", "source_language": "English", "target_language": "Japanese", "text": "How many volumes are there in the Hitler Diaries?", "prediction": "『ヒトラー日記』は全部で何巻ありますか？"}
+{"id": "Q5116253_0", "source_language": "English", "target_language": "Japanese", "text": "What is the primary role of Perry the Platypus in Phineas and Ferb?", "prediction": "『フィニアスとファーブ』におけるペリー（カモノハシ）の主な役割は何ですか？"}
+{"id": "Q5116253_1", "source_language": "English", "target_language": "Japanese", "text": "What is the species of Perry the Platypus?", "prediction": "ペリー・ザ・プラティパスは何の種ですか？"}
+{"id": "Q5116253_2", "source_language": "English", "target_language": "Japanese", "text": "In which cartoon series can you find Perry the Platypus?", "prediction": "ペリー・ザ・カモノハシはどのアニメシリーズに登場しますか？"}
+{"id": "Q512213_0", "source_language": "English", "target_language": "Japanese", "text": "Is The Mound considered a significant piece of artwork?", "prediction": "「The Mound」は重要な美術作品と見なされていますか？"}
+{"id": "Q512213_1", "source_language": "English", "target_language": "Japanese", "text": "Who collaborated with H. P. Lovecraft to write The Mound?", "prediction": "『The Mound』をH・P・ラヴクラフトと共作したのは誰ですか？"}
+{"id": "Q512213_2", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief description of The Mound novella?", "prediction": "『The Mound』という中編小説について、簡単に説明していただけますか？"}
+{"id": "Q51403_0", "source_language": "English", "target_language": "Japanese", "text": "What were the powers of the Man in Black from Lost?", "prediction": "『LOST』のマン・イン・ブラックの能力は何でしたか？"}
+{"id": "Q51403_1", "source_language": "English", "target_language": "Japanese", "text": "What role did the Man in Black play in the TV series Lost?", "prediction": "テレビシリーズ『LOST』でマン・イン・ブラックはどのような役割を果たしていましたか？"}
+{"id": "Q51403_2", "source_language": "English", "target_language": "Japanese", "text": "How did the Man in Black appear in the show Lost?", "prediction": "海外ドラマ『LOST』で、マン・イン・ブラックはどのように登場しましたか？"}
+{"id": "Q5194756_0", "source_language": "English", "target_language": "Japanese", "text": "Are there any health concerns or precautions when using curing salt?", "prediction": "キュアリングソルトを使用する際に、健康上の懸念や注意点はありますか？"}
+{"id": "Q5194756_1", "source_language": "English", "target_language": "Japanese", "text": "What are the different types of curing salt?", "prediction": "キュアリングソルトにはどのような種類がありますか？"}
+{"id": "Q5194756_2", "source_language": "English", "target_language": "Japanese", "text": "Can curing salt be used to preserve different types of food?", "prediction": "キュアリングソルトは、さまざまな種類の食品の保存に使えますか？"}
+{"id": "Q52316_0", "source_language": "English", "target_language": "Japanese", "text": "How does the Rebel Alliance oppose the Galactic Empire?", "prediction": "反乱同盟はどのように銀河帝国に対抗しているのですか？"}
+{"id": "Q52316_1", "source_language": "English", "target_language": "Japanese", "text": "What is the main goal of the Rebel Alliance?", "prediction": "反乱同盟軍の主な目的は何ですか？"}
+{"id": "Q52316_2", "source_language": "English", "target_language": "Japanese", "text": "Which planets are known to be strongholds for the Rebel Alliance?", "prediction": "反乱同盟の拠点として知られている惑星はどれですか？"}
+{"id": "Q5360075_0", "source_language": "English", "target_language": "Japanese", "text": "What are some characteristics of the Four Perils?", "prediction": "四つの災厄の特徴にはどのようなものがありますか？"}
+{"id": "Q5360075_1", "source_language": "English", "target_language": "Japanese", "text": "What kind of beings are the Four Perils?", "prediction": "四凶とはどのような存在ですか？"}
+{"id": "Q5360075_2", "source_language": "English", "target_language": "Japanese", "text": "How many Four Perils are there in total?", "prediction": "「Four Perils」は全部で何体いますか？"}
+{"id": "Q543389_0", "source_language": "English", "target_language": "Japanese", "text": "What genre does the movie Best Defense belong to?", "prediction": "映画『Best Defense』はどのジャンルに属しますか？"}
+{"id": "Q543389_1", "source_language": "English", "target_language": "Japanese", "text": "What year was the film Best Defense released?", "prediction": "映画『Best Defense』は何年に公開されましたか？"}
+{"id": "Q543389_2", "source_language": "English", "target_language": "Japanese", "text": "Who were the main stars of the movie Best Defense?", "prediction": "映画『Best Defense』の主な出演者は誰でしたか？"}
+{"id": "Q55168_0", "source_language": "English", "target_language": "Japanese", "text": "What were Thodoros Angelopoulos' main professions in the film industry?", "prediction": "テオドロス・アンゲロプロスは映画界で主にどのような職業に就いていましたか？"}
+{"id": "Q55168_1", "source_language": "English", "target_language": "Japanese", "text": "What nationality was the filmmaker Thodoros Angelopoulos?", "prediction": "映画監督テオドロス・アンゲロプロスの国籍は何でしたか？"}
+{"id": "Q55168_2", "source_language": "English", "target_language": "Japanese", "text": "What is the full name of the Greek filmmaker known for his distinct style, Thodoros Angelopoulos?", "prediction": "独特の作風で知られるギリシャの映画監督、テオドロス・アンゲロプロスのフルネームは何ですか？"}
+{"id": "Q56261592_0", "source_language": "English", "target_language": "Japanese", "text": "What jurisdiction does the Civil Code of the People's Republic of China apply to?", "prediction": "中華人民共和国の民法典はどの法域に適用されますか？"}
+{"id": "Q56261592_1", "source_language": "English", "target_language": "Japanese", "text": "What is the subject of the book Civil Code of the People's Republic of China?", "prediction": "「『中華人民共和国民法典』という本の主題は何ですか？」"}
+{"id": "Q56261592_2", "source_language": "English", "target_language": "Japanese", "text": "When did the Civil Code of the People's Republic of China become effective?", "prediction": "中華人民共和国の民法典はいつ施行されましたか？"}
+{"id": "Q56800842_0", "source_language": "English", "target_language": "Japanese", "text": "What is the setting of the Sweet Magnolias TV series?", "prediction": "テレビシリーズ『スイート・マグノリアズ』の舞台はどこですか？"}
+{"id": "Q56800842_1", "source_language": "English", "target_language": "Japanese", "text": "How many seasons of Sweet Magnolias are available on Netflix?", "prediction": "Netflixで『Sweet Magnolias』は何シーズン配信されていますか？"}
+{"id": "Q56800842_2", "source_language": "English", "target_language": "Japanese", "text": "Who are the main characters in the Sweet Magnolias TV series?", "prediction": "テレビシリーズ『Sweet Magnolias』の主な登場人物は誰ですか？"}
+{"id": "Q57654_0", "source_language": "English", "target_language": "Japanese", "text": "When did Sophie of Mecklenburg-Güstrow live?", "prediction": "メクレンブルク＝ギュストローのゾフィーはいつ生きていましたか？"}
+{"id": "Q57654_1", "source_language": "English", "target_language": "Japanese", "text": "What countries did Sophie of Mecklenburg-Güstrow become the queen consort of?", "prediction": "メクレンブルク＝ギュストローのゾフィーはどの国の王妃になりましたか？"}
+{"id": "Q57654_2", "source_language": "English", "target_language": "Japanese", "text": "What was Sophie of Mecklenburg-Güstrow's role in Denmark and Norway?", "prediction": "メクレンブルク＝ギュストローのゾフィーは、デンマークとノルウェーでどのような役割を果たしていましたか？"}
+{"id": "Q590132_0", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the TV series Pat & Mat?", "prediction": "テレビシリーズ「パットとマット」のジャンルは何ですか？"}
+{"id": "Q590132_1", "source_language": "English", "target_language": "Japanese", "text": "What country is the TV series Pat & Mat from?", "prediction": "テレビシリーズ『パット＆マット』はどの国の作品ですか？"}
+{"id": "Q590132_2", "source_language": "English", "target_language": "Japanese", "text": "Is Pat & Mat a Czechoslovakian or Czech television series?", "prediction": "「パットとマット」はチェコスロバキアのテレビシリーズですか、それともチェコのテレビシリーズですか？"}
+{"id": "Q593115_0", "source_language": "English", "target_language": "Japanese", "text": "How does the Great Mosque of Samarra compare to other famous mosques?", "prediction": "サマッラーの大モスクは、他の有名なモスクと比べてどのように異なりますか？"}
+{"id": "Q593115_1", "source_language": "English", "target_language": "Japanese", "text": "How old is the Great Mosque of Samarra?", "prediction": "サマッラの大モスクは何歳ですか？"}
+{"id": "Q593115_2", "source_language": "English", "target_language": "Japanese", "text": "What architectural style is the Great Mosque of Samarra known for?", "prediction": "サマッラーの大モスクはどの建築様式で知られていますか？"}
+{"id": "Q603256_0", "source_language": "English", "target_language": "Japanese", "text": "What kind of architectural style can be seen in the design of the Niujie Mosque?", "prediction": "牛街モスクのデザインにはどのような建築様式が見られますか？"}
+{"id": "Q603256_1", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the Niujie Mosque in terms of its religious significance?", "prediction": "牛街モスクを宗教的意義の観点からどのように説明しますか？"}
+{"id": "Q603256_2", "source_language": "English", "target_language": "Japanese", "text": "When was the Niujie Mosque first established in Beijing?", "prediction": "牛街モスクは北京で最初にいつ建立されましたか？"}
+{"id": "Q621880_0", "source_language": "English", "target_language": "Japanese", "text": "Does apricot oil have any health benefits?", "prediction": "アプリコットオイルには健康上の利点がありますか？"}
+{"id": "Q621880_1", "source_language": "English", "target_language": "Japanese", "text": "How is apricot oil made?", "prediction": "アプリコットオイルはどのように作られますか？"}
+{"id": "Q621880_2", "source_language": "English", "target_language": "Japanese", "text": "What are the culinary uses of apricot oil?", "prediction": "アプリコットオイルは料理にどのように使われますか？"}
+{"id": "Q634759_0", "source_language": "English", "target_language": "Japanese", "text": "What is the origin of the lyrics in Monday's Child?", "prediction": "『Monday's Child』の歌詞の由来は何ですか？"}
+{"id": "Q634759_1", "source_language": "English", "target_language": "Japanese", "text": "What is the subject matter of the musical work Monday's Child?", "prediction": "音楽作品『Monday's Child』の主題は何ですか？"}
+{"id": "Q634759_2", "source_language": "English", "target_language": "Japanese", "text": "How old is the traditional song or poem Monday's Child?", "prediction": "伝統的な歌または詩『Monday's Child』はどのくらい古いですか？"}
+{"id": "Q640112_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief description of Spirit Warrior, the artwork franchise directed by Katsuhito Akiyama?", "prediction": "秋山勝仁監督によるアートワーク・フランチャイズ「Spirit Warrior」について簡単に説明していただけますか？"}
+{"id": "Q640112_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the director of the Spirit Warrior artwork in the media franchise?", "prediction": "そのメディア・フランチャイズにおける『Spirit Warrior』のアートディレクターは誰ですか？"}
+{"id": "Q640112_2", "source_language": "English", "target_language": "Japanese", "text": "What is the name of the artwork created by Katsuhito Akiyama, part of the Spirit Warrior franchise?", "prediction": "「Spirit Warrior」フランチャイズの一部で、カツヒト・アキヤマが制作した作品の名前は何ですか？"}
+{"id": "Q642478_0", "source_language": "English", "target_language": "Japanese", "text": "Does the Arab Mosque have any special features or decorations?", "prediction": "アラブのモスクには何か特別な特徴や装飾がありますか？"}
+{"id": "Q642478_1", "source_language": "English", "target_language": "Japanese", "text": "How old is the Arab Mosque in Türkiye?", "prediction": "トルコにあるアラブ・モスクは何年の歴史がありますか？"}
+{"id": "Q642478_2", "source_language": "English", "target_language": "Japanese", "text": "What architectural style is prevalent in the Arab Mosque?", "prediction": "アラブのモスクで主に見られる建築様式は何ですか？"}
+{"id": "Q645157_0", "source_language": "English", "target_language": "Japanese", "text": "What is the significance of the Poblet Monastery?", "prediction": "ポブレト修道院の重要性は何ですか？"}
+{"id": "Q645157_1", "source_language": "English", "target_language": "Japanese", "text": "Where is the Poblet Monastery located?", "prediction": "ポブレ修道院はどこにありますか？"}
+{"id": "Q645157_2", "source_language": "English", "target_language": "Japanese", "text": "What type of place is the Poblet Monastery?", "prediction": "ポブレト修道院はどのような場所ですか？"}
+{"id": "Q65088_0", "source_language": "English", "target_language": "Japanese", "text": "When did Victor II, Prince of Anhalt-Bernburg-Schaumburg-Hoym pass away?", "prediction": "アンハルト＝ベルンブルク＝シャウムブルク＝ホイム公ヴィクター2世はいつ亡くなりましたか？"}
+{"id": "Q65088_1", "source_language": "English", "target_language": "Japanese", "text": "What nationality was Victor II, Prince of Anhalt-Bernburg-Schaumburg-Hoym?", "prediction": "アンハルト＝ベルンブルク＝シャウムブルク＝ホイム公ヴィクトル2世は何の国籍でしたか？"}
+{"id": "Q65088_2", "source_language": "English", "target_language": "Japanese", "text": "When was Victor II, Prince of Anhalt-Bernburg-Schaumburg-Hoym born?", "prediction": "アンハルト＝ベルンブルク＝シャウムブルク＝ホイム公ヴィクトル2世はいつ生まれましたか？"}
+{"id": "Q653789_0", "source_language": "English", "target_language": "Japanese", "text": "How many episodes are there in the TV series Pippi Longstocking?", "prediction": "テレビシリーズ『長くつ下のピッピ』は全部で何話ありますか？"}
+{"id": "Q653789_1", "source_language": "English", "target_language": "Japanese", "text": "What type of TV series is Pippi Longstocking?", "prediction": "『ピッピ・ロングストッキング』はどのようなテレビシリーズですか？"}
+{"id": "Q653789_2", "source_language": "English", "target_language": "Japanese", "text": "Who created the 1997 animated television series Pippi Longstocking?", "prediction": "1997年のアニメテレビシリーズ『ピッピ・ロングストッキング』を制作したのは誰ですか？"}
+{"id": "Q660082_0", "source_language": "English", "target_language": "Japanese", "text": "Where is Melk Abbey located?", "prediction": "メルク修道院はどこにありますか？"}
+{"id": "Q660082_1", "source_language": "English", "target_language": "Japanese", "text": "What type of place is Melk Abbey?", "prediction": "メルク修道院はどのような場所ですか？"}
+{"id": "Q660082_2", "source_language": "English", "target_language": "Japanese", "text": "Where can you find Melk Abbey?", "prediction": "メルク修道院はどこにありますか？"}
+{"id": "Q66364245_0", "source_language": "English", "target_language": "Japanese", "text": "What are some traditional themes found in Ukrainian folk music?", "prediction": "ウクライナ民謡に見られる伝統的なテーマにはどのようなものがありますか？"}
+{"id": "Q66364245_1", "source_language": "English", "target_language": "Japanese", "text": "How does Ukrainian folk music differ from other music genres?", "prediction": "ウクライナの民族音楽は他の音楽ジャンルとどのように異なりますか？"}
+{"id": "Q66364245_2", "source_language": "English", "target_language": "Japanese", "text": "Can you name a famous Ukrainian folk music artist?", "prediction": "有名なウクライナのフォークミュージシャンの名前を挙げられますか？"}
+{"id": "Q683511_0", "source_language": "English", "target_language": "Japanese", "text": "How old is the Mosque of Amr ibn al-As?", "prediction": "アムル・イブン・アル＝アースのモスクは何年の歴史がありますか？"}
+{"id": "Q683511_1", "source_language": "English", "target_language": "Japanese", "text": "What is the purpose of the Mosque of Amr ibn al-As?", "prediction": "アムル・イブン＝アル＝アースのモスクの目的は何ですか？"}
+{"id": "Q683511_2", "source_language": "English", "target_language": "Japanese", "text": "Can tourists visit the Mosque of Amr ibn al-As?", "prediction": "観光客はアムル・イブン・アル＝アースのモスクを訪れることができますか？"}
+{"id": "Q702746_0", "source_language": "English", "target_language": "Japanese", "text": "Who was Frederick I, Duke of Württemberg?", "prediction": "ヴュルテンベルク公フリードリヒ1世とは誰ですか？"}
+{"id": "Q7278636_0", "source_language": "English", "target_language": "Japanese", "text": "In which scene does the Rabbit of Caerbannog make its memorable appearance?", "prediction": "Caerbannogのウサギはどのシーンで印象的に登場しますか？"}
+{"id": "Q7278636_1", "source_language": "English", "target_language": "Japanese", "text": "How does the Rabbit of Caerbannog pose a threat to the characters in the movie?", "prediction": "映画の中で、ケアバノッグのウサギはどのようにして登場人物たちにとって脅威になるのですか？"}
+{"id": "Q7278636_2", "source_language": "English", "target_language": "Japanese", "text": "What characteristics make the Rabbit of Caerbannog unique among fictional animals?", "prediction": "『Rabbit of Caerbannog』は、架空の動物の中でどのような点がユニークですか？"}
+{"id": "Q7336236_0", "source_language": "English", "target_language": "Japanese", "text": "Did Queen Daemok have any notable accomplishments during her time as princess of Koryo?", "prediction": "大穆王后は、高麗の王女だった時期に何か顕著な業績がありましたか？"}
+{"id": "Q7336236_1", "source_language": "English", "target_language": "Japanese", "text": "What title did Queen Daemok hold in Koryo?", "prediction": "高麗で大穆王妃はどのような称号を持っていましたか？"}
+{"id": "Q7336236_2", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief description of Queen Daemok's reign?", "prediction": "クイーン・デモクの治世について簡単に説明していただけますか？"}
+{"id": "Q746368_0", "source_language": "English", "target_language": "Japanese", "text": "In which languages is the Great Norwegian Encyclopedia available?", "prediction": "グレート・ノルウェー百科事典はどの言語で利用できますか？"}
+{"id": "Q746368_1", "source_language": "English", "target_language": "Japanese", "text": "How many volumes does the Great Norwegian Encyclopedia have?", "prediction": "グレート・ノルウェー百科事典は何巻ありますか？"}
+{"id": "Q746368_2", "source_language": "English", "target_language": "Japanese", "text": "Who are some of the notable contributors to the Great Norwegian Encyclopedia?", "prediction": "グレート・ノルウェー百科事典の著名な寄稿者には誰がいますか？"}
+{"id": "Q748786_0", "source_language": "English", "target_language": "Japanese", "text": "How is cod liver oil typically consumed?", "prediction": "タラ肝油は通常どのように摂取されますか？"}
+{"id": "Q748786_1", "source_language": "English", "target_language": "Japanese", "text": "How is cod liver oil derived?", "prediction": "タラ肝油はどのようにして抽出されますか？"}
+{"id": "Q748786_2", "source_language": "English", "target_language": "Japanese", "text": "What are the benefits of taking cod liver oil?", "prediction": "タラ肝油を摂ることの利点は何ですか？"}
+{"id": "Q749783_0", "source_language": "English", "target_language": "Japanese", "text": "Is The Man in the High Castle a book or a movie?", "prediction": "「『高い城の男』は本ですか、それとも映画ですか？」"}
+{"id": "Q749783_1", "source_language": "English", "target_language": "Japanese", "text": "When was The Man in the High Castle published?", "prediction": "『高い城の男』はいつ出版されましたか？"}
+{"id": "Q749783_2", "source_language": "English", "target_language": "Japanese", "text": "What type of artwork is The Man in the High Castle?", "prediction": "「高い城の男」はどのような種類の芸術作品ですか？"}
+{"id": "Q769783_0", "source_language": "English", "target_language": "Japanese", "text": "What is Pavel Chukhray known for?", "prediction": "パーヴェル・チュフライは何で知られていますか？"}
+{"id": "Q769783_1", "source_language": "English", "target_language": "Japanese", "text": "When was Pavel Chukhray born?", "prediction": "パーヴェル・チュフライはいつ生まれましたか？"}
+{"id": "Q769783_2", "source_language": "English", "target_language": "Japanese", "text": "What nationality is Pavel Chukhray?", "prediction": "パヴェル・チュフライの国籍は何ですか？"}
+{"id": "Q7713594_0", "source_language": "English", "target_language": "Japanese", "text": "What is the subject matter of The Americans?", "prediction": "『The Americans』の主題は何ですか？"}
+{"id": "Q7713594_1", "source_language": "English", "target_language": "Japanese", "text": "What type of artwork is The Americans?", "prediction": "『The Americans』はどのような種類の芸術作品ですか？"}
+{"id": "Q7713594_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the book The Americans?", "prediction": "『The Americans』という本をどのように説明しますか？"}
+{"id": "Q7714007_0", "source_language": "English", "target_language": "Japanese", "text": "Who produced the 1980 film The Apple?", "prediction": "1980年の映画『ザ・アップル』を製作したのは誰ですか？"}
+{"id": "Q7714007_1", "source_language": "English", "target_language": "Japanese", "text": "What genre does the film The Apple belong to?", "prediction": "映画『The Apple』はどのジャンルの作品ですか？"}
+{"id": "Q7714007_2", "source_language": "English", "target_language": "Japanese", "text": "When was the movie The Apple released?", "prediction": "映画『The Apple』はいつ公開されましたか？"}
+{"id": "Q7750262_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief description of the book The Map of Time?", "prediction": "「『時間の地図』という本の簡単な説明をしていただけますか？」"}
+{"id": "Q7750262_1", "source_language": "English", "target_language": "Japanese", "text": "What is the subject of the book The Map of Time?", "prediction": "『The Map of Time』という本の主題は何ですか？"}
+{"id": "Q7750262_2", "source_language": "English", "target_language": "Japanese", "text": "Is The Map of Time considered an artwork or a book?", "prediction": "「The Map of Time」は芸術作品ですか、それとも本ですか？"}
+{"id": "Q7755297_0", "source_language": "English", "target_language": "Japanese", "text": "What inspired Susan Orlean to create The Orchid Thief, the artwork that delves into the fascinating subculture surrounding rare orchids?", "prediction": "何がスーザン・オーリアンに、希少なランをめぐる魅力的なサブカルチャーに迫る作品『The Orchid Thief』を創作させたのですか？"}
+{"id": "Q7755297_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of The Orchid Thief, the artwork that explores the world of orchid enthusiasts?", "prediction": "蘭愛好家の世界を探る作品『The Orchid Thief』の著者は誰ですか？"}
+{"id": "Q7755297_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe The Orchid Thief, the artwork that has been widely praised for its captivating storytelling?", "prediction": "魅力的な物語性で広く賞賛されている作品『The Orchid Thief』をどのように説明しますか？"}
+{"id": "Q7756256_0", "source_language": "English", "target_language": "Japanese", "text": "What is the main subject matter of The Passing of the Great Race?", "prediction": "『The Passing of the Great Race』の主な主題は何ですか？"}
+{"id": "Q7756256_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of The Passing of the Great Race?", "prediction": "『The Passing of the Great Race』の著者は誰ですか？"}
+{"id": "Q7756256_2", "source_language": "English", "target_language": "Japanese", "text": "In what form does The Passing of the Great Race exist?", "prediction": "『The Passing of the Great Race』はどのような形で存在しますか？"}
+{"id": "Q7825314_0", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the movie Tora-san, My Uncle?", "prediction": "映画『Tora-san, My Uncle』のジャンルは何ですか？"}
+{"id": "Q7825314_1", "source_language": "English", "target_language": "Japanese", "text": "Which year was Tora-san, My Uncle released?", "prediction": "「Tora-san, My Uncle」は何年に公開されましたか？"}
+{"id": "Q7825314_2", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief plot summary of Tora-san, My Uncle?", "prediction": "「Tora-san, My Uncle」の簡単なあらすじを教えていただけますか？"}
+{"id": "Q796772_0", "source_language": "English", "target_language": "Japanese", "text": "How did the Battle of Wolf 359 impact the fictional universe it occurred in?", "prediction": "ウルフ359の戦いは、それが起こった架空の宇宙にどのような影響を与えましたか？"}
+{"id": "Q796772_1", "source_language": "English", "target_language": "Japanese", "text": "Which fictional universe does the Battle of Wolf 359 take place in?", "prediction": "ウルフ359の戦いはどの架空の宇宙で起こりますか？"}
+{"id": "Q796772_2", "source_language": "English", "target_language": "Japanese", "text": "Who were the main combatants in the Battle of Wolf 359?", "prediction": "ウルフ359の戦いの主な交戦勢力は誰でしたか？"}
+{"id": "Q80355_0", "source_language": "English", "target_language": "Japanese", "text": "How many chapters are there in the First Epistle to the Corinthians?", "prediction": "コリント人への第一の手紙には何章ありますか？"}
+{"id": "Q80355_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of the First Epistle to the Corinthians?", "prediction": "『コリント人への第一の手紙』の著者は誰ですか？"}
+{"id": "Q80355_2", "source_language": "English", "target_language": "Japanese", "text": "What is the purpose of the First Epistle to the Corinthians?", "prediction": "「コリント人への第一の手紙」の目的は何ですか？"}
+{"id": "Q81047912_0", "source_language": "English", "target_language": "Japanese", "text": "What is the premise of the Belgian series The Twelve and what makes it unique?", "prediction": "ベルギーのシリーズ『The Twelve』の前提は何で、何がそれをユニークにしているのですか？"}
+{"id": "Q81047912_1", "source_language": "English", "target_language": "Japanese", "text": "What is the setting of the Belgian television series The Twelve?", "prediction": "ベルギーのテレビシリーズ『The Twelve』の舞台はどこですか？"}
+{"id": "Q81047912_2", "source_language": "English", "target_language": "Japanese", "text": "Who are the main characters in the TV show The Twelve and how are they connected to the murder trial?", "prediction": "テレビ番組『The Twelve』の主要な登場人物は誰で、彼らは殺人裁判とどのように関係しているのですか？"}
+{"id": "Q837140_0", "source_language": "English", "target_language": "Japanese", "text": "How many books are in the series that Catching Fire is a part of?", "prediction": "『Catching Fire』が属するシリーズは全部で何冊ありますか？"}
+{"id": "Q837140_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of Catching Fire?", "prediction": "『Catching Fire』の著者は誰ですか？"}
+{"id": "Q837140_2", "source_language": "English", "target_language": "Japanese", "text": "When was Catching Fire published?", "prediction": "『Catching Fire』はいつ出版されましたか？"}
+{"id": "Q837934_0", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of Flowers for Algernon?", "prediction": "「『アルジャーノンに花束を』のジャンルは何ですか？」"}
+{"id": "Q837934_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of Flowers for Algernon?", "prediction": "『アルジャーノンに花束を』の著者は誰ですか？"}
+{"id": "Q837934_2", "source_language": "English", "target_language": "Japanese", "text": "Is Flowers for Algernon a short story or a novel?", "prediction": "『アルジャーノンに花束を』は短編小説ですか、それとも長編小説ですか？"}
+{"id": "Q840448_0", "source_language": "English", "target_language": "Japanese", "text": "Are cellophane noodles gluten-free?", "prediction": "春雨はグルテンフリーですか？"}
+{"id": "Q840448_1", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the texture of cellophane noodles?", "prediction": "春雨の食感をどのように表現しますか？"}
+{"id": "Q840448_2", "source_language": "English", "target_language": "Japanese", "text": "What is a common dish that uses cellophane noodles as an ingredient?", "prediction": "春雨を使った一般的な料理は何ですか？"}
+{"id": "Q842337_0", "source_language": "English", "target_language": "Japanese", "text": "What is the main theme or focus of Parallel Lives?", "prediction": "「『Parallel Lives』の主なテーマや焦点は何ですか？」"}
+{"id": "Q842337_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of the book Parallel Lives?", "prediction": "「『Parallel Lives』という本の著者は誰ですか？」"}
+{"id": "Q842337_2", "source_language": "English", "target_language": "Japanese", "text": "Which ancient civilizations are featured in Parallel Lives?", "prediction": "『Parallel Lives』ではどの古代文明が取り上げられていますか？"}
+{"id": "Q843261_0", "source_language": "English", "target_language": "Japanese", "text": "In what region of France can Cîteaux Abbey be found?", "prediction": "シトー修道院はフランスのどの地域にありますか？"}
+{"id": "Q843261_1", "source_language": "English", "target_language": "Japanese", "text": "What type of place is Cîteaux Abbey?", "prediction": "シトー修道院はどのような場所ですか？"}
+{"id": "Q843261_2", "source_language": "English", "target_language": "Japanese", "text": "What is the main purpose of Cîteaux Abbey?", "prediction": "シトー修道院の主な目的は何ですか？"}
+{"id": "Q845053_0", "source_language": "English", "target_language": "Japanese", "text": "What are the names of the three objects that make up the Deathly Hallows?", "prediction": "死の秘宝を構成する3つの物の名前は何ですか？"}
+{"id": "Q845053_1", "source_language": "English", "target_language": "Japanese", "text": "Who created the Deathly Hallows in the Harry Potter series?", "prediction": "ハリー・ポッターシリーズで『死の秘宝』を作ったのは誰ですか？"}
+{"id": "Q845053_2", "source_language": "English", "target_language": "Japanese", "text": "Can someone possess all three Deathly Hallows at the same time?", "prediction": "誰かが死の秘宝の三つすべてを同時に持つことはできますか？"}
+{"id": "Q848397_0", "source_language": "English", "target_language": "Japanese", "text": "How long has the Maiden's Tower been standing at the entrance of the Bosphorus?", "prediction": "ボスポラス海峡の入口にある乙女の塔は、どのくらいの間そこに建っているのですか？"}
+{"id": "Q848397_1", "source_language": "English", "target_language": "Japanese", "text": "Is the Maiden's Tower an artwork or a lighthouse?", "prediction": "乙女の塔は芸術作品ですか、それとも灯台ですか？"}
+{"id": "Q848397_2", "source_language": "English", "target_language": "Japanese", "text": "What is the significance of the Maiden's Tower at the southern entrance of the Bosphorus?", "prediction": "ボスポラス海峡南口にある乙女の塔の意義は何ですか？"}
+{"id": "Q852032_0", "source_language": "English", "target_language": "Japanese", "text": "Is the Burana Tower still used for religious ceremonies?", "prediction": "ブラナの塔は今でも宗教儀式に使われていますか？"}
+{"id": "Q852032_1", "source_language": "English", "target_language": "Japanese", "text": "How tall is the Burana Tower?", "prediction": "ブラナ塔の高さはどのくらいですか？"}
+{"id": "Q852032_2", "source_language": "English", "target_language": "Japanese", "text": "What was the purpose of building the Burana Tower?", "prediction": "ブラナ塔は何のために建てられたのですか？"}
+{"id": "Q856356_0", "source_language": "English", "target_language": "Japanese", "text": "Is Sheikh Lotfollah Mosque still used as a place of worship today?", "prediction": "シェイク・ロトフォッラー・モスクは今日でも礼拝の場として使われていますか？"}
+{"id": "Q856356_1", "source_language": "English", "target_language": "Japanese", "text": "Where is Sheikh Lotfollah Mosque located?", "prediction": "シェイク・ロトフォッラー・モスクはどこにありますか？"}
+{"id": "Q856356_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe the architectural style of Sheikh Lotfollah Mosque?", "prediction": "シェイク・ロトフォッラー・モスクの建築様式をどのように説明しますか？"}
+{"id": "Q85814101_0", "source_language": "English", "target_language": "Japanese", "text": "How many seasons of The Woods have been released?", "prediction": "『The Woods』はこれまでに何シーズン公開されていますか？"}
+{"id": "Q85814101_1", "source_language": "English", "target_language": "Japanese", "text": "Who are the main characters in The Woods?", "prediction": "「The Woods」の主要な登場人物は誰ですか？"}
+{"id": "Q85814101_2", "source_language": "English", "target_language": "Japanese", "text": "Where is The Woods TV series set?", "prediction": "『The Woods』というテレビシリーズの舞台はどこですか？"}
+{"id": "Q864751_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide an iconic quote by The Hatter?", "prediction": "帽子屋の象徴的な名言を教えていただけますか？"}
+{"id": "Q864751_1", "source_language": "English", "target_language": "Japanese", "text": "What role does The Hatter play in Through the Looking-Glass?", "prediction": "『鏡の国のアリス』で帽子屋はどのような役割を果たしていますか？"}
+{"id": "Q864751_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe The Hatter's personality?", "prediction": "帽子屋の性格をどのように表現しますか？"}
+{"id": "Q88465322_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief plot summary of The Man Who Sold His Skin?", "prediction": "『The Man Who Sold His Skin』の簡単なあらすじを教えていただけますか？"}
+{"id": "Q88465322_1", "source_language": "English", "target_language": "Japanese", "text": "Who directed The Man Who Sold His Skin?", "prediction": "「The Man Who Sold His Skin」の監督は誰ですか？"}
+{"id": "Q88465322_2", "source_language": "English", "target_language": "Japanese", "text": "When was The Man Who Sold His Skin released?", "prediction": "『The Man Who Sold His Skin』はいつ公開されましたか？"}
+{"id": "Q9062158_0", "source_language": "English", "target_language": "Japanese", "text": "Is Wu Kang-ren primarily an actor or a model?", "prediction": "ウー・カンレンは主に俳優ですか、それともモデルですか？"}
+{"id": "Q9062158_1", "source_language": "English", "target_language": "Japanese", "text": "What is Wu Kang-ren known for?", "prediction": "ウー・カンレンは何で知られていますか？"}
+{"id": "Q9062158_2", "source_language": "English", "target_language": "Japanese", "text": "Where is Wu Kang-ren from?", "prediction": "ウー・カンレンはどこの出身ですか？"}
+{"id": "Q910656_0", "source_language": "English", "target_language": "Japanese", "text": "How does neem oil benefit the body when consumed?", "prediction": "ニームオイルを摂取すると、体にどのような効果がありますか？"}
+{"id": "Q910656_1", "source_language": "English", "target_language": "Japanese", "text": "What are the culinary uses of neem oil?", "prediction": "ニームオイルは料理にどのように使われますか？"}
+{"id": "Q910656_2", "source_language": "English", "target_language": "Japanese", "text": "Can neem oil be used for medicinal purposes?", "prediction": "ニームオイルは薬用に使えますか？"}
+{"id": "Q913324_0", "source_language": "English", "target_language": "Japanese", "text": "Who are some of the main actors in Legends of the Fall?", "prediction": "『Legends of the Fall』の主な出演者には誰がいますか？"}
+{"id": "Q913324_1", "source_language": "English", "target_language": "Japanese", "text": "What year was the movie Legends of the Fall released?", "prediction": "映画『レジェンズ・オブ・ザ・フォール』は何年に公開されましたか？"}
+{"id": "Q913324_2", "source_language": "English", "target_language": "Japanese", "text": "What genre does the movie Legends of the Fall belong to?", "prediction": "映画『レジェンド・オブ・ザ・フォール』はどのジャンルに属しますか？"}
+{"id": "Q922054_0", "source_language": "English", "target_language": "Japanese", "text": "Who are the main actors in the movie The Cup?", "prediction": "映画『The Cup』の主要な出演者は誰ですか？"}
+{"id": "Q922054_1", "source_language": "English", "target_language": "Japanese", "text": "When was the movie The Cup released?", "prediction": "映画『The Cup』はいつ公開されましたか？"}
+{"id": "Q922054_2", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the movie The Cup?", "prediction": "映画「The Cup」のジャンルは何ですか？"}
+{"id": "Q930079_0", "source_language": "English", "target_language": "Japanese", "text": "In which year was the TV series Dogtanian and the Three Muskehounds first aired?", "prediction": "テレビシリーズ『Dogtanian and the Three Muskehounds』は何年に初めて放送されましたか？"}
+{"id": "Q930079_1", "source_language": "English", "target_language": "Japanese", "text": "What is the genre of the TV series Dogtanian and the Three Muskehounds?", "prediction": "テレビシリーズ『Dogtanian and the Three Muskehounds』のジャンルは何ですか？"}
+{"id": "Q930079_2", "source_language": "English", "target_language": "Japanese", "text": "How many muskehounds are there in Dogtanian and the Three Muskehounds?", "prediction": "「ドッグタニアンと三銃士」にはムスケハウンドが何匹登場しますか？"}
+{"id": "Q93165_0", "source_language": "English", "target_language": "Japanese", "text": "What are some popular varieties of olive oil?", "prediction": "人気のあるオリーブオイルの種類にはどのようなものがありますか？"}
+{"id": "Q93165_1", "source_language": "English", "target_language": "Japanese", "text": "What are the health benefits of olive oil?", "prediction": "オリーブオイルの健康効果にはどのようなものがありますか？"}
+{"id": "Q93165_2", "source_language": "English", "target_language": "Japanese", "text": "Can olive oil be used for cooking and dressing salads?", "prediction": "オリーブオイルは料理やサラダのドレッシングに使えますか？"}
+{"id": "Q941724_0", "source_language": "English", "target_language": "Japanese", "text": "When was The Carnival of the Animals composed?", "prediction": "「『動物の謝肉祭』はいつ作曲されましたか？」"}
+{"id": "Q941724_1", "source_language": "English", "target_language": "Japanese", "text": "What type of musical work is The Carnival of the Animals?", "prediction": "「『動物の謝肉祭』はどのような種類の音楽作品ですか？」"}
+{"id": "Q941724_2", "source_language": "English", "target_language": "Japanese", "text": "How would you describe The Carnival of the Animals?", "prediction": "「『動物の謝肉祭』をどのように表現しますか？」"}
+{"id": "Q943383_0", "source_language": "English", "target_language": "Japanese", "text": "What is the subject of the Turkish March?", "prediction": "トルコ行進曲の主題は何ですか？"}
+{"id": "Q943383_1", "source_language": "English", "target_language": "Japanese", "text": "Who composed the Turkish March?", "prediction": "「『トルコ行進曲』を作曲したのは誰ですか？」"}
+{"id": "Q943383_2", "source_language": "English", "target_language": "Japanese", "text": "How many melodies are in the Turkish March?", "prediction": "トルコ行進曲にはいくつの旋律がありますか？"}
+{"id": "Q943808_0", "source_language": "English", "target_language": "Japanese", "text": "Which Ruling Steward of Gondor played a pivotal role in defending the city against the Witch-king of Angmar?", "prediction": "ゴンドールの統治執事のうち、アングマールの魔王に対して都市を守る上で決定的な役割を果たしたのは誰ですか？"}
+{"id": "Q943808_1", "source_language": "English", "target_language": "Japanese", "text": "What was the main duty of the Ruling Steward of Gondor?", "prediction": "ゴンドールの統治執事の主な職務は何でしたか？"}
+{"id": "Q943808_2", "source_language": "English", "target_language": "Japanese", "text": "Who succeeded the last Ruling Steward of Gondor in the line of succession?", "prediction": "系譜上、ゴンドールの最後の統治執事の後を継いだのは誰ですか？"}
+{"id": "Q946877_0", "source_language": "English", "target_language": "Japanese", "text": "How did What Is to Be Done? impact the Bolshevik-Menshevik split?", "prediction": "「『何をなすべきか』はボリシェヴィキとメンシェヴィキの分裂にどのような影響を与えましたか？」"}
+{"id": "Q946877_1", "source_language": "English", "target_language": "Japanese", "text": "What does What Is to Be Done? argue about the relationship between workers and politics?", "prediction": "「『What Is to Be Done?』は、労働者と政治の関係について何を主張しているのか。」"}
+{"id": "Q946877_2", "source_language": "English", "target_language": "Japanese", "text": "What is the significance of the vanguard in What Is to Be Done??", "prediction": "『What Is to Be Done?』における前衛の意義は何ですか？"}
+{"id": "Q94787_0", "source_language": "English", "target_language": "Japanese", "text": "Is sunflower oil a healthy option?", "prediction": "ひまわり油は健康的な選択ですか？"}
+{"id": "Q94787_1", "source_language": "English", "target_language": "Japanese", "text": "How is sunflower oil extracted?", "prediction": "ひまわり油はどのようにして抽出されますか？"}
+{"id": "Q94787_2", "source_language": "English", "target_language": "Japanese", "text": "Can sunflower oil be used for cooking?", "prediction": "ひまわり油は料理に使えますか？"}
+{"id": "Q951587_0", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief summary of the plot of Never Let Me Go?", "prediction": "『Never Let Me Go』のあらすじを簡潔に教えていただけますか？"}
+{"id": "Q951587_1", "source_language": "English", "target_language": "Japanese", "text": "Who is the author of the novel Never Let Me Go?", "prediction": "小説『Never Let Me Go』の著者は誰ですか？"}
+{"id": "Q951587_2", "source_language": "English", "target_language": "Japanese", "text": "When was Never Let Me Go first published?", "prediction": "「Never Let Me Go」はいつ初めて出版されましたか？"}
+{"id": "Q9762_0", "source_language": "English", "target_language": "Japanese", "text": "Which famous catchphrase is associated with the Simpson family?", "prediction": "シンプソン一家に関連する有名なキャッチフレーズは何ですか？"}
+{"id": "Q9762_1", "source_language": "English", "target_language": "Japanese", "text": "What animated series features the Simpson family?", "prediction": "シンプソン一家が登場するアニメシリーズは何ですか？"}
+{"id": "Q9762_2", "source_language": "English", "target_language": "Japanese", "text": "What is the name of the father in the Simpson family?", "prediction": "シンプソン一家の父親の名前は何ですか？"}
+{"id": "Q9892_0", "source_language": "English", "target_language": "Japanese", "text": "Which dynasty did Emperor Ai of Tang belong to?", "prediction": "唐の哀帝はどの王朝に属していましたか？"}
+{"id": "Q9892_1", "source_language": "English", "target_language": "Japanese", "text": "When did Emperor Ai of Tang rule?", "prediction": "唐の哀帝はいつ在位しましたか？"}
+{"id": "Q9892_2", "source_language": "English", "target_language": "Japanese", "text": "How long was Emperor Ai of Tang in power?", "prediction": "唐の哀帝はどのくらい在位していましたか？"}
+{"id": "Q992508_0", "source_language": "English", "target_language": "Japanese", "text": "What is the significance of the Huaisheng Mosque in Guangdong?", "prediction": "広東省の懐聖寺の意義は何ですか？"}
+{"id": "Q992508_1", "source_language": "English", "target_language": "Japanese", "text": "What type of place is the Huaisheng Mosque?", "prediction": "Huaisheng Mosqueはどんな場所ですか？"}
+{"id": "Q992508_2", "source_language": "English", "target_language": "Japanese", "text": "Can you provide a brief description of the Huaisheng Mosque in Guangdong?", "prediction": "広東省にあるHuaisheng Mosque（懐聖寺）について簡単に説明していただけますか？"}

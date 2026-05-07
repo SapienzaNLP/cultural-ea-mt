@@ -1,0 +1,158 @@
+{
+    "baseline": {
+        "ar_AE": {
+            "correct": 198,
+            "total": 722,
+            "accuracy": 0.2742382271468144
+        },
+        "fr_FR": {
+            "correct": 276,
+            "total": 724,
+            "accuracy": 0.3812154696132597
+        },
+        "de_DE": {
+            "correct": 251,
+            "total": 731,
+            "accuracy": 0.3433652530779754
+        },
+        "it_IT": {
+            "correct": 302,
+            "total": 730,
+            "accuracy": 0.4136986301369863
+        },
+        "ja_JP": {
+            "correct": 257,
+            "total": 723,
+            "accuracy": 0.355463347164592
+        },
+        "ko_KR": {
+            "correct": 283,
+            "total": 745,
+            "accuracy": 0.37986577181208053
+        },
+        "th_TH": {
+            "correct": 74,
+            "total": 710,
+            "accuracy": 0.10422535211267606
+        },
+        "tr_TR": {
+            "correct": 178,
+            "total": 732,
+            "accuracy": 0.24316939890710382
+        },
+        "es_ES": {
+            "correct": 343,
+            "total": 739,
+            "accuracy": 0.46414073071718537
+        },
+        "zh_TW": {
+            "correct": 261,
+            "total": 722,
+            "accuracy": 0.36149584487534625
+        }
+    },
+    "gold": {
+        "ar_AE": {
+            "correct": 673,
+            "total": 722,
+            "accuracy": 0.9321329639889196
+        },
+        "fr_FR": {
+            "correct": 640,
+            "total": 724,
+            "accuracy": 0.8839779005524862
+        },
+        "de_DE": {
+            "correct": 639,
+            "total": 731,
+            "accuracy": 0.8741450068399452
+        },
+        "it_IT": {
+            "correct": 681,
+            "total": 730,
+            "accuracy": 0.9328767123287671
+        },
+        "ja_JP": {
+            "correct": 671,
+            "total": 723,
+            "accuracy": 0.9280774550484094
+        },
+        "ko_KR": {
+            "correct": 648,
+            "total": 745,
+            "accuracy": 0.8697986577181208
+        },
+        "th_TH": {
+            "correct": 647,
+            "total": 710,
+            "accuracy": 0.9112676056338028
+        },
+        "tr_TR": {
+            "correct": 584,
+            "total": 732,
+            "accuracy": 0.7978142076502732
+        },
+        "es_ES": {
+            "correct": 670,
+            "total": 739,
+            "accuracy": 0.9066305818673883
+        },
+        "zh_TW": {
+            "correct": 597,
+            "total": 722,
+            "accuracy": 0.8268698060941828
+        }
+    },
+    "relik": {
+        "ar_AE": {
+            "correct": 556,
+            "total": 722,
+            "accuracy": 0.7700831024930748
+        },
+        "fr_FR": {
+            "correct": 532,
+            "total": 724,
+            "accuracy": 0.7348066298342542
+        },
+        "de_DE": {
+            "correct": 532,
+            "total": 731,
+            "accuracy": 0.7277701778385773
+        },
+        "it_IT": {
+            "correct": 573,
+            "total": 730,
+            "accuracy": 0.7849315068493151
+        },
+        "ja_JP": {
+            "correct": 578,
+            "total": 723,
+            "accuracy": 0.7994467496542186
+        },
+        "ko_KR": {
+            "correct": 544,
+            "total": 745,
+            "accuracy": 0.7302013422818792
+        },
+        "th_TH": {
+            "correct": 520,
+            "total": 710,
+            "accuracy": 0.7323943661971831
+        },
+        "tr_TR": {
+            "correct": 474,
+            "total": 732,
+            "accuracy": 0.6475409836065574
+        },
+        "es_ES": {
+            "correct": 567,
+            "total": 739,
+            "accuracy": 0.7672530446549392
+        },
+        "zh_TW": {
+            "correct": 494,
+            "total": 722,
+            "accuracy": 0.6842105263157895
+        }
+    }
+}

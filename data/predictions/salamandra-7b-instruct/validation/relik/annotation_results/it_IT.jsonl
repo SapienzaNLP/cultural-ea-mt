@@ -1,0 +1,731 @@
+{"total": 730, "match": 382, "mismatch": 348, "accuracy": 0.5232876712328767, "by_cultural_level": {"1": {"match": 201, "total": 379, "accuracy": 0.5303430079155673}, "2": {"match": 160, "total": 316, "accuracy": 0.5063291139240507}, "0": {"match": 21, "total": 35, "accuracy": 0.6}}}
+{"id": "Q10357223_0", "wikidata_id": "Q10357223", "matched": true, "matched_mention": "Regina Bianca", "cultural_level": "1"}
+{"id": "Q10357223_1", "wikidata_id": "Q10357223", "matched": true, "matched_mention": "Regina Bianca", "cultural_level": "1"}
+{"id": "Q10357223_2", "wikidata_id": "Q10357223", "matched": true, "matched_mention": "Regina Bianca", "cultural_level": "1"}
+{"id": "Q1048249_0", "wikidata_id": "Q1048249", "matched": false, "matched_mention": "musica tradizionale italiana", "cultural_level": "2"}
+{"id": "Q1048249_1", "wikidata_id": "Q1048249", "matched": false, "matched_mention": "musica tradizionale italiana", "cultural_level": "2"}
+{"id": "Q1048249_2", "wikidata_id": "Q1048249", "matched": false, "matched_mention": "musica tradizionale italiana", "cultural_level": "2"}
+{"id": "Q105123210_0", "wikidata_id": "Q105123210", "matched": true, "matched_mention": "Dottoressa Doogie", "cultural_level": "1"}
+{"id": "Q105123210_1", "wikidata_id": "Q105123210", "matched": false, "matched_mention": "Dottoressa Doogie", "cultural_level": "1"}
+{"id": "Q105123210_2", "wikidata_id": "Q105123210", "matched": false, "matched_mention": "Dottoressa Doogie", "cultural_level": "1"}
+{"id": "Q1063425_0", "wikidata_id": "Q1063425", "matched": true, "matched_mention": "Torre di porcellana", "cultural_level": "1"}
+{"id": "Q1063425_1", "wikidata_id": "Q1063425", "matched": true, "matched_mention": "Torre di porcellana", "cultural_level": "1"}
+{"id": "Q1063425_2", "wikidata_id": "Q1063425", "matched": false, "matched_mention": "torre di porcellana", "cultural_level": "1"}
+{"id": "Q1066598_0", "wikidata_id": "Q1066598", "matched": true, "matched_mention": "la società aperta e i suoi nemici", "cultural_level": "1"}
+{"id": "Q1066598_1", "wikidata_id": "Q1066598", "matched": true, "matched_mention": "la società aperta e i suoi nemici", "cultural_level": "1"}
+{"id": "Q1066598_2", "wikidata_id": "Q1066598", "matched": true, "matched_mention": "la società aperta e i suoi nemici", "cultural_level": "1"}
+{"id": "Q1067463_0", "wikidata_id": "Q1067463", "matched": true, "matched_mention": "Monastero di Koutloumousiou", "cultural_level": "2"}
+{"id": "Q1067463_1", "wikidata_id": "Q1067463", "matched": false, "matched_mention": "Monastero di Koutloumousiou", "cultural_level": "2"}
+{"id": "Q1067463_2", "wikidata_id": "Q1067463", "matched": false, "matched_mention": "Monastero di Koutloumousiou", "cultural_level": "2"}
+{"id": "Q1068865_0", "wikidata_id": "Q1068865", "matched": true, "matched_mention": "Karin", "cultural_level": "2"}
+{"id": "Q1068865_1", "wikidata_id": "Q1068865", "matched": true, "matched_mention": "Karin", "cultural_level": "2"}
+{"id": "Q1068865_2", "wikidata_id": "Q1068865", "matched": true, "matched_mention": "Karin", "cultural_level": "2"}
+{"id": "Q1076874_0", "wikidata_id": "Q1076874", "matched": true, "matched_mention": "riso fritto", "cultural_level": "0"}
+{"id": "Q1076874_1", "wikidata_id": "Q1076874", "matched": true, "matched_mention": "riso fritto", "cultural_level": "0"}
+{"id": "Q1076874_2", "wikidata_id": "Q1076874", "matched": true, "matched_mention": "riso fritto", "cultural_level": "0"}
+{"id": "Q1080532_0", "wikidata_id": "Q1080532", "matched": false, "matched_mention": "McKlusky, metà uomo metà odio", "cultural_level": "0"}
+{"id": "Q1080532_1", "wikidata_id": "Q1080532", "matched": true, "matched_mention": "McKlusky, metà uomo metà odio", "cultural_level": "0"}
+{"id": "Q1080532_2", "wikidata_id": "Q1080532", "matched": true, "matched_mention": "McKlusky, metà uomo metà odio", "cultural_level": "0"}
+{"id": "Q1093267_0", "wikidata_id": "Q1093267", "matched": false, "matched_mention": "La corazzata Yamato", "cultural_level": "1"}
+{"id": "Q1093267_1", "wikidata_id": "Q1093267", "matched": false, "matched_mention": "La corazzata Yamato", "cultural_level": "1"}
+{"id": "Q1093267_2", "wikidata_id": "Q1093267", "matched": false, "matched_mention": "La corazzata Yamato", "cultural_level": "1"}
+{"id": "Q1108957_0", "wikidata_id": "Q1108957", "matched": false, "matched_mention": "Il pettirosso", "cultural_level": "1"}
+{"id": "Q1108957_1", "wikidata_id": "Q1108957", "matched": true, "matched_mention": "Il pettirosso", "cultural_level": "1"}
+{"id": "Q1108957_2", "wikidata_id": "Q1108957", "matched": false, "matched_mention": "Il pettirosso", "cultural_level": "1"}
+{"id": "Q111599822_0", "wikidata_id": "Q111599822", "matched": false, "matched_mention": "Una relazione passeggera", "cultural_level": "2"}
+{"id": "Q111599822_1", "wikidata_id": "Q111599822", "matched": true, "matched_mention": "Una relazione passeggera", "cultural_level": "2"}
+{"id": "Q111599822_2", "wikidata_id": "Q111599822", "matched": true, "matched_mention": "Una relazione passeggera", "cultural_level": "2"}
+{"id": "Q1120660_0", "wikidata_id": "Q1120660", "matched": true, "matched_mention": "Abbazia di Vezzolano", "cultural_level": "2"}
+{"id": "Q1120660_1", "wikidata_id": "Q1120660", "matched": true, "matched_mention": "Abbazia di Vezzolano", "cultural_level": "2"}
+{"id": "Q1120660_2", "wikidata_id": "Q1120660", "matched": true, "matched_mention": "Abbazia di Vezzolano", "cultural_level": "2"}
+{"id": "Q112339788_0", "wikidata_id": "Q112339788", "matched": false, "matched_mention": "Il villaggio dei dannati", "cultural_level": "2"}
+{"id": "Q112339788_1", "wikidata_id": "Q112339788", "matched": true, "matched_mention": "Il villaggio dei dannati", "cultural_level": "2"}
+{"id": "Q112339788_2", "wikidata_id": "Q112339788", "matched": true, "matched_mention": "Il villaggio dei dannati", "cultural_level": "2"}
+{"id": "Q11348976_0", "wikidata_id": "Q11348976", "matched": false, "matched_mention": "Rudolf alla ricerca della felicità", "cultural_level": "2"}
+{"id": "Q11348976_1", "wikidata_id": "Q11348976", "matched": false, "matched_mention": "Rudolf alla ricerca della felicità", "cultural_level": "2"}
+{"id": "Q11348976_2", "wikidata_id": "Q11348976", "matched": false, "matched_mention": "Rudolf alla ricerca della felicità", "cultural_level": "2"}
+{"id": "Q1136225_0", "wikidata_id": "Q1136225", "matched": true, "matched_mention": "S.P.Q.R. - Sembrano Proprio Quasi Romani", "cultural_level": "2"}
+{"id": "Q1136225_1", "wikidata_id": "Q1136225", "matched": false, "matched_mention": "S.P.Q.R. - Sembrano Proprio Quasi Romani", "cultural_level": "2"}
+{"id": "Q1136225_2", "wikidata_id": "Q1136225", "matched": false, "matched_mention": "S.P.Q.R. - Sembrano Proprio Quasi Romani", "cultural_level": "2"}
+{"id": "Q1149879_0", "wikidata_id": "Q1149879", "matched": false, "matched_mention": "Acciai grado SAE", "cultural_level": "1"}
+{"id": "Q1149879_1", "wikidata_id": "Q1149879", "matched": false, "matched_mention": "Acciai grado SAE", "cultural_level": "1"}
+{"id": "Q1149879_2", "wikidata_id": "Q1149879", "matched": true, "matched_mention": "acciai grado SAE", "cultural_level": "1"}
+{"id": "Q115749_0", "wikidata_id": "Q115749", "matched": false, "matched_mention": "Kuan meun ho", "cultural_level": "2"}
+{"id": "Q115749_1", "wikidata_id": "Q115749", "matched": false, "matched_mention": "Kuan meun ho", "cultural_level": "2"}
+{"id": "Q115749_2", "wikidata_id": "Q115749", "matched": false, "matched_mention": "Kuan meun ho", "cultural_level": "2"}
+{"id": "Q11621982_0", "wikidata_id": "Q11621982", "matched": true, "matched_mention": "farina di grano saraceno", "cultural_level": "0"}
+{"id": "Q11621982_1", "wikidata_id": "Q11621982", "matched": false, "matched_mention": "farina di grano saraceno", "cultural_level": "0"}
+{"id": "Q11621982_2", "wikidata_id": "Q11621982", "matched": false, "matched_mention": "farina di grano saraceno", "cultural_level": "0"}
+{"id": "Q1170423_0", "wikidata_id": "Q1170423", "matched": true, "matched_mention": "Il gioco dell'angelo", "cultural_level": "2"}
+{"id": "Q1170423_1", "wikidata_id": "Q1170423", "matched": true, "matched_mention": "Il gioco dell'angelo", "cultural_level": "2"}
+{"id": "Q1170423_2", "wikidata_id": "Q1170423", "matched": true, "matched_mention": "Il gioco dell'angelo", "cultural_level": "2"}
+{"id": "Q1170445_0", "wikidata_id": "Q1170445", "matched": false, "matched_mention": "La tela del ragno", "cultural_level": "1"}
+{"id": "Q1170445_1", "wikidata_id": "Q1170445", "matched": true, "matched_mention": "La tela del ragno", "cultural_level": "1"}
+{"id": "Q1170445_2", "wikidata_id": "Q1170445", "matched": false, "matched_mention": "La tela del ragno", "cultural_level": "1"}
+{"id": "Q11861_0", "wikidata_id": "Q11861", "matched": false, "matched_mention": "La principessa sul pisello", "cultural_level": "1"}
+{"id": "Q11861_1", "wikidata_id": "Q11861", "matched": true, "matched_mention": "La principessa sul pisello", "cultural_level": "1"}
+{"id": "Q11861_2", "wikidata_id": "Q11861", "matched": true, "matched_mention": "La principessa sul pisello", "cultural_level": "1"}
+{"id": "Q1193260_0", "wikidata_id": "Q1193260", "matched": false, "matched_mention": "Concerto per flauto, arpa e orchestra", "cultural_level": "1"}
+{"id": "Q1193260_1", "wikidata_id": "Q1193260", "matched": true, "matched_mention": "Concerto per flauto, arpa e orchestra", "cultural_level": "1"}
+{"id": "Q1193260_2", "wikidata_id": "Q1193260", "matched": true, "matched_mention": "Concerto per flauto, arpa e orchestra", "cultural_level": "1"}
+{"id": "Q1196220_0", "wikidata_id": "Q1196220", "matched": true, "matched_mention": "La fenice e la tortora", "cultural_level": "2"}
+{"id": "Q1196220_1", "wikidata_id": "Q1196220", "matched": true, "matched_mention": "La fenice e la tortora", "cultural_level": "2"}
+{"id": "Q1196220_2", "wikidata_id": "Q1196220", "matched": false, "matched_mention": "La fenice e la tortora", "cultural_level": "2"}
+{"id": "Q1199838_0", "wikidata_id": "Q1199838", "matched": false, "matched_mention": "Gabriele del Belgio", "cultural_level": "2"}
+{"id": "Q1199838_1", "wikidata_id": "Q1199838", "matched": true, "matched_mention": "Gabriele del Belgio", "cultural_level": "2"}
+{"id": "Q1199838_2", "wikidata_id": "Q1199838", "matched": true, "matched_mention": "Gabriele del Belgio", "cultural_level": "2"}
+{"id": "Q1201110_0", "wikidata_id": "Q1201110", "matched": true, "matched_mention": "In due s'indaga meglio", "cultural_level": "2"}
+{"id": "Q1201110_1", "wikidata_id": "Q1201110", "matched": false, "matched_mention": "In due s'indaga meglio", "cultural_level": "2"}
+{"id": "Q1201110_2", "wikidata_id": "Q1201110", "matched": true, "matched_mention": "In due s'indaga meglio", "cultural_level": "2"}
+{"id": "Q1216721_0", "wikidata_id": "Q1216721", "matched": true, "matched_mention": "Tamburi lontani", "cultural_level": "2"}
+{"id": "Q1216721_1", "wikidata_id": "Q1216721", "matched": true, "matched_mention": "Tamburi lontani", "cultural_level": "2"}
+{"id": "Q1216721_2", "wikidata_id": "Q1216721", "matched": true, "matched_mention": "Tamburi lontani", "cultural_level": "2"}
+{"id": "Q1217560_0", "wikidata_id": "Q1217560", "matched": false, "matched_mention": "Le galline selvatiche e l'amore", "cultural_level": "2"}
+{"id": "Q1217560_1", "wikidata_id": "Q1217560", "matched": false, "matched_mention": "Le galline selvatiche e l'amore", "cultural_level": "2"}
+{"id": "Q1217560_2", "wikidata_id": "Q1217560", "matched": false, "matched_mention": "Le galline selvatiche e l'amore", "cultural_level": "2"}
+{"id": "Q1218654_0", "wikidata_id": "Q1218654", "matched": false, "matched_mention": "La camera chiara. Nota sulla fotografia.", "cultural_level": "2"}
+{"id": "Q1218654_1", "wikidata_id": "Q1218654", "matched": false, "matched_mention": "La Camera Chiara", "cultural_level": "2"}
+{"id": "Q1218654_2", "wikidata_id": "Q1218654", "matched": true, "matched_mention": "camera lucida", "cultural_level": "2"}
+{"id": "Q1219505_0", "wikidata_id": "Q1219505", "matched": false, "matched_mention": "Le sette ultime parole del nostro Redentore in croce", "cultural_level": "2"}
+{"id": "Q1235125_0", "wikidata_id": "Q1235125", "matched": true, "matched_mention": "Nelle terre estreme", "cultural_level": "1"}
+{"id": "Q1235125_1", "wikidata_id": "Q1235125", "matched": true, "matched_mention": "Nelle terre estreme", "cultural_level": "1"}
+{"id": "Q1235125_2", "wikidata_id": "Q1235125", "matched": true, "matched_mention": "Nelle terre estreme", "cultural_level": "1"}
+{"id": "Q12512_0", "wikidata_id": "Q12512", "matched": false, "matched_mention": "Basilica di San Pietro", "cultural_level": "1"}
+{"id": "Q12512_1", "wikidata_id": "Q12512", "matched": true, "matched_mention": "basilica di San Pietro", "cultural_level": "1"}
+{"id": "Q12512_2", "wikidata_id": "Q12512", "matched": true, "matched_mention": "basilica di San Pietro", "cultural_level": "1"}
+{"id": "Q1258120_0", "wikidata_id": "Q1258120", "matched": true, "matched_mention": "Sigillo delle Hawaii", "cultural_level": "1"}
+{"id": "Q1258120_1", "wikidata_id": "Q1258120", "matched": false, "matched_mention": "Sigillo delle Hawaii", "cultural_level": "1"}
+{"id": "Q1258120_2", "wikidata_id": "Q1258120", "matched": false, "matched_mention": "Sigillo delle Hawaii", "cultural_level": "1"}
+{"id": "Q12810593_0", "wikidata_id": "Q12810593", "matched": true, "matched_mention": "Lo spopolatore", "cultural_level": "2"}
+{"id": "Q12810593_1", "wikidata_id": "Q12810593", "matched": false, "matched_mention": "Lo spopolatore", "cultural_level": "2"}
+{"id": "Q12810593_2", "wikidata_id": "Q12810593", "matched": true, "matched_mention": "Lo spopolatore", "cultural_level": "2"}
+{"id": "Q1296318_0", "wikidata_id": "Q1296318", "matched": false, "matched_mention": "Il crepuscolo degli idoli", "cultural_level": "1"}
+{"id": "Q1296318_1", "wikidata_id": "Q1296318", "matched": true, "matched_mention": "Il crepuscolo degli idoli", "cultural_level": "1"}
+{"id": "Q1296318_2", "wikidata_id": "Q1296318", "matched": false, "matched_mention": "Il crepuscolo degli idoli", "cultural_level": "1"}
+{"id": "Q129778_0", "wikidata_id": "Q129778", "matched": true, "matched_mention": "Cuore di tenebra", "cultural_level": "1"}
+{"id": "Q129778_1", "wikidata_id": "Q129778", "matched": true, "matched_mention": "Cuore di tenebra", "cultural_level": "1"}
+{"id": "Q129778_2", "wikidata_id": "Q129778", "matched": true, "matched_mention": "Cuore di tenebra", "cultural_level": "1"}
+{"id": "Q129929_0", "wikidata_id": "Q129929", "matched": false, "matched_mention": "Il cannocchiale d'ambra", "cultural_level": "1"}
+{"id": "Q129929_1", "wikidata_id": "Q129929", "matched": false, "matched_mention": "Il cannocchiale d'ambra", "cultural_level": "1"}
+{"id": "Q129929_2", "wikidata_id": "Q129929", "matched": true, "matched_mention": "Il cannocchiale d'ambra", "cultural_level": "1"}
+{"id": "Q1304614_0", "wikidata_id": "Q1304614", "matched": true, "matched_mention": "Il visone sulla pelle", "cultural_level": "1"}
+{"id": "Q1304614_1", "wikidata_id": "Q1304614", "matched": true, "matched_mention": "Il visone sulla pelle", "cultural_level": "1"}
+{"id": "Q1304614_2", "wikidata_id": "Q1304614", "matched": false, "matched_mention": "Il visone sulla pelle", "cultural_level": "1"}
+{"id": "Q1304650_0", "wikidata_id": "Q1304650", "matched": false, "matched_mention": "Ein Heldenleben", "cultural_level": "1"}
+{"id": "Q1304650_1", "wikidata_id": "Q1304650", "matched": false, "matched_mention": "Ein Heldenleben", "cultural_level": "1"}
+{"id": "Q1304650_2", "wikidata_id": "Q1304650", "matched": false, "matched_mention": "Ein Heldenleben", "cultural_level": "1"}
+{"id": "Q131107_0", "wikidata_id": "Q131107", "matched": true, "matched_mention": "Seconda lettera ai Tessalonicesi", "cultural_level": "1"}
+{"id": "Q131107_1", "wikidata_id": "Q131107", "matched": true, "matched_mention": "Seconda lettera ai Tessalonicesi", "cultural_level": "1"}
+{"id": "Q131107_2", "wikidata_id": "Q131107", "matched": true, "matched_mention": "Seconda lettera ai Tessalonicesi", "cultural_level": "1"}
+{"id": "Q131115_0", "wikidata_id": "Q131115", "matched": false, "matched_mention": "Prima lettera ai Tessalonicesi", "cultural_level": "1"}
+{"id": "Q131115_1", "wikidata_id": "Q131115", "matched": false, "matched_mention": "Prima lettera ai Tessalonicesi", "cultural_level": "1"}
+{"id": "Q131115_2", "wikidata_id": "Q131115", "matched": true, "matched_mention": "Prima lettera ai Tessalonicesi", "cultural_level": "1"}
+{"id": "Q131635_0", "wikidata_id": "Q131635", "matched": true, "matched_mention": "Libro di Esdra", "cultural_level": "2"}
+{"id": "Q131635_1", "wikidata_id": "Q131635", "matched": false, "matched_mention": "Libro di Esdra", "cultural_level": "2"}
+{"id": "Q131635_2", "wikidata_id": "Q131635", "matched": true, "matched_mention": "Libro di Esdra", "cultural_level": "2"}
+{"id": "Q1327581_0", "wikidata_id": "Q1327581", "matched": false, "matched_mention": "Ecco Pippo!", "cultural_level": "1"}
+{"id": "Q1327581_1", "wikidata_id": "Q1327581", "matched": true, "matched_mention": "Ecco Pippo!", "cultural_level": "1"}
+{"id": "Q1327581_2", "wikidata_id": "Q1327581", "matched": false, "matched_mention": "Ecco Pippo!", "cultural_level": "1"}
+{"id": "Q1329801_0", "wikidata_id": "Q1329801", "matched": false, "matched_mention": "Ordine costantiniano di San Giorgio", "cultural_level": "2"}
+{"id": "Q1329801_1", "wikidata_id": "Q1329801", "matched": false, "matched_mention": "Ordine costantiniano di San Giorgio", "cultural_level": "2"}
+{"id": "Q1329801_2", "wikidata_id": "Q1329801", "matched": true, "matched_mention": "Ordine costantiniano di San Giorgio", "cultural_level": "2"}
+{"id": "Q1345873_0", "wikidata_id": "Q1345873", "matched": false, "matched_mention": "Tabacco da masticare", "cultural_level": "2"}
+{"id": "Q1345873_1", "wikidata_id": "Q1345873", "matched": true, "matched_mention": "tabacco da masticare", "cultural_level": "2"}
+{"id": "Q1345873_2", "wikidata_id": "Q1345873", "matched": true, "matched_mention": "Tabacco da masticare", "cultural_level": "2"}
+{"id": "Q1349941_0", "wikidata_id": "Q1349941", "matched": false, "matched_mention": "Quintetto della trota", "cultural_level": "1"}
+{"id": "Q1349941_1", "wikidata_id": "Q1349941", "matched": false, "matched_mention": "Quintetto della trota", "cultural_level": "1"}
+{"id": "Q1349941_2", "wikidata_id": "Q1349941", "matched": false, "matched_mention": "Quintetto della trota", "cultural_level": "1"}
+{"id": "Q137380_0", "wikidata_id": "Q137380", "matched": false, "matched_mention": "Natale a Castlebury Hall", "cultural_level": "2"}
+{"id": "Q137380_1", "wikidata_id": "Q137380", "matched": true, "matched_mention": "Natale a Castlebury Hall", "cultural_level": "2"}
+{"id": "Q137380_2", "wikidata_id": "Q137380", "matched": false, "matched_mention": "Natale a Castlebury Hall", "cultural_level": "2"}
+{"id": "Q1381934_0", "wikidata_id": "Q1381934", "matched": true, "matched_mention": "Casa Ipat'ev", "cultural_level": "1"}
+{"id": "Q1381934_1", "wikidata_id": "Q1381934", "matched": false, "matched_mention": "Casa Ipat'ev", "cultural_level": "1"}
+{"id": "Q1381934_2", "wikidata_id": "Q1381934", "matched": true, "matched_mention": "Casa Ipat'ev", "cultural_level": "1"}
+{"id": "Q1421396_0", "wikidata_id": "Q1421396", "matched": true, "matched_mention": "Monastero di Valaam", "cultural_level": "1"}
+{"id": "Q1421396_1", "wikidata_id": "Q1421396", "matched": true, "matched_mention": "Monastero di Valaam", "cultural_level": "1"}
+{"id": "Q1421396_2", "wikidata_id": "Q1421396", "matched": true, "matched_mention": "Monastero di Valaam", "cultural_level": "1"}
+{"id": "Q1434098_0", "wikidata_id": "Q1434098", "matched": false, "matched_mention": "Olio di Noci", "cultural_level": "0"}
+{"id": "Q1434098_1", "wikidata_id": "Q1434098", "matched": true, "matched_mention": "Olio di noci", "cultural_level": "0"}
+{"id": "Q1434098_2", "wikidata_id": "Q1434098", "matched": true, "matched_mention": "olio di noci", "cultural_level": "0"}
+{"id": "Q1435835_0", "wikidata_id": "Q1435835", "matched": false, "matched_mention": "Fontane di Roma", "cultural_level": "1"}
+{"id": "Q1435835_1", "wikidata_id": "Q1435835", "matched": false, "matched_mention": "Fontane di Roma", "cultural_level": "1"}
+{"id": "Q1435835_2", "wikidata_id": "Q1435835", "matched": true, "matched_mention": "Fontane di Roma", "cultural_level": "1"}
+{"id": "Q1444658_0", "wikidata_id": "Q1444658", "matched": false, "matched_mention": "I Fantastici Quattro", "cultural_level": "1"}
+{"id": "Q1444658_1", "wikidata_id": "Q1444658", "matched": false, "matched_mention": "I Fantastici Quattro", "cultural_level": "1"}
+{"id": "Q1444658_2", "wikidata_id": "Q1444658", "matched": true, "matched_mention": "I Fantastici Quattro", "cultural_level": "1"}
+{"id": "Q14641971_0", "wikidata_id": "Q14641971", "matched": false, "matched_mention": "Bibbia Eliot degli Indiani d'America", "cultural_level": "2"}
+{"id": "Q14641971_1", "wikidata_id": "Q14641971", "matched": false, "matched_mention": "Bibbia Eliot degli Indiani d'America", "cultural_level": "2"}
+{"id": "Q14641971_2", "wikidata_id": "Q14641971", "matched": false, "matched_mention": "Bibbia Eliot degli Indiani d'America", "cultural_level": "2"}
+{"id": "Q1476098_0", "wikidata_id": "Q1476098", "matched": true, "matched_mention": "Coro nuziale", "cultural_level": "1"}
+{"id": "Q1476098_1", "wikidata_id": "Q1476098", "matched": true, "matched_mention": "Coro nuziale", "cultural_level": "1"}
+{"id": "Q1476098_2", "wikidata_id": "Q1476098", "matched": false, "matched_mention": "coro nuziale", "cultural_level": "1"}
+{"id": "Q1486444_0", "wikidata_id": "Q1486444", "matched": false, "matched_mention": "I cacciatori della notte", "cultural_level": "2"}
+{"id": "Q1486444_1", "wikidata_id": "Q1486444", "matched": true, "matched_mention": "I cacciatori della notte", "cultural_level": "2"}
+{"id": "Q1486444_2", "wikidata_id": "Q1486444", "matched": false, "matched_mention": "I cacciatori della notte", "cultural_level": "2"}
+{"id": "Q152964_0", "wikidata_id": "Q152964", "matched": true, "matched_mention": "insalata di patate", "cultural_level": "0"}
+{"id": "Q152964_1", "wikidata_id": "Q152964", "matched": false, "matched_mention": "insalata di patate", "cultural_level": "0"}
+{"id": "Q152964_2", "wikidata_id": "Q152964", "matched": false, "matched_mention": "insalata di patate", "cultural_level": "0"}
+{"id": "Q1539509_0", "wikidata_id": "Q1539509", "matched": false, "matched_mention": "L'uomo invisibile", "cultural_level": "1"}
+{"id": "Q1539509_1", "wikidata_id": "Q1539509", "matched": false, "matched_mention": "L'uomo invisibile", "cultural_level": "1"}
+{"id": "Q1539509_2", "wikidata_id": "Q1539509", "matched": true, "matched_mention": "L'uomo invisibile", "cultural_level": "1"}
+{"id": "Q154423_0", "wikidata_id": "Q154423", "matched": false, "matched_mention": "Maud del Galles", "cultural_level": "2"}
+{"id": "Q154423_1", "wikidata_id": "Q154423", "matched": true, "matched_mention": "Maud del Galles", "cultural_level": "2"}
+{"id": "Q154423_2", "wikidata_id": "Q154423", "matched": true, "matched_mention": "Maud del Galles", "cultural_level": "2"}
+{"id": "Q1595364_0", "wikidata_id": "Q1595364", "matched": false, "matched_mention": "Počajivska Lavra", "cultural_level": "2"}
+{"id": "Q1595364_1", "wikidata_id": "Q1595364", "matched": false, "matched_mention": "Počajivska Lavra", "cultural_level": "2"}
+{"id": "Q1595364_2", "wikidata_id": "Q1595364", "matched": false, "matched_mention": "Počajivska Lavra", "cultural_level": "2"}
+{"id": "Q160341_0", "wikidata_id": "Q160341", "matched": true, "matched_mention": "Edoardo IV d'Inghilterra", "cultural_level": "1"}
+{"id": "Q163138_0", "wikidata_id": "Q163138", "matched": false, "matched_mention": "La Creazione", "cultural_level": "1"}
+{"id": "Q163138_1", "wikidata_id": "Q163138", "matched": true, "matched_mention": "La Creazione", "cultural_level": "1"}
+{"id": "Q163138_2", "wikidata_id": "Q163138", "matched": false, "matched_mention": "La Creazione", "cultural_level": "1"}
+{"id": "Q1631423_0", "wikidata_id": "Q1631423", "matched": true, "matched_mention": "Il grande coltello", "cultural_level": "1"}
+{"id": "Q1631423_1", "wikidata_id": "Q1631423", "matched": true, "matched_mention": "Il grande coltello", "cultural_level": "1"}
+{"id": "Q1631423_2", "wikidata_id": "Q1631423", "matched": false, "matched_mention": "Il grande coltello", "cultural_level": "1"}
+{"id": "Q163493_0", "wikidata_id": "Q163493", "matched": false, "matched_mention": "Sinfonia n. 1", "cultural_level": "1"}
+{"id": "Q163493_1", "wikidata_id": "Q163493", "matched": false, "matched_mention": "Sinfonia n. 1", "cultural_level": "1"}
+{"id": "Q163493_2", "wikidata_id": "Q163493", "matched": true, "matched_mention": "Sinfonia n. 1", "cultural_level": "1"}
+{"id": "Q163571_0", "wikidata_id": "Q163571", "matched": true, "matched_mention": "Sinfonia n. 1", "cultural_level": "1"}
+{"id": "Q163571_1", "wikidata_id": "Q163571", "matched": true, "matched_mention": "Sinfonia n. 1", "cultural_level": "1"}
+{"id": "Q163571_2", "wikidata_id": "Q163571", "matched": false, "matched_mention": "Sinfonia n. 1", "cultural_level": "1"}
+{"id": "Q1646073_0", "wikidata_id": "Q1646073", "matched": true, "matched_mention": "Guerra dell'Anello", "cultural_level": "1"}
+{"id": "Q1646073_1", "wikidata_id": "Q1646073", "matched": false, "matched_mention": "guerra dell'Anello", "cultural_level": "1"}
+{"id": "Q1646073_2", "wikidata_id": "Q1646073", "matched": true, "matched_mention": "Guerra dell'Anello", "cultural_level": "1"}
+{"id": "Q1648509_0", "wikidata_id": "Q1648509", "matched": false, "matched_mention": "Mar'ja Bolkonskaja", "cultural_level": "2"}
+{"id": "Q1648509_1", "wikidata_id": "Q1648509", "matched": true, "matched_mention": "Mar'ja Bolkonskaja", "cultural_level": "2"}
+{"id": "Q1648509_2", "wikidata_id": "Q1648509", "matched": true, "matched_mention": "Mar'ja Bolkonskaja", "cultural_level": "2"}
+{"id": "Q16529759_0", "wikidata_id": "Q16529759", "matched": true, "matched_mention": "Un'estate in Provenza", "cultural_level": "2"}
+{"id": "Q16529759_1", "wikidata_id": "Q16529759", "matched": true, "matched_mention": "Un'estate in Provenza", "cultural_level": "2"}
+{"id": "Q165508_0", "wikidata_id": "Q165508", "matched": true, "matched_mention": "stemma della Russia", "cultural_level": "1"}
+{"id": "Q165508_1", "wikidata_id": "Q165508", "matched": true, "matched_mention": "stemma della Russia", "cultural_level": "1"}
+{"id": "Q165508_2", "wikidata_id": "Q165508", "matched": true, "matched_mention": "stemma della Russia", "cultural_level": "1"}
+{"id": "Q170867_0", "wikidata_id": "Q170867", "matched": true, "matched_mention": "stemma del Messico", "cultural_level": "2"}
+{"id": "Q170867_1", "wikidata_id": "Q170867", "matched": true, "matched_mention": "stemma del Messico", "cultural_level": "2"}
+{"id": "Q170867_2", "wikidata_id": "Q170867", "matched": true, "matched_mention": "stemma del Messico", "cultural_level": "2"}
+{"id": "Q1747269_0", "wikidata_id": "Q1747269", "matched": true, "matched_mention": "Bambini nel tempo", "cultural_level": "2"}
+{"id": "Q1747269_1", "wikidata_id": "Q1747269", "matched": false, "matched_mention": "Bambini nel tempo", "cultural_level": "2"}
+{"id": "Q1747269_2", "wikidata_id": "Q1747269", "matched": false, "matched_mention": "Bambini nel tempo", "cultural_level": "2"}
+{"id": "Q1753492_0", "wikidata_id": "Q1753492", "matched": false, "matched_mention": "Torre di guardia della Justice League", "cultural_level": "1"}
+{"id": "Q1753492_1", "wikidata_id": "Q1753492", "matched": false, "matched_mention": "Torre di guardia della Justice League", "cultural_level": "1"}
+{"id": "Q1753492_2", "wikidata_id": "Q1753492", "matched": false, "matched_mention": "Torre di guardia della Justice League", "cultural_level": "1"}
+{"id": "Q1757003_0", "wikidata_id": "Q1757003", "matched": true, "matched_mention": "olio di semi di papavero", "cultural_level": "0"}
+{"id": "Q1757003_1", "wikidata_id": "Q1757003", "matched": false, "matched_mention": "olio di semi di papavero", "cultural_level": "0"}
+{"id": "Q1757003_2", "wikidata_id": "Q1757003", "matched": true, "matched_mention": "olio di semi di papavero", "cultural_level": "0"}
+{"id": "Q176253_0", "wikidata_id": "Q176253", "matched": true, "matched_mention": "Caterina di Braganza", "cultural_level": "1"}
+{"id": "Q176253_1", "wikidata_id": "Q176253", "matched": true, "matched_mention": "Caterina di Braganza", "cultural_level": "1"}
+{"id": "Q176253_2", "wikidata_id": "Q176253", "matched": true, "matched_mention": "Caterina di Braganza", "cultural_level": "1"}
+{"id": "Q1771634_0", "wikidata_id": "Q1771634", "matched": false, "matched_mention": "Petzi", "cultural_level": "2"}
+{"id": "Q1771634_1", "wikidata_id": "Q1771634", "matched": false, "matched_mention": "Petzi", "cultural_level": "2"}
+{"id": "Q1771634_2", "wikidata_id": "Q1771634", "matched": true, "matched_mention": "Petzi", "cultural_level": "2"}
+{"id": "Q181324_0", "wikidata_id": "Q181324", "matched": true, "matched_mention": "torre di Ostankino", "cultural_level": "1"}
+{"id": "Q181324_1", "wikidata_id": "Q181324", "matched": false, "matched_mention": "torre di Ostankino", "cultural_level": "1"}
+{"id": "Q181324_2", "wikidata_id": "Q181324", "matched": true, "matched_mention": "torre di Ostankino", "cultural_level": "1"}
+{"id": "Q18209237_0", "wikidata_id": "Q18209237", "matched": true, "matched_mention": "Uomini e no", "cultural_level": "2"}
+{"id": "Q18209237_1", "wikidata_id": "Q18209237", "matched": true, "matched_mention": "Uomini e no", "cultural_level": "2"}
+{"id": "Q18209237_2", "wikidata_id": "Q18209237", "matched": true, "matched_mention": "Uomini e no", "cultural_level": "2"}
+{"id": "Q18214749_0", "wikidata_id": "Q18214749", "matched": false, "matched_mention": "La festa dell'insignificanza", "cultural_level": "2"}
+{"id": "Q18214749_1", "wikidata_id": "Q18214749", "matched": true, "matched_mention": "La festa dell'insignificanza", "cultural_level": "2"}
+{"id": "Q18214749_2", "wikidata_id": "Q18214749", "matched": false, "matched_mention": "La festa dell'insignificanza", "cultural_level": "2"}
+{"id": "Q182502_0", "wikidata_id": "Q182502", "matched": false, "matched_mention": "Angeli e demoni", "cultural_level": "1"}
+{"id": "Q182502_1", "wikidata_id": "Q182502", "matched": true, "matched_mention": "Angeli e demoni", "cultural_level": "1"}
+{"id": "Q182502_2", "wikidata_id": "Q182502", "matched": true, "matched_mention": "Angeli e demoni", "cultural_level": "1"}
+{"id": "Q183536_0", "wikidata_id": "Q183536", "matched": true, "matched_mention": "Torre di Tokyo", "cultural_level": "1"}
+{"id": "Q183536_1", "wikidata_id": "Q183536", "matched": false, "matched_mention": "Torre di Tokyo", "cultural_level": "1"}
+{"id": "Q183536_2", "wikidata_id": "Q183536", "matched": true, "matched_mention": "Torre di Tokyo", "cultural_level": "1"}
+{"id": "Q18643686_0", "wikidata_id": "Q18643686", "matched": true, "matched_mention": "Braccialetti di Wonder Woman", "cultural_level": "2"}
+{"id": "Q18643686_1", "wikidata_id": "Q18643686", "matched": true, "matched_mention": "Braccialetti di Wonder Woman", "cultural_level": "2"}
+{"id": "Q18643686_2", "wikidata_id": "Q18643686", "matched": true, "matched_mention": "Braccialetti di Wonder Woman", "cultural_level": "2"}
+{"id": "Q188073_0", "wikidata_id": "Q188073", "matched": true, "matched_mention": "Sinfonia n. 14", "cultural_level": "1"}
+{"id": "Q188073_1", "wikidata_id": "Q188073", "matched": true, "matched_mention": "Sinfonia n. 14", "cultural_level": "1"}
+{"id": "Q188073_2", "wikidata_id": "Q188073", "matched": true, "matched_mention": "Sinfonia n. 14", "cultural_level": "1"}
+{"id": "Q194474_0", "wikidata_id": "Q194474", "matched": true, "matched_mention": "Cattedrale di Cristo Salvatore", "cultural_level": "1"}
+{"id": "Q194474_1", "wikidata_id": "Q194474", "matched": true, "matched_mention": "Cattedrale di Cristo Salvatore", "cultural_level": "1"}
+{"id": "Q194474_2", "wikidata_id": "Q194474", "matched": true, "matched_mention": "Cattedrale di Cristo Salvatore", "cultural_level": "1"}
+{"id": "Q19794729_0", "wikidata_id": "Q19794729", "matched": false, "matched_mention": "Butakhae-yo, eomma", "cultural_level": "2"}
+{"id": "Q19794729_1", "wikidata_id": "Q19794729", "matched": true, "matched_mention": "Butakhae-yo, eomma", "cultural_level": "2"}
+{"id": "Q19794729_2", "wikidata_id": "Q19794729", "matched": true, "matched_mention": "Butakhae-yo, eomma", "cultural_level": "2"}
+{"id": "Q1994481_0", "wikidata_id": "Q1994481", "matched": false, "matched_mention": "Pallottolo Bill", "cultural_level": "2"}
+{"id": "Q1994481_1", "wikidata_id": "Q1994481", "matched": false, "matched_mention": "Pallottolo Bill", "cultural_level": "2"}
+{"id": "Q1994481_2", "wikidata_id": "Q1994481", "matched": false, "matched_mention": "Pallottolo Bill", "cultural_level": "2"}
+{"id": "Q2052363_0", "wikidata_id": "Q2052363", "matched": true, "matched_mention": "Festa Mobile", "cultural_level": "1"}
+{"id": "Q2052363_1", "wikidata_id": "Q2052363", "matched": false, "matched_mention": "Festa mobile", "cultural_level": "1"}
+{"id": "Q2052363_2", "wikidata_id": "Q2052363", "matched": true, "matched_mention": "Festa mobile", "cultural_level": "1"}
+{"id": "Q20644862_0", "wikidata_id": "Q20644862", "matched": true, "matched_mention": "tridente di Poseidone", "cultural_level": "1"}
+{"id": "Q20644862_1", "wikidata_id": "Q20644862", "matched": true, "matched_mention": "tridente di Poseidone", "cultural_level": "1"}
+{"id": "Q20644862_2", "wikidata_id": "Q20644862", "matched": false, "matched_mention": "tridente di Poseidone", "cultural_level": "1"}
+{"id": "Q2076491_0", "wikidata_id": "Q2076491", "matched": false, "matched_mention": "Canti Hurriti", "cultural_level": "2"}
+{"id": "Q2076491_1", "wikidata_id": "Q2076491", "matched": false, "matched_mention": "Canti Hurriti", "cultural_level": "2"}
+{"id": "Q2076491_2", "wikidata_id": "Q2076491", "matched": false, "matched_mention": "Canti Hurriti", "cultural_level": "2"}
+{"id": "Q2087293_0", "wikidata_id": "Q2087293", "matched": true, "matched_mention": "Mano della Gloria", "cultural_level": "2"}
+{"id": "Q2087293_1", "wikidata_id": "Q2087293", "matched": true, "matched_mention": "Mano della Gloria", "cultural_level": "2"}
+{"id": "Q2087293_2", "wikidata_id": "Q2087293", "matched": false, "matched_mention": "Mano della Gloria", "cultural_level": "2"}
+{"id": "Q20875_0", "wikidata_id": "Q20875", "matched": false, "matched_mention": "Edoardo VII del Regno Unito", "cultural_level": "1"}
+{"id": "Q20875_1", "wikidata_id": "Q20875", "matched": true, "matched_mention": "Edoardo VII", "cultural_level": "1"}
+{"id": "Q20875_2", "wikidata_id": "Q20875", "matched": true, "matched_mention": "Edoardo VII", "cultural_level": "1"}
+{"id": "Q2090950_0", "wikidata_id": "Q2090950", "matched": true, "matched_mention": "musica bizantina", "cultural_level": "1"}
+{"id": "Q2090950_1", "wikidata_id": "Q2090950", "matched": true, "matched_mention": "musica bizantina", "cultural_level": "1"}
+{"id": "Q2090950_2", "wikidata_id": "Q2090950", "matched": true, "matched_mention": "musica bizantina", "cultural_level": "1"}
+{"id": "Q2099804_0", "wikidata_id": "Q2099804", "matched": true, "matched_mention": "Pluto canterino", "cultural_level": "2"}
+{"id": "Q2099804_1", "wikidata_id": "Q2099804", "matched": false, "matched_mention": "Pluto canterino", "cultural_level": "2"}
+{"id": "Q2099804_2", "wikidata_id": "Q2099804", "matched": true, "matched_mention": "Pluto canterino", "cultural_level": "2"}
+{"id": "Q210230_0", "wikidata_id": "Q210230", "matched": false, "matched_mention": "Concerto per pianoforte e orchestra n. 2", "cultural_level": "1"}
+{"id": "Q210230_1", "wikidata_id": "Q210230", "matched": false, "matched_mention": "Concerto per pianoforte e orchestra n. 2", "cultural_level": "1"}
+{"id": "Q210230_2", "wikidata_id": "Q210230", "matched": false, "matched_mention": "Concerto per pianoforte e orchestra n. 2", "cultural_level": "1"}
+{"id": "Q210549_0", "wikidata_id": "Q210549", "matched": false, "matched_mention": "Sinfonia n. 2", "cultural_level": "1"}
+{"id": "Q210549_1", "wikidata_id": "Q210549", "matched": false, "matched_mention": "Sinfonia n. 2", "cultural_level": "1"}
+{"id": "Q210549_2", "wikidata_id": "Q210549", "matched": false, "matched_mention": "Sinfonia n. 2", "cultural_level": "1"}
+{"id": "Q210577_0", "wikidata_id": "Q210577", "matched": false, "matched_mention": "sinfonia n. 2", "cultural_level": "1"}
+{"id": "Q210577_1", "wikidata_id": "Q210577", "matched": false, "matched_mention": "sinfonia n. 2", "cultural_level": "1"}
+{"id": "Q210577_2", "wikidata_id": "Q210577", "matched": false, "matched_mention": "sinfonia n. 2", "cultural_level": "1"}
+{"id": "Q2107711_0", "wikidata_id": "Q2107711", "matched": true, "matched_mention": "famiglia Potter", "cultural_level": "1"}
+{"id": "Q2107711_1", "wikidata_id": "Q2107711", "matched": false, "matched_mention": "famiglia Potter", "cultural_level": "1"}
+{"id": "Q2107711_2", "wikidata_id": "Q2107711", "matched": false, "matched_mention": "famiglia Potter", "cultural_level": "1"}
+{"id": "Q212201_0", "wikidata_id": "Q212201", "matched": false, "matched_mention": "Priorato di Sion", "cultural_level": "1"}
+{"id": "Q212201_1", "wikidata_id": "Q212201", "matched": true, "matched_mention": "Priorato di Sion", "cultural_level": "1"}
+{"id": "Q212201_2", "wikidata_id": "Q212201", "matched": true, "matched_mention": "Priorato di Sion", "cultural_level": "1"}
+{"id": "Q21481803_0", "wikidata_id": "Q21481803", "matched": true, "matched_mention": "Saimdang, bich-ui ilgi", "cultural_level": "2"}
+{"id": "Q21481803_1", "wikidata_id": "Q21481803", "matched": true, "matched_mention": "Saimdang, bich-ui ilgi", "cultural_level": "2"}
+{"id": "Q21481803_2", "wikidata_id": "Q21481803", "matched": true, "matched_mention": "Saimdang, bich-ui ilgi", "cultural_level": "2"}
+{"id": "Q22121056_0", "wikidata_id": "Q22121056", "matched": true, "matched_mention": "Dovremmo essere tutti femministi", "cultural_level": "1"}
+{"id": "Q22121056_1", "wikidata_id": "Q22121056", "matched": false, "matched_mention": "Dovremmo essere tutti femministi", "cultural_level": "1"}
+{"id": "Q22121056_2", "wikidata_id": "Q22121056", "matched": true, "matched_mention": "Dovremmo essere tutti femministi", "cultural_level": "1"}
+{"id": "Q223525_0", "wikidata_id": "Q223525", "matched": false, "matched_mention": "Sinfonia n. 3", "cultural_level": "1"}
+{"id": "Q223525_1", "wikidata_id": "Q223525", "matched": false, "matched_mention": "Sinfonia n. 3", "cultural_level": "1"}
+{"id": "Q223525_2", "wikidata_id": "Q223525", "matched": false, "matched_mention": "Sinfonia n. 3", "cultural_level": "1"}
+{"id": "Q223540_0", "wikidata_id": "Q223540", "matched": false, "matched_mention": "Sinfonia n. 3", "cultural_level": "1"}
+{"id": "Q223540_1", "wikidata_id": "Q223540", "matched": true, "matched_mention": "Sinfonia n. 3", "cultural_level": "1"}
+{"id": "Q223540_2", "wikidata_id": "Q223540", "matched": false, "matched_mention": "Sinfonia n. 3", "cultural_level": "1"}
+{"id": "Q2272243_0", "wikidata_id": "Q2272243", "matched": true, "matched_mention": "Fortezza di Vyborg", "cultural_level": "2"}
+{"id": "Q2272243_1", "wikidata_id": "Q2272243", "matched": false, "matched_mention": "Fortezza di Vyborg", "cultural_level": "2"}
+{"id": "Q2272243_2", "wikidata_id": "Q2272243", "matched": true, "matched_mention": "Fortezza di Vyborg", "cultural_level": "2"}
+{"id": "Q227963_0", "wikidata_id": "Q227963", "matched": true, "matched_mention": "papa Giovanni XVII", "cultural_level": "2"}
+{"id": "Q227963_1", "wikidata_id": "Q227963", "matched": false, "matched_mention": "papa Giovanni XVII", "cultural_level": "2"}
+{"id": "Q227963_2", "wikidata_id": "Q227963", "matched": true, "matched_mention": "Giovanni XVII", "cultural_level": "2"}
+{"id": "Q2290357_0", "wikidata_id": "Q2290357", "matched": true, "matched_mention": "Madre e figlio", "cultural_level": "2"}
+{"id": "Q2290357_1", "wikidata_id": "Q2290357", "matched": true, "matched_mention": "Madre e figlio", "cultural_level": "2"}
+{"id": "Q2290357_2", "wikidata_id": "Q2290357", "matched": true, "matched_mention": "Madre e figlio", "cultural_level": "2"}
+{"id": "Q2299873_0", "wikidata_id": "Q2299873", "matched": true, "matched_mention": "XIII - Il complotto", "cultural_level": "2"}
+{"id": "Q2299873_1", "wikidata_id": "Q2299873", "matched": true, "matched_mention": "XIII - Il complotto", "cultural_level": "2"}
+{"id": "Q2299873_2", "wikidata_id": "Q2299873", "matched": false, "matched_mention": "XIII - Il complotto", "cultural_level": "2"}
+{"id": "Q2307466_0", "wikidata_id": "Q2307466", "matched": false, "matched_mention": "Il signore resta a pranzo", "cultural_level": "2"}
+{"id": "Q2307466_1", "wikidata_id": "Q2307466", "matched": false, "matched_mention": "Il signore resta a pranzo", "cultural_level": "2"}
+{"id": "Q2307466_2", "wikidata_id": "Q2307466", "matched": false, "matched_mention": "Il signore resta a pranzo", "cultural_level": "2"}
+{"id": "Q232367_0", "wikidata_id": "Q232367", "matched": false, "matched_mention": "Sinfonia n. 41", "cultural_level": "1"}
+{"id": "Q232367_1", "wikidata_id": "Q232367", "matched": false, "matched_mention": "Symphony No. 41", "cultural_level": "1"}
+{"id": "Q232367_2", "wikidata_id": "Q232367", "matched": false, "matched_mention": "Symphony No. 41", "cultural_level": "1"}
+{"id": "Q2325522_0", "wikidata_id": "Q2325522", "matched": true, "matched_mention": "Padre Tempo", "cultural_level": "1"}
+{"id": "Q2325522_1", "wikidata_id": "Q2325522", "matched": false, "matched_mention": "Padre Tempo", "cultural_level": "1"}
+{"id": "Q2325522_2", "wikidata_id": "Q2325522", "matched": true, "matched_mention": "Padre Tempo", "cultural_level": "1"}
+{"id": "Q2338149_0", "wikidata_id": "Q2338149", "matched": false, "matched_mention": "Che papà Braccio di Ferro", "cultural_level": "1"}
+{"id": "Q2338149_1", "wikidata_id": "Q2338149", "matched": false, "matched_mention": "Che papà Braccio di Ferro", "cultural_level": "1"}
+{"id": "Q2338149_2", "wikidata_id": "Q2338149", "matched": false, "matched_mention": "Che papà Braccio di Ferro", "cultural_level": "1"}
+{"id": "Q235920_0", "wikidata_id": "Q235920", "matched": true, "matched_mention": "Stefano VII", "cultural_level": "1"}
+{"id": "Q235920_1", "wikidata_id": "Q235920", "matched": true, "matched_mention": "Stefano VII", "cultural_level": "1"}
+{"id": "Q235920_2", "wikidata_id": "Q235920", "matched": true, "matched_mention": "Stefano VII", "cultural_level": "1"}
+{"id": "Q2375145_0", "wikidata_id": "Q2375145", "matched": false, "matched_mention": "Parco Sokolniki", "cultural_level": "1"}
+{"id": "Q2375145_1", "wikidata_id": "Q2375145", "matched": false, "matched_mention": "Parco Sokolniki", "cultural_level": "1"}
+{"id": "Q2375145_2", "wikidata_id": "Q2375145", "matched": false, "matched_mention": "Parco Sokolniki", "cultural_level": "1"}
+{"id": "Q239683_0", "wikidata_id": "Q239683", "matched": false, "matched_mention": "Concerto per pianoforte e orchestra n. 5", "cultural_level": "2"}
+{"id": "Q239683_1", "wikidata_id": "Q239683", "matched": false, "matched_mention": "Concerto per pianoforte e orchestra n. 5", "cultural_level": "2"}
+{"id": "Q239683_2", "wikidata_id": "Q239683", "matched": false, "matched_mention": "Concerto per pianoforte e orchestra n. 5", "cultural_level": "2"}
+{"id": "Q2422889_0", "wikidata_id": "Q2422889", "matched": false, "matched_mention": "Ritratto di giovane uomo", "cultural_level": "2"}
+{"id": "Q2422889_1", "wikidata_id": "Q2422889", "matched": false, "matched_mention": "Ritratto di giovane uomo", "cultural_level": "2"}
+{"id": "Q2422889_2", "wikidata_id": "Q2422889", "matched": false, "matched_mention": "Ritratto di giovane uomo", "cultural_level": "2"}
+{"id": "Q242832_0", "wikidata_id": "Q242832", "matched": true, "matched_mention": "Lotario di Francia", "cultural_level": "2"}
+{"id": "Q242832_1", "wikidata_id": "Q242832", "matched": false, "matched_mention": "Lotario di Francia", "cultural_level": "2"}
+{"id": "Q242832_2", "wikidata_id": "Q242832", "matched": false, "matched_mention": "Lotario di Francia", "cultural_level": "2"}
+{"id": "Q2494499_0", "wikidata_id": "Q2494499", "matched": true, "matched_mention": "cattedrale della Natività", "cultural_level": "2"}
+{"id": "Q2494499_1", "wikidata_id": "Q2494499", "matched": true, "matched_mention": "cattedrale della Natività", "cultural_level": "2"}
+{"id": "Q2494499_2", "wikidata_id": "Q2494499", "matched": true, "matched_mention": "cattedrale della Natività", "cultural_level": "2"}
+{"id": "Q2497744_0", "wikidata_id": "Q2497744", "matched": false, "matched_mention": "pepe rosa", "cultural_level": "1"}
+{"id": "Q2497744_1", "wikidata_id": "Q2497744", "matched": true, "matched_mention": "pepe rosa", "cultural_level": "1"}
+{"id": "Q2497744_2", "wikidata_id": "Q2497744", "matched": true, "matched_mention": "pepe rosa", "cultural_level": "1"}
+{"id": "Q2568900_0", "wikidata_id": "Q2568900", "matched": true, "matched_mention": "Palazzo delle Meraviglie", "cultural_level": "2"}
+{"id": "Q2568900_1", "wikidata_id": "Q2568900", "matched": true, "matched_mention": "Palazzo delle Meraviglie", "cultural_level": "2"}
+{"id": "Q2568900_2", "wikidata_id": "Q2568900", "matched": false, "matched_mention": "Palazzo delle Meraviglie", "cultural_level": "2"}
+{"id": "Q257866_0", "wikidata_id": "Q257866", "matched": true, "matched_mention": "Uomo di Grauballe", "cultural_level": "2"}
+{"id": "Q257866_1", "wikidata_id": "Q257866", "matched": true, "matched_mention": "Uomo di Grauballe", "cultural_level": "2"}
+{"id": "Q257866_2", "wikidata_id": "Q257866", "matched": true, "matched_mention": "Uomo di Grauballe", "cultural_level": "2"}
+{"id": "Q262500_0", "wikidata_id": "Q262500", "matched": true, "matched_mention": "cattedrale di Gloucester", "cultural_level": "1"}
+{"id": "Q262500_1", "wikidata_id": "Q262500", "matched": true, "matched_mention": "cattedrale di Gloucester", "cultural_level": "1"}
+{"id": "Q262500_2", "wikidata_id": "Q262500", "matched": false, "matched_mention": "Cattedrale di Gloucester", "cultural_level": "1"}
+{"id": "Q2643886_0", "wikidata_id": "Q2643886", "matched": true, "matched_mention": "battaglia di Endor", "cultural_level": "1"}
+{"id": "Q2643886_1", "wikidata_id": "Q2643886", "matched": false, "matched_mention": "battaglia di Endor", "cultural_level": "1"}
+{"id": "Q2643886_2", "wikidata_id": "Q2643886", "matched": true, "matched_mention": "battaglia di Endor", "cultural_level": "1"}
+{"id": "Q2665045_0", "wikidata_id": "Q2665045", "matched": false, "matched_mention": "Sinagoga grande corale di Hrodna", "cultural_level": "1"}
+{"id": "Q2665045_1", "wikidata_id": "Q2665045", "matched": false, "matched_mention": "Sinagoga grande corale di Hrodna", "cultural_level": "1"}
+{"id": "Q2665045_2", "wikidata_id": "Q2665045", "matched": false, "matched_mention": "Sinagoga grande corale di Hrodna", "cultural_level": "1"}
+{"id": "Q268078_0", "wikidata_id": "Q268078", "matched": true, "matched_mention": "La giuria", "cultural_level": "1"}
+{"id": "Q268078_1", "wikidata_id": "Q268078", "matched": true, "matched_mention": "La giuria", "cultural_level": "1"}
+{"id": "Q268078_2", "wikidata_id": "Q268078", "matched": true, "matched_mention": "La giuria", "cultural_level": "1"}
+{"id": "Q26812649_0", "wikidata_id": "Q26812649", "matched": false, "matched_mention": "Gli orsetti del cuore e i loro cugini", "cultural_level": "2"}
+{"id": "Q26812649_1", "wikidata_id": "Q26812649", "matched": true, "matched_mention": "Gli orsetti del cuore e i loro cugini", "cultural_level": "2"}
+{"id": "Q26812649_2", "wikidata_id": "Q26812649", "matched": false, "matched_mention": "Gli orsetti del cuore e i loro cugini", "cultural_level": "2"}
+{"id": "Q26963303_0", "wikidata_id": "Q26963303", "matched": false, "matched_mention": "Ibeon ju, anaega baram-eul pimnida", "cultural_level": "2"}
+{"id": "Q26963303_1", "wikidata_id": "Q26963303", "matched": false, "matched_mention": "Ibeon ju, anaega baram-eul pimnida", "cultural_level": "2"}
+{"id": "Q26963303_2", "wikidata_id": "Q26963303", "matched": false, "matched_mention": "Ibeon ju, anaega baram-eul pimnida", "cultural_level": "2"}
+{"id": "Q27052277_0", "wikidata_id": "Q27052277", "matched": false, "matched_mention": "Hey Arnold! Il Film Della Giungla", "cultural_level": "1"}
+{"id": "Q27052277_1", "wikidata_id": "Q27052277", "matched": false, "matched_mention": "Hey Arnold! Il Film Della Giungla", "cultural_level": "1"}
+{"id": "Q27052277_2", "wikidata_id": "Q27052277", "matched": true, "matched_mention": "Hey Arnold! Il film della giungla", "cultural_level": "1"}
+{"id": "Q2778310_0", "wikidata_id": "Q2778310", "matched": false, "matched_mention": "tempio corale di Bucarest", "cultural_level": "1"}
+{"id": "Q2778310_1", "wikidata_id": "Q2778310", "matched": false, "matched_mention": "tempio corale di Bucarest", "cultural_level": "1"}
+{"id": "Q2778310_2", "wikidata_id": "Q2778310", "matched": true, "matched_mention": "Tempio corale di Bucarest", "cultural_level": "1"}
+{"id": "Q27881698_0", "wikidata_id": "Q27881698", "matched": false, "matched_mention": "Pigo-in", "cultural_level": "1"}
+{"id": "Q27881698_1", "wikidata_id": "Q27881698", "matched": false, "matched_mention": "Pigo-in", "cultural_level": "1"}
+{"id": "Q27881698_2", "wikidata_id": "Q27881698", "matched": false, "matched_mention": "Pigo-in", "cultural_level": "1"}
+{"id": "Q27938_0", "wikidata_id": "Q27938", "matched": false, "matched_mention": "cipolle d'inverno", "cultural_level": "0"}
+{"id": "Q27938_1", "wikidata_id": "Q27938", "matched": false, "matched_mention": "cipollotto", "cultural_level": "0"}
+{"id": "Q27938_2", "wikidata_id": "Q27938", "matched": false, "matched_mention": "cipolla d'inverno", "cultural_level": "0"}
+{"id": "Q2820274_0", "wikidata_id": "Q2820274", "matched": false, "matched_mention": "abbazia Florense", "cultural_level": "2"}
+{"id": "Q2820274_1", "wikidata_id": "Q2820274", "matched": true, "matched_mention": "Abbazia Florense", "cultural_level": "2"}
+{"id": "Q2820274_2", "wikidata_id": "Q2820274", "matched": false, "matched_mention": "abbazia Florense", "cultural_level": "2"}
+{"id": "Q284448_0", "wikidata_id": "Q284448", "matched": false, "matched_mention": "Sonata per pianoforte n. 2 in si bemolle minore, Op. 35", "cultural_level": "1"}
+{"id": "Q284448_1", "wikidata_id": "Q284448", "matched": false, "matched_mention": "Sonata per pianoforte n. 2 in si bemolle minore, Op. 35", "cultural_level": "1"}
+{"id": "Q284448_2", "wikidata_id": "Q284448", "matched": false, "matched_mention": "Sonata per pianoforte n. 2 in si bemolle minore, Op. 35", "cultural_level": "1"}
+{"id": "Q2918164_0", "wikidata_id": "Q2918164", "matched": true, "matched_mention": "Paese di Oz", "cultural_level": "1"}
+{"id": "Q2918164_1", "wikidata_id": "Q2918164", "matched": true, "matched_mention": "Paese di Oz", "cultural_level": "1"}
+{"id": "Q2918164_2", "wikidata_id": "Q2918164", "matched": true, "matched_mention": "Paese di Oz", "cultural_level": "1"}
+{"id": "Q2942467_0", "wikidata_id": "Q2942467", "matched": true, "matched_mention": "Cattedrale di Sant'Anna", "cultural_level": "1"}
+{"id": "Q2992747_0", "wikidata_id": "Q2992747", "matched": false, "matched_mention": "I cavalieri di Mon", "cultural_level": "2"}
+{"id": "Q2992747_1", "wikidata_id": "Q2992747", "matched": true, "matched_mention": "I cavalieri di Mon", "cultural_level": "2"}
+{"id": "Q2992747_2", "wikidata_id": "Q2992747", "matched": false, "matched_mention": "I cavalieri di Mon", "cultural_level": "2"}
+{"id": "Q299794_0", "wikidata_id": "Q299794", "matched": false, "matched_mention": "Amalia d'Assia-Homburg", "cultural_level": "2"}
+{"id": "Q299794_1", "wikidata_id": "Q299794", "matched": true, "matched_mention": "Amalia d'Assia-Homburg", "cultural_level": "2"}
+{"id": "Q299794_2", "wikidata_id": "Q299794", "matched": false, "matched_mention": "Amalia d'Assia-Homburg", "cultural_level": "2"}
+{"id": "Q30153_0", "wikidata_id": "Q30153", "matched": true, "matched_mention": "sgombro", "cultural_level": "0"}
+{"id": "Q30153_1", "wikidata_id": "Q30153", "matched": false, "matched_mention": "sgombro", "cultural_level": "0"}
+{"id": "Q303756_0", "wikidata_id": "Q303756", "matched": false, "matched_mention": "cattedrale di Santa Sofia", "cultural_level": "1"}
+{"id": "Q303756_1", "wikidata_id": "Q303756", "matched": true, "matched_mention": "cattedrale di Santa Sofia", "cultural_level": "1"}
+{"id": "Q303756_2", "wikidata_id": "Q303756", "matched": true, "matched_mention": "cattedrale di Santa Sofia", "cultural_level": "1"}
+{"id": "Q305419_0", "wikidata_id": "Q305419", "matched": true, "matched_mention": "Basilica di Nostra Signora di Guadalupe", "cultural_level": "1"}
+{"id": "Q305419_1", "wikidata_id": "Q305419", "matched": true, "matched_mention": "Basilica di Nostra Signora di Guadalupe", "cultural_level": "1"}
+{"id": "Q305419_2", "wikidata_id": "Q305419", "matched": true, "matched_mention": "Basilica di Nostra Signora di Guadalupe", "cultural_level": "1"}
+{"id": "Q30682941_0", "wikidata_id": "Q30682941", "matched": true, "matched_mention": "Paf il cane", "cultural_level": "2"}
+{"id": "Q30682941_1", "wikidata_id": "Q30682941", "matched": true, "matched_mention": "Paf il cane", "cultural_level": "2"}
+{"id": "Q30682941_2", "wikidata_id": "Q30682941", "matched": true, "matched_mention": "Paf il cane", "cultural_level": "2"}
+{"id": "Q30728090_0", "wikidata_id": "Q30728090", "matched": true, "matched_mention": "Asterix e la corsa d'Italia", "cultural_level": "2"}
+{"id": "Q30728090_1", "wikidata_id": "Q30728090", "matched": false, "matched_mention": "Asterix e la corsa d'Italia", "cultural_level": "2"}
+{"id": "Q30728090_2", "wikidata_id": "Q30728090", "matched": true, "matched_mention": "Asterix e la corsa d'Italia", "cultural_level": "2"}
+{"id": "Q310528_0", "wikidata_id": "Q310528", "matched": true, "matched_mention": "Giovanni I Giuseppe del Liechtenstein", "cultural_level": "2"}
+{"id": "Q3113311_0", "wikidata_id": "Q3113311", "matched": false, "matched_mention": "Forza campioni", "cultural_level": "2"}
+{"id": "Q3113311_1", "wikidata_id": "Q3113311", "matched": false, "matched_mention": "Forza campioni", "cultural_level": "2"}
+{"id": "Q3113311_2", "wikidata_id": "Q3113311", "matched": false, "matched_mention": "Forza campioni", "cultural_level": "2"}
+{"id": "Q3129699_0", "wikidata_id": "Q3129699", "matched": false, "matched_mention": "L'invincibile Ercole", "cultural_level": "2"}
+{"id": "Q3129699_1", "wikidata_id": "Q3129699", "matched": false, "matched_mention": "L'invincibile Ercole", "cultural_level": "2"}
+{"id": "Q3129699_2", "wikidata_id": "Q3129699", "matched": false, "matched_mention": "L'invincibile Ercole", "cultural_level": "2"}
+{"id": "Q3222806_0", "wikidata_id": "Q3222806", "matched": true, "matched_mention": "Il figlio di Sinbad", "cultural_level": "2"}
+{"id": "Q3222806_1", "wikidata_id": "Q3222806", "matched": false, "matched_mention": "Il figlio di Sinbad", "cultural_level": "2"}
+{"id": "Q3222806_2", "wikidata_id": "Q3222806", "matched": false, "matched_mention": "Il figlio di Sinbad", "cultural_level": "2"}
+{"id": "Q3233232_0", "wikidata_id": "Q3233232", "matched": false, "matched_mention": "Les Hommes libres", "cultural_level": "2"}
+{"id": "Q3233232_1", "wikidata_id": "Q3233232", "matched": false, "matched_mention": "Les Hommes libres", "cultural_level": "2"}
+{"id": "Q3233232_2", "wikidata_id": "Q3233232", "matched": true, "matched_mention": "Les Hommes libres", "cultural_level": "2"}
+{"id": "Q323337_0", "wikidata_id": "Q323337", "matched": true, "matched_mention": "Sergej L'vovič Sobolev", "cultural_level": "2"}
+{"id": "Q323337_1", "wikidata_id": "Q323337", "matched": false, "matched_mention": "Sergej L'vovič Sobolev", "cultural_level": "2"}
+{"id": "Q323337_2", "wikidata_id": "Q323337", "matched": true, "matched_mention": "Sergej L'vovič Sobolev", "cultural_level": "2"}
+{"id": "Q3237780_0", "wikidata_id": "Q3237780", "matched": false, "matched_mention": "Legione della Libertà", "cultural_level": "2"}
+{"id": "Q3237780_1", "wikidata_id": "Q3237780", "matched": true, "matched_mention": "Legione della Libertà", "cultural_level": "2"}
+{"id": "Q3237780_2", "wikidata_id": "Q3237780", "matched": false, "matched_mention": "Legione della Libertà", "cultural_level": "2"}
+{"id": "Q333931_0", "wikidata_id": "Q333931", "matched": false, "matched_mention": "abbazia della Trinità di Fécamp", "cultural_level": "2"}
+{"id": "Q333931_1", "wikidata_id": "Q333931", "matched": true, "matched_mention": "Abbazia della Trinità di Fécamp", "cultural_level": "2"}
+{"id": "Q333931_2", "wikidata_id": "Q333931", "matched": false, "matched_mention": "abbazia della Trinità di Fécamp", "cultural_level": "2"}
+{"id": "Q334186_0", "wikidata_id": "Q334186", "matched": false, "matched_mention": "Abbazia di Saint-Germain-des-Prés", "cultural_level": "1"}
+{"id": "Q334186_1", "wikidata_id": "Q334186", "matched": false, "matched_mention": "Abbazia di Saint-Germain-des-Prés", "cultural_level": "1"}
+{"id": "Q334186_2", "wikidata_id": "Q334186", "matched": true, "matched_mention": "abbazia di Saint-Germain-des-Prés", "cultural_level": "1"}
+{"id": "Q334300_0", "wikidata_id": "Q334300", "matched": false, "matched_mention": "Abbazia di Santa Ildegarda", "cultural_level": "2"}
+{"id": "Q334300_1", "wikidata_id": "Q334300", "matched": true, "matched_mention": "Abbazia di Santa Ildegarda", "cultural_level": "2"}
+{"id": "Q334300_2", "wikidata_id": "Q334300", "matched": true, "matched_mention": "Abbazia di Santa Ildegarda", "cultural_level": "2"}
+{"id": "Q3502453_0", "wikidata_id": "Q3502453", "matched": true, "matched_mention": "Vecchia Sinagoga", "cultural_level": "1"}
+{"id": "Q3502453_1", "wikidata_id": "Q3502453", "matched": true, "matched_mention": "Vecchia Sinagoga", "cultural_level": "1"}
+{"id": "Q3502453_2", "wikidata_id": "Q3502453", "matched": false, "matched_mention": "Vecchia Sinagoga", "cultural_level": "1"}
+{"id": "Q3507731_0", "wikidata_id": "Q3507731", "matched": true, "matched_mention": "Sinfonia n. 2", "cultural_level": "2"}
+{"id": "Q3507731_1", "wikidata_id": "Q3507731", "matched": false, "matched_mention": "Sinfonia n. 2", "cultural_level": "2"}
+{"id": "Q3507731_2", "wikidata_id": "Q3507731", "matched": false, "matched_mention": "Sinfonia n. 2", "cultural_level": "2"}
+{"id": "Q3545552_0", "wikidata_id": "Q3545552", "matched": true, "matched_mention": "Un mese in campagna", "cultural_level": "2"}
+{"id": "Q3545552_1", "wikidata_id": "Q3545552", "matched": false, "matched_mention": "Un mese in campagna", "cultural_level": "2"}
+{"id": "Q3545552_2", "wikidata_id": "Q3545552", "matched": true, "matched_mention": "Un mese in campagna", "cultural_level": "2"}
+{"id": "Q3586042_0", "wikidata_id": "Q3586042", "matched": false, "matched_mention": "Jamaebada", "cultural_level": "2"}
+{"id": "Q3586042_1", "wikidata_id": "Q3586042", "matched": true, "matched_mention": "Jamaebada", "cultural_level": "2"}
+{"id": "Q3586042_2", "wikidata_id": "Q3586042", "matched": true, "matched_mention": "Jamaebada", "cultural_level": "2"}
+{"id": "Q3732463_0", "wikidata_id": "Q3732463", "matched": false, "matched_mention": "Eroi di Lallor", "cultural_level": "2"}
+{"id": "Q3732463_1", "wikidata_id": "Q3732463", "matched": true, "matched_mention": "Eroi di Lallor", "cultural_level": "2"}
+{"id": "Q3732463_2", "wikidata_id": "Q3732463", "matched": true, "matched_mention": "Eroi di Lallor", "cultural_level": "2"}
+{"id": "Q3778658_0", "wikidata_id": "Q3778658", "matched": false, "matched_mention": "Guerra dell'usurpatore", "cultural_level": "2"}
+{"id": "Q3778658_1", "wikidata_id": "Q3778658", "matched": true, "matched_mention": "Guerra dell'usurpatore", "cultural_level": "2"}
+{"id": "Q3778658_2", "wikidata_id": "Q3778658", "matched": false, "matched_mention": "Guerra dell'usurpatore", "cultural_level": "2"}
+{"id": "Q3786316_0", "wikidata_id": "Q3786316", "matched": false, "matched_mention": "Holly & Benji Forever", "cultural_level": "2"}
+{"id": "Q3786316_1", "wikidata_id": "Q3786316", "matched": false, "matched_mention": "Holly & Benji Forever", "cultural_level": "2"}
+{"id": "Q3786316_2", "wikidata_id": "Q3786316", "matched": false, "matched_mention": "Holly & Benji Forever", "cultural_level": "2"}
+{"id": "Q3793243_0", "wikidata_id": "Q3793243", "matched": false, "matched_mention": "Il cane", "cultural_level": "1"}
+{"id": "Q3793243_1", "wikidata_id": "Q3793243", "matched": false, "matched_mention": "Il cane", "cultural_level": "1"}
+{"id": "Q3793243_2", "wikidata_id": "Q3793243", "matched": true, "matched_mention": "Il cane", "cultural_level": "1"}
+{"id": "Q3840840_0", "wikidata_id": "Q3840840", "matched": false, "matched_mention": "Lupin III - Le tattiche degli angeli", "cultural_level": "2"}
+{"id": "Q3840840_1", "wikidata_id": "Q3840840", "matched": false, "matched_mention": "Lupin III - Le tattiche degli angeli", "cultural_level": "2"}
+{"id": "Q3840840_2", "wikidata_id": "Q3840840", "matched": false, "matched_mention": "Lupin III - Le tattiche degli angeli", "cultural_level": "2"}
+{"id": "Q3879914_0", "wikidata_id": "Q3879914", "matched": true, "matched_mention": "Le ali degli angeli", "cultural_level": "2"}
+{"id": "Q3879914_1", "wikidata_id": "Q3879914", "matched": false, "matched_mention": "Le ali degli angeli", "cultural_level": "2"}
+{"id": "Q3879914_2", "wikidata_id": "Q3879914", "matched": true, "matched_mention": "Le ali degli angeli", "cultural_level": "2"}
+{"id": "Q3917633_0", "wikidata_id": "Q3917633", "matched": true, "matched_mention": "Monumento all'Indipendenza", "cultural_level": "1"}
+{"id": "Q3917633_1", "wikidata_id": "Q3917633", "matched": true, "matched_mention": "Monumento all'Indipendenza", "cultural_level": "1"}
+{"id": "Q3917633_2", "wikidata_id": "Q3917633", "matched": true, "matched_mention": "Monumento all'Indipendenza", "cultural_level": "1"}
+{"id": "Q3967372_0", "wikidata_id": "Q3967372", "matched": true, "matched_mention": "Squadra di Vendetta su Superman", "cultural_level": "2"}
+{"id": "Q3967372_1", "wikidata_id": "Q3967372", "matched": false, "matched_mention": "Squadra di Vendetta su Superman", "cultural_level": "2"}
+{"id": "Q3967372_2", "wikidata_id": "Q3967372", "matched": true, "matched_mention": "Squadra di Vendetta su Superman", "cultural_level": "2"}
+{"id": "Q401613_0", "wikidata_id": "Q401613", "matched": false, "matched_mention": "Cattedrale dell'Epifania in Elochovo", "cultural_level": "1"}
+{"id": "Q401613_1", "wikidata_id": "Q401613", "matched": false, "matched_mention": "cattedrale dell'Epifania in Elochovo", "cultural_level": "1"}
+{"id": "Q401613_2", "wikidata_id": "Q401613", "matched": true, "matched_mention": "cattedrale dell'Epifania in Elochovo", "cultural_level": "1"}
+{"id": "Q4035071_0", "wikidata_id": "Q4035071", "matched": true, "matched_mention": "Fantainvenzioni", "cultural_level": "2"}
+{"id": "Q4035071_1", "wikidata_id": "Q4035071", "matched": true, "matched_mention": "Fantainvenzioni", "cultural_level": "2"}
+{"id": "Q4035071_2", "wikidata_id": "Q4035071", "matched": true, "matched_mention": "Fantainvenzioni", "cultural_level": "2"}
+{"id": "Q426702_0", "wikidata_id": "Q426702", "matched": false, "matched_mention": "Pianta di San Gallo", "cultural_level": "1"}
+{"id": "Q426702_1", "wikidata_id": "Q426702", "matched": false, "matched_mention": "Pianta di San Gallo", "cultural_level": "1"}
+{"id": "Q426702_2", "wikidata_id": "Q426702", "matched": false, "matched_mention": "Pianta di San Gallo", "cultural_level": "1"}
+{"id": "Q4341303_0", "wikidata_id": "Q4341303", "matched": false, "matched_mention": "Padiglione ucraino della VDNCh", "cultural_level": "2"}
+{"id": "Q4341303_1", "wikidata_id": "Q4341303", "matched": false, "matched_mention": "Padiglione ucraino della VDNCh", "cultural_level": "2"}
+{"id": "Q4341303_2", "wikidata_id": "Q4341303", "matched": false, "matched_mention": "Padiglione ucraino della VDNCh", "cultural_level": "2"}
+{"id": "Q435739_0", "wikidata_id": "Q435739", "matched": false, "matched_mention": "Guglielmo di Svezia", "cultural_level": "1"}
+{"id": "Q4382906_0", "wikidata_id": "Q4382906", "matched": true, "matched_mention": "Il testamento", "cultural_level": "1"}
+{"id": "Q4382906_1", "wikidata_id": "Q4382906", "matched": false, "matched_mention": "Il testamento", "cultural_level": "1"}
+{"id": "Q4382906_2", "wikidata_id": "Q4382906", "matched": true, "matched_mention": "Il testamento", "cultural_level": "1"}
+{"id": "Q4405595_0", "wikidata_id": "Q4405595", "matched": false, "matched_mention": "Gemme dell'infinito", "cultural_level": "1"}
+{"id": "Q4405595_1", "wikidata_id": "Q4405595", "matched": false, "matched_mention": "Gemme dell'infinito", "cultural_level": "1"}
+{"id": "Q4405595_2", "wikidata_id": "Q4405595", "matched": false, "matched_mention": "Gemme dell'Infinito", "cultural_level": "1"}
+{"id": "Q456053_0", "wikidata_id": "Q456053", "matched": true, "matched_mention": "Olio di Crotone", "cultural_level": "0"}
+{"id": "Q456053_1", "wikidata_id": "Q456053", "matched": false, "matched_mention": "Olio di Crotone", "cultural_level": "0"}
+{"id": "Q456053_2", "wikidata_id": "Q456053", "matched": true, "matched_mention": "Olio di Crotone", "cultural_level": "0"}
+{"id": "Q457252_0", "wikidata_id": "Q457252", "matched": true, "matched_mention": "I sette quadranti", "cultural_level": "1"}
+{"id": "Q457252_1", "wikidata_id": "Q457252", "matched": true, "matched_mention": "I sette quadranti", "cultural_level": "1"}
+{"id": "Q457252_2", "wikidata_id": "Q457252", "matched": true, "matched_mention": "I sette quadranti", "cultural_level": "1"}
+{"id": "Q457977_0", "wikidata_id": "Q457977", "matched": true, "matched_mention": "Uomini e Topi", "cultural_level": "1"}
+{"id": "Q457977_1", "wikidata_id": "Q457977", "matched": true, "matched_mention": "Uomini e topi", "cultural_level": "1"}
+{"id": "Q457977_2", "wikidata_id": "Q457977", "matched": false, "matched_mention": "Uomini e topi", "cultural_level": "1"}
+{"id": "Q463108_0", "wikidata_id": "Q463108", "matched": true, "matched_mention": "La storia infinita", "cultural_level": "1"}
+{"id": "Q463108_1", "wikidata_id": "Q463108", "matched": true, "matched_mention": "La storia infinita", "cultural_level": "1"}
+{"id": "Q463108_2", "wikidata_id": "Q463108", "matched": true, "matched_mention": "La storia infinita", "cultural_level": "1"}
+{"id": "Q469755_0", "wikidata_id": "Q469755", "matched": true, "matched_mention": "L'anatomia della malinconia", "cultural_level": "1"}
+{"id": "Q469755_1", "wikidata_id": "Q469755", "matched": false, "matched_mention": "L'anatomia della malinconia", "cultural_level": "1"}
+{"id": "Q469755_2", "wikidata_id": "Q469755", "matched": false, "matched_mention": "L'anatomia della malinconia", "cultural_level": "1"}
+{"id": "Q477823_0", "wikidata_id": "Q477823", "matched": true, "matched_mention": "Tre sorelle", "cultural_level": "1"}
+{"id": "Q477823_1", "wikidata_id": "Q477823", "matched": true, "matched_mention": "Tre sorelle", "cultural_level": "1"}
+{"id": "Q477823_2", "wikidata_id": "Q477823", "matched": true, "matched_mention": "Tre sorelle", "cultural_level": "1"}
+{"id": "Q484814_0", "wikidata_id": "Q484814", "matched": false, "matched_mention": "Pasión prohibida", "cultural_level": "2"}
+{"id": "Q484814_1", "wikidata_id": "Q484814", "matched": false, "matched_mention": "Pasión prohibida", "cultural_level": "2"}
+{"id": "Q484814_2", "wikidata_id": "Q484814", "matched": false, "matched_mention": "Pasión prohibida", "cultural_level": "2"}
+{"id": "Q485630_0", "wikidata_id": "Q485630", "matched": false, "matched_mention": "Cheon-gug-ui gyedan", "cultural_level": "1"}
+{"id": "Q485630_1", "wikidata_id": "Q485630", "matched": false, "matched_mention": "Cheon-gug-ui gyedan", "cultural_level": "1"}
+{"id": "Q485630_2", "wikidata_id": "Q485630", "matched": false, "matched_mention": "Cheon-gug-ui gyedan", "cultural_level": "1"}
+{"id": "Q4862036_0", "wikidata_id": "Q4862036", "matched": true, "matched_mention": "George P. Dog", "cultural_level": "2"}
+{"id": "Q4862036_1", "wikidata_id": "Q4862036", "matched": true, "matched_mention": "George P. Dog", "cultural_level": "2"}
+{"id": "Q4862036_2", "wikidata_id": "Q4862036", "matched": false, "matched_mention": "George P. Dog", "cultural_level": "2"}
+{"id": "Q48801138_0", "wikidata_id": "Q48801138", "matched": false, "matched_mention": "Di padre in figlia", "cultural_level": "2"}
+{"id": "Q48801138_1", "wikidata_id": "Q48801138", "matched": false, "matched_mention": "Di padre in figlia", "cultural_level": "2"}
+{"id": "Q48801138_2", "wikidata_id": "Q48801138", "matched": false, "matched_mention": "Di padre in figlia", "cultural_level": "2"}
+{"id": "Q492936_0", "wikidata_id": "Q492936", "matched": true, "matched_mention": "Hwansang-ui couple", "cultural_level": "2"}
+{"id": "Q492936_1", "wikidata_id": "Q492936", "matched": true, "matched_mention": "Hwansang-ui couple", "cultural_level": "2"}
+{"id": "Q492936_2", "wikidata_id": "Q492936", "matched": false, "matched_mention": "Hwansang-ui couple", "cultural_level": "2"}
+{"id": "Q494171_0", "wikidata_id": "Q494171", "matched": false, "matched_mention": "Taiyō no uta", "cultural_level": "2"}
+{"id": "Q494171_1", "wikidata_id": "Q494171", "matched": false, "matched_mention": "Taiyō no uta", "cultural_level": "2"}
+{"id": "Q494171_2", "wikidata_id": "Q494171", "matched": false, "matched_mention": "Taiyō no uta", "cultural_level": "2"}
+{"id": "Q510389_0", "wikidata_id": "Q510389", "matched": true, "matched_mention": "cattedrale di Lichfield", "cultural_level": "2"}
+{"id": "Q510389_1", "wikidata_id": "Q510389", "matched": true, "matched_mention": "cattedrale di Lichfield", "cultural_level": "2"}
+{"id": "Q510389_2", "wikidata_id": "Q510389", "matched": true, "matched_mention": "cattedrale di Lichfield", "cultural_level": "2"}
+{"id": "Q5171054_0", "wikidata_id": "Q5171054", "matched": false, "matched_mention": "frittelle di mais", "cultural_level": "1"}
+{"id": "Q5171054_1", "wikidata_id": "Q5171054", "matched": false, "matched_mention": "frittella di mais", "cultural_level": "1"}
+{"id": "Q5171054_2", "wikidata_id": "Q5171054", "matched": false, "matched_mention": "frittelle di mais", "cultural_level": "1"}
+{"id": "Q517265_0", "wikidata_id": "Q517265", "matched": true, "matched_mention": "Romeo e Giulietta", "cultural_level": "1"}
+{"id": "Q517265_1", "wikidata_id": "Q517265", "matched": true, "matched_mention": "Romeo e Giulietta", "cultural_level": "1"}
+{"id": "Q517265_2", "wikidata_id": "Q517265", "matched": true, "matched_mention": "Romeo e Giulietta", "cultural_level": "1"}
+{"id": "Q518676_0", "wikidata_id": "Q518676", "matched": true, "matched_mention": "abbazia di Bebenhausen", "cultural_level": "2"}
+{"id": "Q518676_1", "wikidata_id": "Q518676", "matched": true, "matched_mention": "abbazia di Bebenhausen", "cultural_level": "2"}
+{"id": "Q518676_2", "wikidata_id": "Q518676", "matched": false, "matched_mention": "abbazia di Bebenhausen", "cultural_level": "2"}
+{"id": "Q519614_0", "wikidata_id": "Q519614", "matched": false, "matched_mention": "Cattedrale di Wells", "cultural_level": "1"}
+{"id": "Q519614_1", "wikidata_id": "Q519614", "matched": false, "matched_mention": "Cattedrale di Wells", "cultural_level": "1"}
+{"id": "Q519614_2", "wikidata_id": "Q519614", "matched": true, "matched_mention": "cattedrale di Wells", "cultural_level": "1"}
+{"id": "Q524451_0", "wikidata_id": "Q524451", "matched": true, "matched_mention": "Georgij Michajlovič Romanov", "cultural_level": "2"}
+{"id": "Q524451_1", "wikidata_id": "Q524451", "matched": false, "matched_mention": "Georgij Michajlovič Romanov", "cultural_level": "2"}
+{"id": "Q524451_2", "wikidata_id": "Q524451", "matched": true, "matched_mention": "Georgij Michajlovič Romanov", "cultural_level": "2"}
+{"id": "Q5255031_0", "wikidata_id": "Q5255031", "matched": false, "matched_mention": "Valzer op. 64 n. 2", "cultural_level": "1"}
+{"id": "Q530858_0", "wikidata_id": "Q530858", "matched": true, "matched_mention": "Ponte della regina Luisa", "cultural_level": "2"}
+{"id": "Q530858_1", "wikidata_id": "Q530858", "matched": true, "matched_mention": "Ponte della regina Luisa", "cultural_level": "2"}
+{"id": "Q530858_2", "wikidata_id": "Q530858", "matched": true, "matched_mention": "Ponte della regina Luisa", "cultural_level": "2"}
+{"id": "Q538499_0", "wikidata_id": "Q538499", "matched": false, "matched_mention": "Guerra d'Ira", "cultural_level": "2"}
+{"id": "Q538499_1", "wikidata_id": "Q538499", "matched": false, "matched_mention": "Guerra d'Ira", "cultural_level": "2"}
+{"id": "Q538499_2", "wikidata_id": "Q538499", "matched": false, "matched_mention": "Guerra d'Ira", "cultural_level": "2"}
+{"id": "Q550346_0", "wikidata_id": "Q550346", "matched": false, "matched_mention": "cattedrale di San Demetrio", "cultural_level": "1"}
+{"id": "Q550346_1", "wikidata_id": "Q550346", "matched": true, "matched_mention": "cattedrale di San Demetrio", "cultural_level": "1"}
+{"id": "Q550346_2", "wikidata_id": "Q550346", "matched": true, "matched_mention": "cattedrale di San Demetrio", "cultural_level": "1"}
+{"id": "Q55168_0", "wikidata_id": "Q55168", "matched": false, "matched_mention": "Theo Angelopoulos", "cultural_level": "1"}
+{"id": "Q55168_1", "wikidata_id": "Q55168", "matched": false, "matched_mention": "Theo Angelopoulos", "cultural_level": "1"}
+{"id": "Q55168_2", "wikidata_id": "Q55168", "matched": false, "matched_mention": "Theo Angelopoulos", "cultural_level": "1"}
+{"id": "Q552179_0", "wikidata_id": "Q552179", "matched": false, "matched_mention": "Fantasma di Heilbronn", "cultural_level": "2"}
+{"id": "Q552179_1", "wikidata_id": "Q552179", "matched": true, "matched_mention": "fantasma di Heilbronn", "cultural_level": "2"}
+{"id": "Q552179_2", "wikidata_id": "Q552179", "matched": true, "matched_mention": "fantasma di Heilbronn", "cultural_level": "2"}
+{"id": "Q555959_0", "wikidata_id": "Q555959", "matched": false, "matched_mention": "L'anima buona di Sezuan", "cultural_level": "1"}
+{"id": "Q555959_1", "wikidata_id": "Q555959", "matched": false, "matched_mention": "L'anima buona di Sezuan", "cultural_level": "1"}
+{"id": "Q555959_2", "wikidata_id": "Q555959", "matched": false, "matched_mention": "L'anima buona di Sezuan", "cultural_level": "1"}
+{"id": "Q55635619_0", "wikidata_id": "Q55635619", "matched": true, "matched_mention": "Noi siamo l'onda", "cultural_level": "2"}
+{"id": "Q55635619_1", "wikidata_id": "Q55635619", "matched": true, "matched_mention": "Noi siamo l'onda", "cultural_level": "2"}
+{"id": "Q55635619_2", "wikidata_id": "Q55635619", "matched": false, "matched_mention": "Noi siamo l'onda", "cultural_level": "2"}
+{"id": "Q558148_0", "wikidata_id": "Q558148", "matched": true, "matched_mention": "Leonardo di Noblac", "cultural_level": "1"}
+{"id": "Q558148_1", "wikidata_id": "Q558148", "matched": true, "matched_mention": "Leonardo di Noblac", "cultural_level": "1"}
+{"id": "Q558148_2", "wikidata_id": "Q558148", "matched": true, "matched_mention": "Leonardo di Noblac", "cultural_level": "1"}
+{"id": "Q5600070_0", "wikidata_id": "Q5600070", "matched": false, "matched_mention": "Grande sinagoga di Algeri", "cultural_level": "2"}
+{"id": "Q5600070_1", "wikidata_id": "Q5600070", "matched": false, "matched_mention": "Grande sinagoga di Algeri", "cultural_level": "2"}
+{"id": "Q5600070_2", "wikidata_id": "Q5600070", "matched": true, "matched_mention": "Grande sinagoga di Algeri", "cultural_level": "2"}
+{"id": "Q58670_0", "wikidata_id": "Q58670", "matched": true, "matched_mention": "Carlotta di Prussia", "cultural_level": "1"}
+{"id": "Q58670_1", "wikidata_id": "Q58670", "matched": false, "matched_mention": "Carlotta di Prussia", "cultural_level": "1"}
+{"id": "Q58670_2", "wikidata_id": "Q58670", "matched": false, "matched_mention": "Carlotta di Prussia", "cultural_level": "1"}
+{"id": "Q590900_0", "wikidata_id": "Q590900", "matched": true, "matched_mention": "Moschea di Laleli", "cultural_level": "1"}
+{"id": "Q590900_1", "wikidata_id": "Q590900", "matched": true, "matched_mention": "Moschea di Laleli", "cultural_level": "1"}
+{"id": "Q590900_2", "wikidata_id": "Q590900", "matched": true, "matched_mention": "Moschea di Laleli", "cultural_level": "1"}
+{"id": "Q593717_0", "wikidata_id": "Q593717", "matched": false, "matched_mention": "Aleš Hrdlička", "cultural_level": "2"}
+{"id": "Q593717_1", "wikidata_id": "Q593717", "matched": false, "matched_mention": "Aleš Hrdlička", "cultural_level": "2"}
+{"id": "Q593717_2", "wikidata_id": "Q593717", "matched": false, "matched_mention": "Aleš Hrdlička", "cultural_level": "2"}
+{"id": "Q5938_0", "wikidata_id": "Q5938", "matched": true, "matched_mention": "cattedrale di Naumburg", "cultural_level": "2"}
+{"id": "Q5938_1", "wikidata_id": "Q5938", "matched": true, "matched_mention": "cattedrale di Naumburg", "cultural_level": "2"}
+{"id": "Q5938_2", "wikidata_id": "Q5938", "matched": true, "matched_mention": "cattedrale di Naumburg", "cultural_level": "2"}
+{"id": "Q60786121_0", "wikidata_id": "Q60786121", "matched": true, "matched_mention": "I casi della giovane Miss Fisher", "cultural_level": "2"}
+{"id": "Q60786121_1", "wikidata_id": "Q60786121", "matched": false, "matched_mention": "I casi della giovane Miss Fisher", "cultural_level": "2"}
+{"id": "Q60786121_2", "wikidata_id": "Q60786121", "matched": false, "matched_mention": "I casi della giovane Miss Fisher", "cultural_level": "2"}
+{"id": "Q611070_0", "wikidata_id": "Q611070", "matched": true, "matched_mention": "Monastero di Sucevița", "cultural_level": "1"}
+{"id": "Q611070_1", "wikidata_id": "Q611070", "matched": true, "matched_mention": "Monastero di Sucevița", "cultural_level": "1"}
+{"id": "Q611070_2", "wikidata_id": "Q611070", "matched": true, "matched_mention": "Monastero di Sucevița", "cultural_level": "1"}
+{"id": "Q622217_0", "wikidata_id": "Q622217", "matched": false, "matched_mention": "traduttore universale", "cultural_level": "1"}
+{"id": "Q622217_1", "wikidata_id": "Q622217", "matched": true, "matched_mention": "Traduttore universale", "cultural_level": "1"}
+{"id": "Q622217_2", "wikidata_id": "Q622217", "matched": true, "matched_mention": "Traduttore universale", "cultural_level": "1"}
+{"id": "Q623596_0", "wikidata_id": "Q623596", "matched": true, "matched_mention": "Adorabile infedele", "cultural_level": "2"}
+{"id": "Q623596_1", "wikidata_id": "Q623596", "matched": false, "matched_mention": "Adorabile infedele", "cultural_level": "2"}
+{"id": "Q623596_2", "wikidata_id": "Q623596", "matched": false, "matched_mention": "Adorabile infedele", "cultural_level": "2"}
+{"id": "Q62566_0", "wikidata_id": "Q62566", "matched": true, "matched_mention": "Roberto II del Palatinato", "cultural_level": "1"}
+{"id": "Q62566_1", "wikidata_id": "Q62566", "matched": false, "matched_mention": "Roberto II del Palatinato", "cultural_level": "1"}
+{"id": "Q62566_2", "wikidata_id": "Q62566", "matched": false, "matched_mention": "Roberto II del Palatinato", "cultural_level": "1"}
+{"id": "Q639425_0", "wikidata_id": "Q639425", "matched": false, "matched_mention": "Svezia nella seconda guerra mondiale", "cultural_level": "1"}
+{"id": "Q644677_0", "wikidata_id": "Q644677", "matched": true, "matched_mention": "Moschea di Sehzade", "cultural_level": "1"}
+{"id": "Q644677_1", "wikidata_id": "Q644677", "matched": false, "matched_mention": "moschea di Sehzade", "cultural_level": "1"}
+{"id": "Q644677_2", "wikidata_id": "Q644677", "matched": false, "matched_mention": "moschea di Sehzade", "cultural_level": "1"}
+{"id": "Q6474536_0", "wikidata_id": "Q6474536", "matched": true, "matched_mention": "La casa della gioia", "cultural_level": "1"}
+{"id": "Q6474536_1", "wikidata_id": "Q6474536", "matched": false, "matched_mention": "La casa della gioia", "cultural_level": "1"}
+{"id": "Q6474536_2", "wikidata_id": "Q6474536", "matched": true, "matched_mention": "La casa della gioia", "cultural_level": "1"}
+{"id": "Q651283_0", "wikidata_id": "Q651283", "matched": false, "matched_mention": "Il ramo d'oro", "cultural_level": "1"}
+{"id": "Q651283_1", "wikidata_id": "Q651283", "matched": true, "matched_mention": "Il ramo d'oro", "cultural_level": "1"}
+{"id": "Q651283_2", "wikidata_id": "Q651283", "matched": true, "matched_mention": "Il ramo d'oro", "cultural_level": "1"}
+{"id": "Q6518150_0", "wikidata_id": "Q6518150", "matched": false, "matched_mention": "Legione degli Eroi Sostituti", "cultural_level": "2"}
+{"id": "Q6518150_1", "wikidata_id": "Q6518150", "matched": true, "matched_mention": "Legione degli Eroi Sostituti", "cultural_level": "2"}
+{"id": "Q6518150_2", "wikidata_id": "Q6518150", "matched": true, "matched_mention": "Legione degli Eroi Sostituti", "cultural_level": "2"}
+{"id": "Q662367_0", "wikidata_id": "Q662367", "matched": false, "matched_mention": "torre Šuchov", "cultural_level": "1"}
+{"id": "Q662367_1", "wikidata_id": "Q662367", "matched": true, "matched_mention": "Torre Šuchov", "cultural_level": "1"}
+{"id": "Q662367_2", "wikidata_id": "Q662367", "matched": true, "matched_mention": "Torre Šuchov", "cultural_level": "1"}
+{"id": "Q683476_0", "wikidata_id": "Q683476", "matched": true, "matched_mention": "consulente finanziario", "cultural_level": "0"}
+{"id": "Q683476_1", "wikidata_id": "Q683476", "matched": true, "matched_mention": "consulente finanziario", "cultural_level": "0"}
+{"id": "Q683476_2", "wikidata_id": "Q683476", "matched": true, "matched_mention": "consulente finanziario", "cultural_level": "0"}
+{"id": "Q684239_0", "wikidata_id": "Q684239", "matched": false, "matched_mention": "Cattedrale armena", "cultural_level": "1"}
+{"id": "Q684239_1", "wikidata_id": "Q684239", "matched": true, "matched_mention": "Cattedrale armena", "cultural_level": "1"}
+{"id": "Q684239_2", "wikidata_id": "Q684239", "matched": true, "matched_mention": "Cattedrale armena", "cultural_level": "1"}
+{"id": "Q685793_0", "wikidata_id": "Q685793", "matched": false, "matched_mention": "Il distinto gentiluomo", "cultural_level": "2"}
+{"id": "Q685793_1", "wikidata_id": "Q685793", "matched": true, "matched_mention": "Il distinto gentiluomo", "cultural_level": "2"}
+{"id": "Q685793_2", "wikidata_id": "Q685793", "matched": true, "matched_mention": "Il distinto gentiluomo", "cultural_level": "2"}
+{"id": "Q733582_0", "wikidata_id": "Q733582", "matched": false, "matched_mention": "L'ultimo saluto di Sherlock Holmes", "cultural_level": "1"}
+{"id": "Q733582_1", "wikidata_id": "Q733582", "matched": false, "matched_mention": "L'ultimo saluto di Sherlock Holmes", "cultural_level": "1"}
+{"id": "Q733582_2", "wikidata_id": "Q733582", "matched": true, "matched_mention": "L'ultimo saluto di Sherlock Holmes", "cultural_level": "1"}
+{"id": "Q739415_0", "wikidata_id": "Q739415", "matched": true, "matched_mention": "Grande Moschea di Gaza", "cultural_level": "1"}
+{"id": "Q739415_1", "wikidata_id": "Q739415", "matched": true, "matched_mention": "Grande Moschea di Gaza", "cultural_level": "1"}
+{"id": "Q739415_2", "wikidata_id": "Q739415", "matched": true, "matched_mention": "Grande Moschea di Gaza", "cultural_level": "1"}
+{"id": "Q740088_0", "wikidata_id": "Q740088", "matched": false, "matched_mention": "I tiri burloni di Till Eulenspiegel", "cultural_level": "1"}
+{"id": "Q740088_1", "wikidata_id": "Q740088", "matched": false, "matched_mention": "I tiri burloni di Till Eulenspiegel", "cultural_level": "1"}
+{"id": "Q740088_2", "wikidata_id": "Q740088", "matched": true, "matched_mention": "I tiri burloni di Till Eulenspiegel", "cultural_level": "1"}
+{"id": "Q742385_0", "wikidata_id": "Q742385", "matched": true, "matched_mention": "cioccolato bianco", "cultural_level": "0"}
+{"id": "Q742385_1", "wikidata_id": "Q742385", "matched": true, "matched_mention": "cioccolato bianco", "cultural_level": "0"}
+{"id": "Q742385_2", "wikidata_id": "Q742385", "matched": false, "matched_mention": "cioccolato bianco", "cultural_level": "0"}
+{"id": "Q746471_0", "wikidata_id": "Q746471", "matched": false, "matched_mention": "formaggio erborinato", "cultural_level": "1"}
+{"id": "Q746471_1", "wikidata_id": "Q746471", "matched": false, "matched_mention": "formaggio erborinato", "cultural_level": "1"}
+{"id": "Q746471_2", "wikidata_id": "Q746471", "matched": false, "matched_mention": "formaggio erborinato", "cultural_level": "1"}
+{"id": "Q752439_0", "wikidata_id": "Q752439", "matched": false, "matched_mention": "La domatrice", "cultural_level": "1"}
+{"id": "Q752439_1", "wikidata_id": "Q752439", "matched": true, "matched_mention": "La domatrice", "cultural_level": "1"}
+{"id": "Q752439_2", "wikidata_id": "Q752439", "matched": true, "matched_mention": "La domatrice", "cultural_level": "1"}
+{"id": "Q754397_0", "wikidata_id": "Q754397", "matched": true, "matched_mention": "Grande Sinagoga di Budapest", "cultural_level": "1"}
+{"id": "Q754397_1", "wikidata_id": "Q754397", "matched": true, "matched_mention": "Grande Sinagoga di Budapest", "cultural_level": "1"}
+{"id": "Q754397_2", "wikidata_id": "Q754397", "matched": true, "matched_mention": "Grande Sinagoga di Budapest", "cultural_level": "1"}
+{"id": "Q76210_0", "wikidata_id": "Q76210", "matched": false, "matched_mention": "Il Loto Blu", "cultural_level": "2"}
+{"id": "Q76210_1", "wikidata_id": "Q76210", "matched": true, "matched_mention": "Il loto blu", "cultural_level": "2"}
+{"id": "Q76210_2", "wikidata_id": "Q76210", "matched": true, "matched_mention": "Il loto blu", "cultural_level": "2"}
+{"id": "Q765257_0", "wikidata_id": "Q765257", "matched": true, "matched_mention": "Pane Graham", "cultural_level": "1"}
+{"id": "Q765257_1", "wikidata_id": "Q765257", "matched": true, "matched_mention": "Pane Graham", "cultural_level": "1"}
+{"id": "Q765257_2", "wikidata_id": "Q765257", "matched": true, "matched_mention": "Pane Graham", "cultural_level": "1"}
+{"id": "Q7722597_0", "wikidata_id": "Q7722597", "matched": false, "matched_mention": "Alvinnn!!! e i Chipmunks", "cultural_level": "1"}
+{"id": "Q7722597_1", "wikidata_id": "Q7722597", "matched": false, "matched_mention": "Alvinnn!!! e i Chipmunks", "cultural_level": "1"}
+{"id": "Q7722597_2", "wikidata_id": "Q7722597", "matched": false, "matched_mention": "Alvinnn!!! e i Chipmunks", "cultural_level": "1"}
+{"id": "Q773726_0", "wikidata_id": "Q773726", "matched": false, "matched_mention": "chiesa dell'Ascensione", "cultural_level": "1"}
+{"id": "Q773726_1", "wikidata_id": "Q773726", "matched": false, "matched_mention": "chiesa dell'Ascensione", "cultural_level": "1"}
+{"id": "Q773726_2", "wikidata_id": "Q773726", "matched": true, "matched_mention": "chiesa dell'Ascensione", "cultural_level": "1"}
+{"id": "Q7758255_0", "wikidata_id": "Q7758255", "matched": false, "matched_mention": "The Prince Who Turns into a Frog", "cultural_level": "2"}
+{"id": "Q7758255_1", "wikidata_id": "Q7758255", "matched": true, "matched_mention": "Wángzǐ biàn qīngwā", "cultural_level": "2"}
+{"id": "Q7758255_2", "wikidata_id": "Q7758255", "matched": false, "matched_mention": "Wángzǐ biàn qīngwā", "cultural_level": "2"}
+{"id": "Q780740_0", "wikidata_id": "Q780740", "matched": true, "matched_mention": "casa Atreides", "cultural_level": "1"}
+{"id": "Q780740_1", "wikidata_id": "Q780740", "matched": true, "matched_mention": "casa Atreides", "cultural_level": "1"}
+{"id": "Q780740_2", "wikidata_id": "Q780740", "matched": false, "matched_mention": "Casa Atreides", "cultural_level": "1"}
+{"id": "Q7847758_0", "wikidata_id": "Q7847758", "matched": true, "matched_mention": "Trump: L'arte di fare affari", "cultural_level": "2"}
+{"id": "Q7847758_1", "wikidata_id": "Q7847758", "matched": false, "matched_mention": "Trump: L'arte di fare affari", "cultural_level": "2"}
+{"id": "Q7847758_2", "wikidata_id": "Q7847758", "matched": false, "matched_mention": "Trump: L'arte di fare affari", "cultural_level": "2"}
+{"id": "Q785522_0", "wikidata_id": "Q785522", "matched": true, "matched_mention": "Opera italiana", "cultural_level": "1"}
+{"id": "Q785522_1", "wikidata_id": "Q785522", "matched": true, "matched_mention": "Opera italiana", "cultural_level": "1"}
+{"id": "Q785522_2", "wikidata_id": "Q785522", "matched": true, "matched_mention": "Opera italiana", "cultural_level": "1"}
+{"id": "Q798629_0", "wikidata_id": "Q798629", "matched": true, "matched_mention": "Monumento nazionale alla Bandiera", "cultural_level": "1"}
+{"id": "Q798629_1", "wikidata_id": "Q798629", "matched": true, "matched_mention": "Monumento nazionale alla Bandiera", "cultural_level": "1"}
+{"id": "Q798629_2", "wikidata_id": "Q798629", "matched": true, "matched_mention": "Monumento nazionale alla Bandiera", "cultural_level": "1"}
+{"id": "Q838359_0", "wikidata_id": "Q838359", "matched": false, "matched_mention": "Moschea dell'Imam 'Ali", "cultural_level": "1"}
+{"id": "Q838359_1", "wikidata_id": "Q838359", "matched": false, "matched_mention": "Moschea dell'Imam 'Ali", "cultural_level": "1"}
+{"id": "Q838359_2", "wikidata_id": "Q838359", "matched": false, "matched_mention": "Moschea dell'Imam 'Ali", "cultural_level": "1"}
+{"id": "Q844790_0", "wikidata_id": "Q844790", "matched": false, "matched_mention": "L'uccello di fuoco", "cultural_level": "1"}
+{"id": "Q844790_1", "wikidata_id": "Q844790", "matched": true, "matched_mention": "L'uccello di fuoco", "cultural_level": "1"}
+{"id": "Q844790_2", "wikidata_id": "Q844790", "matched": true, "matched_mention": "L'uccello di fuoco", "cultural_level": "1"}
+{"id": "Q848397_0", "wikidata_id": "Q848397", "matched": false, "matched_mention": "Torre di Leandro", "cultural_level": "1"}
+{"id": "Q848397_1", "wikidata_id": "Q848397", "matched": true, "matched_mention": "Torre di Leandro", "cultural_level": "1"}
+{"id": "Q848397_2", "wikidata_id": "Q848397", "matched": true, "matched_mention": "Torre di Leandro", "cultural_level": "1"}
+{"id": "Q848612_0", "wikidata_id": "Q848612", "matched": true, "matched_mention": "Un americano alla corte di Re Artù", "cultural_level": "1"}
+{"id": "Q848612_1", "wikidata_id": "Q848612", "matched": false, "matched_mention": "Un americano alla corte di re Artù", "cultural_level": "1"}
+{"id": "Q848612_2", "wikidata_id": "Q848612", "matched": false, "matched_mention": "Un americano alla corte di re Artù", "cultural_level": "1"}
+{"id": "Q849348_0", "wikidata_id": "Q849348", "matched": true, "matched_mention": "Monastero di Xeropotamou", "cultural_level": "1"}
+{"id": "Q849348_1", "wikidata_id": "Q849348", "matched": true, "matched_mention": "Monastero di Xeropotamou", "cultural_level": "1"}
+{"id": "Q849348_2", "wikidata_id": "Q849348", "matched": true, "matched_mention": "Monastero di Xeropotamou", "cultural_level": "1"}
+{"id": "Q864751_0", "wikidata_id": "Q864751", "matched": false, "matched_mention": "Cappellaio Matto", "cultural_level": "1"}
+{"id": "Q864751_1", "wikidata_id": "Q864751", "matched": true, "matched_mention": "Cappellaio Matto", "cultural_level": "1"}
+{"id": "Q864751_2", "wikidata_id": "Q864751", "matched": false, "matched_mention": "Cappellaio Matto", "cultural_level": "1"}
+{"id": "Q86920_0", "wikidata_id": "Q86920", "matched": true, "matched_mention": "file di testo", "cultural_level": "0"}
+{"id": "Q86920_1", "wikidata_id": "Q86920", "matched": false, "matched_mention": "file di testo", "cultural_level": "0"}
+{"id": "Q86920_2", "wikidata_id": "Q86920", "matched": true, "matched_mention": "file di testo", "cultural_level": "0"}
+{"id": "Q887710_0", "wikidata_id": "Q887710", "matched": false, "matched_mention": "I pirati dell'acqua nera", "cultural_level": "2"}
+{"id": "Q887710_1", "wikidata_id": "Q887710", "matched": false, "matched_mention": "I pirati dell'acqua nera", "cultural_level": "2"}
+{"id": "Q887710_2", "wikidata_id": "Q887710", "matched": true, "matched_mention": "I pirati dell'acqua nera", "cultural_level": "2"}
+{"id": "Q914037_0", "wikidata_id": "Q914037", "matched": true, "matched_mention": "Sinfonie di strumenti a fiato", "cultural_level": "2"}
+{"id": "Q914037_1", "wikidata_id": "Q914037", "matched": true, "matched_mention": "Sinfonie di strumenti a fiato", "cultural_level": "2"}
+{"id": "Q914037_2", "wikidata_id": "Q914037", "matched": false, "matched_mention": "Sinfonie di strumenti a fiato", "cultural_level": "2"}
+{"id": "Q915413_0", "wikidata_id": "Q915413", "matched": false, "matched_mention": "moschea di Ahmad ibn Tulun", "cultural_level": "1"}
+{"id": "Q915413_1", "wikidata_id": "Q915413", "matched": false, "matched_mention": "moschea di Ahmad ibn Tulun", "cultural_level": "1"}
+{"id": "Q915413_2", "wikidata_id": "Q915413", "matched": true, "matched_mention": "Moschea di Ahmad ibn Tulun", "cultural_level": "1"}
+{"id": "Q9183865_0", "wikidata_id": "Q9183865", "matched": true, "matched_mention": "Pace eterna", "cultural_level": "2"}
+{"id": "Q9183865_1", "wikidata_id": "Q9183865", "matched": true, "matched_mention": "Pace eterna", "cultural_level": "2"}
+{"id": "Q9183865_2", "wikidata_id": "Q9183865", "matched": true, "matched_mention": "Pace eterna", "cultural_level": "2"}
+{"id": "Q92439_0", "wikidata_id": "Q92439", "matched": true, "matched_mention": "Francesca Cristina del Palatinato-Sulzbach", "cultural_level": "1"}
+{"id": "Q928859_0", "wikidata_id": "Q928859", "matched": false, "matched_mention": "Ottone I Guglielmo di Borgogna", "cultural_level": "1"}
+{"id": "Q9290769_0", "wikidata_id": "Q9290769", "matched": true, "matched_mention": "Principe Azzurro", "cultural_level": "1"}
+{"id": "Q9290769_1", "wikidata_id": "Q9290769", "matched": true, "matched_mention": "Principe Azzurro", "cultural_level": "1"}
+{"id": "Q9290769_2", "wikidata_id": "Q9290769", "matched": false, "matched_mention": "Principe Azzurro", "cultural_level": "1"}
+{"id": "Q930079_0", "wikidata_id": "Q930079", "matched": true, "matched_mention": "D'Artacan", "cultural_level": "2"}
+{"id": "Q930079_1", "wikidata_id": "Q930079", "matched": true, "matched_mention": "D'Artacan", "cultural_level": "2"}
+{"id": "Q930079_2", "wikidata_id": "Q930079", "matched": true, "matched_mention": "D'Artacan", "cultural_level": "2"}
+{"id": "Q956739_0", "wikidata_id": "Q956739", "matched": true, "matched_mention": "Corpo delle Lanterne Bianche", "cultural_level": "2"}
+{"id": "Q956739_1", "wikidata_id": "Q956739", "matched": true, "matched_mention": "Corpo delle Lanterne Bianche", "cultural_level": "2"}
+{"id": "Q956739_2", "wikidata_id": "Q956739", "matched": false, "matched_mention": "Corpo delle Lanterne Bianche", "cultural_level": "2"}
+{"id": "Q957944_0", "wikidata_id": "Q957944", "matched": true, "matched_mention": "Giovani Marmotte", "cultural_level": "2"}
+{"id": "Q957944_1", "wikidata_id": "Q957944", "matched": false, "matched_mention": "Giovani Marmotte", "cultural_level": "2"}
+{"id": "Q957944_2", "wikidata_id": "Q957944", "matched": true, "matched_mention": "Giovani Marmotte", "cultural_level": "2"}
+{"id": "Q966942_0", "wikidata_id": "Q966942", "matched": false, "matched_mention": "Semën Krivošein", "cultural_level": "1"}
+{"id": "Q966942_1", "wikidata_id": "Q966942", "matched": false, "matched_mention": "Semën Krivošein", "cultural_level": "1"}
+{"id": "Q966942_2", "wikidata_id": "Q966942", "matched": false, "matched_mention": "Semën Krivošein", "cultural_level": "1"}
+{"id": "Q968914_0", "wikidata_id": "Q968914", "matched": true, "matched_mention": "La ribellione delle masse", "cultural_level": "1"}
+{"id": "Q968914_1", "wikidata_id": "Q968914", "matched": false, "matched_mention": "La ribellione delle masse", "cultural_level": "1"}
+{"id": "Q968914_2", "wikidata_id": "Q968914", "matched": true, "matched_mention": "La ribellione delle masse", "cultural_level": "1"}
+{"id": "Q987799_0", "wikidata_id": "Q987799", "matched": true, "matched_mention": "abbazia della Madonna della gioia", "cultural_level": "2"}
+{"id": "Q987799_1", "wikidata_id": "Q987799", "matched": true, "matched_mention": "abbazia della Madonna della gioia", "cultural_level": "2"}
+{"id": "Q987799_2", "wikidata_id": "Q987799", "matched": true, "matched_mention": "abbazia della Madonna della gioia", "cultural_level": "2"}
+{"id": "Q9892_0", "wikidata_id": "Q9892", "matched": true, "matched_mention": "Imperatore Ai di Tang", "cultural_level": "1"}
+{"id": "Q9892_1", "wikidata_id": "Q9892", "matched": true, "matched_mention": "Imperatore Ai di Tang", "cultural_level": "1"}
+{"id": "Q9892_2", "wikidata_id": "Q9892", "matched": true, "matched_mention": "Imperatore Ai di Tang", "cultural_level": "1"}

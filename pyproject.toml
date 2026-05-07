@@ -1,0 +1,12 @@
+[project]
+name = "ea-mt-eval-lrec"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=1.45.0",
+    "openai>=2.4.0",
+    "relik>=1.0.7",
+    "zhconv>=1.4.3",
+]
