@@ -25,6 +25,8 @@ pip install -r requirements.txt
 
 The Annotated validation set of XCTranslate benchmark for Italian and Chinese is reported under: `data/references/validation/annotation`.
 
+The [XCTranslate](https://huggingface.co/datasets/sapienzanlp/ea-mt-benchmark) dataset was released as a SemEval-2025 shared task.
+
 We annotated each sample with one of three labels:
 - **Culturally Agnostic (0):** Entities whose recognition does not require cultural knowledge.
 - **Culturally Sensitive (1):** Entities with clear cultural origin but widely recognized internationally.
@@ -127,7 +129,7 @@ If you use any part of this work, please consider citing the paper as follows:
 
 ## 🪪 License
 
-The data and software are licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The data and software are licensed under [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Acknowledgements
 The authors gratefully acknowledge the support of the AI Factory IT4LIA project.
